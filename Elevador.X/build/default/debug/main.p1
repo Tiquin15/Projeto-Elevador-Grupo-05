@@ -4,6 +4,9 @@ Version 4.0 HI-TECH Software Intermediate Code
 "80 ./mcc_generated_files/mcc.h
 [; ;./mcc_generated_files/mcc.h: 80: void SYSTEM_Initialize(void);
 [v _SYSTEM_Initialize `(v ~T0 @X0 0 ef ]
+"14 ./motor.h
+[; ;./motor.h: 14: void Motor_Parar(void);
+[v _Motor_Parar `(v ~T0 @X0 0 ef ]
 "38 D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h
 [; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 38: __asm("INDF0 equ 00h");
 [; <" INDF0 equ 00h ;# ">
@@ -482,30 +485,33 @@ Version 4.0 HI-TECH Software Intermediate Code
 [; ;./mcc_generated_files/spi1.h: 65: void (*MSSP1_InterruptHandler)(void);
 [v _MSSP1_InterruptHandler `*F2835 ~T0 @X0 1 e ]
 [v $root$_main `(v ~T0 @X0 0 e ]
-"49 main.c
-[; ;main.c: 49: void main(void)
+"12 main.c
+[; ;main.c: 12: void main(void)
 [v _main `(v ~T0 @X0 1 ef ]
-"50
-[; ;main.c: 50: {
+"13
+[; ;main.c: 13: {
 {
 [e :U _main ]
 [f ]
-"52
-[; ;main.c: 52:     SYSTEM_Initialize();
+"15
+[; ;main.c: 15:     SYSTEM_Initialize();
 [e ( _SYSTEM_Initialize ..  ]
-"69
-[; ;main.c: 69:     while (1)
+"18
+[; ;main.c: 18:     Motor_Parar();
+[e ( _Motor_Parar ..  ]
+"20
+[; ;main.c: 20:     while (1)
 [e :U 361 ]
-"70
-[; ;main.c: 70:     {
+"21
+[; ;main.c: 21:     {
 {
-"72
-[; ;main.c: 72:     }
+"23
+[; ;main.c: 23:     }
 }
 [e :U 360 ]
 [e $U 361  ]
 [e :U 362 ]
-"73
-[; ;main.c: 73: }
+"24
+[; ;main.c: 24: }
 [e :UE 359 ]
 }
