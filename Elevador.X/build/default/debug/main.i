@@ -8,12 +8,6 @@
 # 2 "<built-in>" 2
 # 1 "main.c" 2
 
-
-
-
-
-
-
 # 1 "./mcc_generated_files/mcc.h" 1
 # 49 "./mcc_generated_files/mcc.h"
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/xc.h" 1 3
@@ -4715,25 +4709,89 @@ void SYSTEM_Initialize(void);
 void OSCILLATOR_Initialize(void);
 # 105 "./mcc_generated_files/mcc.h"
 void WDT_Initialize(void);
-# 9 "main.c" 2
+# 3 "main.c" 2
 # 1 "./motor.h" 1
 # 12 "./motor.h"
 void Motor_SetDirecao(uint8_t sentido);
 void Motor_SetDuty(uint16_t duty);
 void Motor_Parar(void);
-# 10 "main.c" 2
+# 4 "main.c" 2
+# 1 "./sensores.h" 1
 
+
+
+
+
+
+void Sensores_Initialize(void);
+
+
+void Sensores_Processar(void);
+
+
+uint8_t Sensores_ObterAndar(void);
+
+
+uint16_t Sensores_ObterPosicao(void);
+
+
+uint16_t Sensores_ObterVelocidade(void);
+# 5 "main.c" 2
+# 1 "./controle.h" 1
+
+
+
+
+
+
+typedef enum
+{
+    CONTROLE_OK = 0,
+    CONTROLE_FILA_CHEIA,
+    CONTROLE_ANDAR_INVALIDO,
+    CONTROLE_ANDARES_IGUAIS
+} Controle_Resultado_t;
+
+
+void Controle_Initialize(void);
+
+
+void Controle_Processar(void);
+
+
+Controle_Resultado_t Controle_AdicionarSolicitacao(
+    uint8_t origem,
+    uint8_t destino
+);
+# 6 "main.c" 2
+# 1 "./tempo.h" 1
+
+
+
+
+
+
+void Tempo_Initialize(void);
+uint32_t Tempo_Millis(void);
+uint32_t Tempo_Decorrido(uint32_t instanteInicial);
+# 7 "main.c" 2
 
 void main(void)
 {
-
     SYSTEM_Initialize();
-
 
     Motor_Parar();
 
+    Tempo_Initialize();
+    Sensores_Initialize();
+    Controle_Initialize();
+
+    (INTCONbits.GIE = 1);
+    (INTCONbits.PEIE = 1);
+
     while (1)
     {
-
+        Sensores_Processar();
+        Controle_Processar();
     }
 }

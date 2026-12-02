@@ -7,7 +7,6 @@
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/language_support.h" 1 3
 # 2 "<built-in>" 2
 # 1 "controle.c" 2
-
 # 1 "./controle.h" 1
 
 
@@ -139,7 +138,7 @@ Controle_Resultado_t Controle_AdicionarSolicitacao(
     uint8_t origem,
     uint8_t destino
 );
-# 3 "controle.c" 2
+# 2 "controle.c" 2
 # 1 "./elevador.h" 1
 # 20 "./elevador.h"
 typedef struct
@@ -155,13 +154,13 @@ typedef struct
     uint16_t temperatura;
 
 } EstadoElevador_t;
-# 4 "controle.c" 2
+# 3 "controle.c" 2
 # 1 "./motor.h" 1
 # 12 "./motor.h"
 void Motor_SetDirecao(uint8_t sentido);
 void Motor_SetDuty(uint16_t duty);
 void Motor_Parar(void);
-# 5 "controle.c" 2
+# 4 "controle.c" 2
 # 1 "./sensores.h" 1
 
 
@@ -182,5 +181,109 @@ uint16_t Sensores_ObterPosicao(void);
 
 
 uint16_t Sensores_ObterVelocidade(void);
-# 6 "controle.c" 2
+# 5 "controle.c" 2
 
+
+typedef enum
+{
+    ESTADO_REPOUSO = 0,
+    ESTADO_AGUARDANDO_ORIGEM,
+    ESTADO_TRANSPORTANDO,
+    ESTADO_AGUARDANDO_DESTINO,
+    ESTADO_AGUARDANDO_INVERSAO
+} Controle_Estado_t;
+
+
+typedef struct
+{
+    uint8_t origem;
+    uint8_t destino;
+    uint8_t ativa;
+} Solicitacao_t;
+
+
+static Solicitacao_t fila[5u];
+static uint8_t quantidadeSolicitacoes = 0;
+
+
+static Controle_Estado_t estadoControle = ESTADO_REPOUSO;
+
+
+static uint8_t indiceAtual = 0;
+
+
+static uint8_t andarAlvo = 0;
+
+
+static uint8_t sentidoAtual = 0u;
+
+
+void Controle_Initialize(void)
+{
+    uint8_t i;
+
+    for (i = 0; i < 5u; i++)
+    {
+        fila[i].origem = 255u;
+        fila[i].destino = 255u;
+        fila[i].ativa = 0;
+    }
+
+    quantidadeSolicitacoes = 0;
+    indiceAtual = 0;
+    andarAlvo = 0;
+
+    sentidoAtual = 0u;
+    estadoControle = ESTADO_REPOUSO;
+
+    Motor_Parar();
+}
+
+
+Controle_Resultado_t Controle_AdicionarSolicitacao(
+    uint8_t origem,
+    uint8_t destino)
+{
+    uint8_t i;
+
+    if ((origem >= 4u) ||
+        (destino >= 4u))
+    {
+        return CONTROLE_ANDAR_INVALIDO;
+    }
+
+    if (origem == destino)
+    {
+        return CONTROLE_ANDARES_IGUAIS;
+    }
+
+    if (quantidadeSolicitacoes >= 5u)
+    {
+        return CONTROLE_FILA_CHEIA;
+    }
+
+    for (i = 0; i < 5u; i++)
+    {
+        if (fila[i].ativa == 0)
+        {
+            fila[i].origem = origem;
+            fila[i].destino = destino;
+            fila[i].ativa = 1;
+
+            quantidadeSolicitacoes++;
+
+            return CONTROLE_OK;
+        }
+    }
+
+    return CONTROLE_FILA_CHEIA;
+}
+
+
+void Controle_Processar(void)
+{
+
+
+
+
+}

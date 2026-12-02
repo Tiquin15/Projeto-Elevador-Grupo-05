@@ -527,8 +527,8 @@ Version 4.0 HI-TECH Software Intermediate Code
 [; ;mcc_generated_files/cmp2.c: 68:     CM2CON0 = 0x86;
 [e = _CM2CON0 -> -> 134 `i `uc ]
 "71
-[; ;mcc_generated_files/cmp2.c: 71:     CM2CON1 = 0x21;
-[e = _CM2CON1 -> -> 33 `i `uc ]
+[; ;mcc_generated_files/cmp2.c: 71:     CM2CON1 = 0xE1;
+[e = _CM2CON1 -> -> 225 `i `uc ]
 "74
 [; ;mcc_generated_files/cmp2.c: 74:     PIR2bits.C2IF = 0;
 [e = . . _PIR2bits 0 5 -> -> 0 `i `uc ]

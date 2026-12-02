@@ -29,6 +29,7 @@
       <itemPath>temperatura.h</itemPath>
       <itemPath>comunicacao.h</itemPath>
       <itemPath>motor.h</itemPath>
+      <itemPath>tempo.h</itemPath>
     </logicalFolder>
     <logicalFolder name="ExternalFiles"
                    displayName="Important Files"
@@ -68,6 +69,7 @@
       <itemPath>temperatura.c</itemPath>
       <itemPath>display.c</itemPath>
       <itemPath>comunicacao.c</itemPath>
+      <itemPath>tempo.c</itemPath>
     </logicalFolder>
   </logicalFolder>
   <projectmakefile>Makefile</projectmakefile>

@@ -1,1 +1,232 @@
 Version 4.0 HI-TECH Software Intermediate Code
+"18 controle.c
+[; ;controle.c: 18: {
+[s S2 `uc 1 `uc 1 `uc 1 ]
+[n S2 . origem destino ativa ]
+"29
+[; ;controle.c: 29: static Controle_Estado_t estadoControle = ESTADO_REPOUSO;
+[c E67 0 1 2 3 4 .. ]
+[n E67 . ESTADO_REPOUSO ESTADO_AGUARDANDO_ORIGEM ESTADO_TRANSPORTANDO ESTADO_AGUARDANDO_DESTINO ESTADO_AGUARDANDO_INVERSAO  ]
+"14 ./motor.h
+[; ;./motor.h: 14: void Motor_Parar(void);
+[v _Motor_Parar `(v ~T0 @X0 0 ef ]
+"63 controle.c
+[; ;controle.c: 63: Controle_Resultado_t Controle_AdicionarSolicitacao(
+[c E36 0 1 2 3 .. ]
+[n E36 . CONTROLE_OK CONTROLE_FILA_CHEIA CONTROLE_ANDAR_INVALIDO CONTROLE_ANDARES_IGUAIS  ]
+"25 controle.c
+[; ;controle.c: 25: static Solicitacao_t fila[5u];
+[v _fila `S2 ~T0 @X0 -> 5 `i s ]
+"26
+[; ;controle.c: 26: static uint8_t quantidadeSolicitacoes = 0;
+[v _quantidadeSolicitacoes `uc ~T0 @X0 1 s ]
+[i _quantidadeSolicitacoes
+-> -> 0 `i `uc
+]
+"29
+[; ;controle.c: 29: static Controle_Estado_t estadoControle = ESTADO_REPOUSO;
+[v _estadoControle `E67 ~T0 @X0 1 s ]
+[i _estadoControle
+. `E67 0
+]
+"32
+[; ;controle.c: 32: static uint8_t indiceAtual = 0;
+[v _indiceAtual `uc ~T0 @X0 1 s ]
+[i _indiceAtual
+-> -> 0 `i `uc
+]
+"35
+[; ;controle.c: 35: static uint8_t andarAlvo = 0;
+[v _andarAlvo `uc ~T0 @X0 1 s ]
+[i _andarAlvo
+-> -> 0 `i `uc
+]
+"38
+[; ;controle.c: 38: static uint8_t sentidoAtual = 0u;
+[v _sentidoAtual `uc ~T0 @X0 1 s ]
+[i _sentidoAtual
+-> -> 0 `ui `uc
+]
+"41
+[; ;controle.c: 41: void Controle_Initialize(void)
+[v _Controle_Initialize `(v ~T0 @X0 1 ef ]
+"42
+[; ;controle.c: 42: {
+{
+[e :U _Controle_Initialize ]
+[f ]
+"43
+[; ;controle.c: 43:     uint8_t i;
+[v _i `uc ~T0 @X0 1 a ]
+"45
+[; ;controle.c: 45:     for (i = 0; i < 5u; i++)
+{
+[e = _i -> -> 0 `i `uc ]
+[e $ < -> _i `ui -> 5 `ui 4  ]
+[e $U 5  ]
+[e :U 4 ]
+"46
+[; ;controle.c: 46:     {
+{
+"47
+[; ;controle.c: 47:         fila[i].origem = 255u;
+[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 0 -> -> 255 `ui `uc ]
+"48
+[; ;controle.c: 48:         fila[i].destino = 255u;
+[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 1 -> -> 255 `ui `uc ]
+"49
+[; ;controle.c: 49:         fila[i].ativa = 0;
+[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 -> -> 0 `i `uc ]
+"50
+[; ;controle.c: 50:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e $ < -> _i `ui -> 5 `ui 4  ]
+[e :U 5 ]
+}
+"52
+[; ;controle.c: 52:     quantidadeSolicitacoes = 0;
+[e = _quantidadeSolicitacoes -> -> 0 `i `uc ]
+"53
+[; ;controle.c: 53:     indiceAtual = 0;
+[e = _indiceAtual -> -> 0 `i `uc ]
+"54
+[; ;controle.c: 54:     andarAlvo = 0;
+[e = _andarAlvo -> -> 0 `i `uc ]
+"56
+[; ;controle.c: 56:     sentidoAtual = 0u;
+[e = _sentidoAtual -> -> 0 `ui `uc ]
+"57
+[; ;controle.c: 57:     estadoControle = ESTADO_REPOUSO;
+[e = _estadoControle . `E67 0 ]
+"59
+[; ;controle.c: 59:     Motor_Parar();
+[e ( _Motor_Parar ..  ]
+"60
+[; ;controle.c: 60: }
+[e :UE 3 ]
+}
+"63
+[; ;controle.c: 63: Controle_Resultado_t Controle_AdicionarSolicitacao(
+[v _Controle_AdicionarSolicitacao `(E36 ~T0 @X0 1 ef2`uc`uc ]
+"66
+[; ;controle.c: 66: {
+{
+[e :U _Controle_AdicionarSolicitacao ]
+"64
+[; ;controle.c: 64:     uint8_t origem,
+[v _origem `uc ~T0 @X0 1 r1 ]
+"65
+[; ;controle.c: 65:     uint8_t destino)
+[v _destino `uc ~T0 @X0 1 r2 ]
+"66
+[; ;controle.c: 66: {
+[f ]
+"67
+[; ;controle.c: 67:     uint8_t i;
+[v _i `uc ~T0 @X0 1 a ]
+"69
+[; ;controle.c: 69:     if ((origem >= 4u) ||
+[e $ ! || >= -> _origem `ui -> 4 `ui >= -> _destino `ui -> 4 `ui 8  ]
+"71
+[; ;controle.c: 71:     {
+{
+"72
+[; ;controle.c: 72:         return CONTROLE_ANDAR_INVALIDO;
+[e ) . `E36 2 ]
+[e $UE 7  ]
+"73
+[; ;controle.c: 73:     }
+}
+[e :U 8 ]
+"75
+[; ;controle.c: 75:     if (origem == destino)
+[e $ ! == -> _origem `i -> _destino `i 9  ]
+"76
+[; ;controle.c: 76:     {
+{
+"77
+[; ;controle.c: 77:         return CONTROLE_ANDARES_IGUAIS;
+[e ) . `E36 3 ]
+[e $UE 7  ]
+"78
+[; ;controle.c: 78:     }
+}
+[e :U 9 ]
+"80
+[; ;controle.c: 80:     if (quantidadeSolicitacoes >= 5u)
+[e $ ! >= -> _quantidadeSolicitacoes `ui -> 5 `ui 10  ]
+"81
+[; ;controle.c: 81:     {
+{
+"82
+[; ;controle.c: 82:         return CONTROLE_FILA_CHEIA;
+[e ) . `E36 1 ]
+[e $UE 7  ]
+"83
+[; ;controle.c: 83:     }
+}
+[e :U 10 ]
+"85
+[; ;controle.c: 85:     for (i = 0; i < 5u; i++)
+{
+[e = _i -> -> 0 `i `uc ]
+[e $ < -> _i `ui -> 5 `ui 11  ]
+[e $U 12  ]
+[e :U 11 ]
+"86
+[; ;controle.c: 86:     {
+{
+"87
+[; ;controle.c: 87:         if (fila[i].ativa == 0)
+[e $ ! == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `i -> 0 `i 14  ]
+"88
+[; ;controle.c: 88:         {
+{
+"89
+[; ;controle.c: 89:             fila[i].origem = origem;
+[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 0 _origem ]
+"90
+[; ;controle.c: 90:             fila[i].destino = destino;
+[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 1 _destino ]
+"91
+[; ;controle.c: 91:             fila[i].ativa = 1;
+[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 -> -> 1 `i `uc ]
+"93
+[; ;controle.c: 93:             quantidadeSolicitacoes++;
+[e ++ _quantidadeSolicitacoes -> -> 1 `i `uc ]
+"95
+[; ;controle.c: 95:             return CONTROLE_OK;
+[e ) . `E36 0 ]
+[e $UE 7  ]
+"96
+[; ;controle.c: 96:         }
+}
+[e :U 14 ]
+"97
+[; ;controle.c: 97:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e $ < -> _i `ui -> 5 `ui 11  ]
+[e :U 12 ]
+}
+"99
+[; ;controle.c: 99:     return CONTROLE_FILA_CHEIA;
+[e ) . `E36 1 ]
+[e $UE 7  ]
+"100
+[; ;controle.c: 100: }
+[e :UE 7 ]
+}
+"103
+[; ;controle.c: 103: void Controle_Processar(void)
+[v _Controle_Processar `(v ~T0 @X0 1 ef ]
+"104
+[; ;controle.c: 104: {
+{
+[e :U _Controle_Processar ]
+[f ]
+"109
+[; ;controle.c: 109: }
+[e :UE 15 ]
+}

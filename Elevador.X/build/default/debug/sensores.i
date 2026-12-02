@@ -7,6 +7,7 @@
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/language_support.h" 1 3
 # 2 "<built-in>" 2
 # 1 "sensores.c" 2
+
 # 1 "./sensores.h" 1
 
 
@@ -132,7 +133,7 @@ uint16_t Sensores_ObterPosicao(void);
 
 
 uint16_t Sensores_ObterVelocidade(void);
-# 2 "sensores.c" 2
+# 3 "sensores.c" 2
 # 1 "./elevador.h" 1
 # 20 "./elevador.h"
 typedef struct
@@ -148,7 +149,7 @@ typedef struct
     uint16_t temperatura;
 
 } EstadoElevador_t;
-# 3 "sensores.c" 2
+# 4 "sensores.c" 2
 # 1 "./mcc_generated_files/mcc.h" 1
 # 49 "./mcc_generated_files/mcc.h"
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/xc.h" 1 3
@@ -4753,5 +4754,138 @@ void SYSTEM_Initialize(void);
 void OSCILLATOR_Initialize(void);
 # 105 "./mcc_generated_files/mcc.h"
 void WDT_Initialize(void);
-# 4 "sensores.c" 2
+# 5 "sensores.c" 2
 
+
+static volatile uint8_t eventoS1 = 0;
+static volatile uint8_t eventoS2 = 0;
+
+
+static volatile uint8_t andarAtual = 255u;
+static volatile uint16_t posicaoAtual = 0;
+# 24 "sensores.c"
+static int32_t posicaoNumerador = 0;
+static uint8_t encoderAnterior = 0;
+
+
+static void Sensores_S1_Interrupcao(void)
+{
+    eventoS1 = 1;
+}
+
+
+static void Sensores_S2_Interrupcao(void)
+{
+    eventoS2 = 1;
+}
+
+void Sensores_Initialize(void)
+{
+    eventoS1 = 0;
+    eventoS2 = 0;
+
+    andarAtual = 255u;
+    posicaoAtual = 0;
+
+    posicaoNumerador = 0;
+
+
+    IOCBF0_SetInterruptHandler(Sensores_S1_Interrupcao);
+    IOCBF3_SetInterruptHandler(Sensores_S2_Interrupcao);
+
+
+    encoderAnterior = PORTAbits.RA4;
+
+
+    Sensores_Processar();
+}
+
+void Sensores_Processar(void)
+{
+    uint8_t s1;
+    uint8_t s2;
+    uint8_t s3;
+    uint8_t s4;
+    uint8_t encoderAtual;
+
+
+    s1 = (PORTBbits.RB0 == 0);
+    s2 = (PORTBbits.RB3 == 0);
+    s3 = CMP1_GetOutputStatus();
+    s4 = CMP2_GetOutputStatus();
+
+
+    eventoS1 = 0;
+    eventoS2 = 0;
+
+
+    encoderAtual = PORTAbits.RA4;
+
+    if ((encoderAtual != 0) && (encoderAnterior == 0))
+    {
+
+        if (PORTAbits.RA7 != 0)
+        {
+            posicaoNumerador += 1800L;
+        }
+
+        else
+        {
+            posicaoNumerador -= 1800L;
+        }
+    }
+
+    encoderAnterior = encoderAtual;
+
+
+    if (posicaoNumerador < 0)
+    {
+        posicaoNumerador = 0;
+    }
+
+    if (posicaoNumerador > (180L * 2150L))
+    {
+        posicaoNumerador = 180L * 2150L;
+    }
+
+
+    if (s1)
+    {
+        andarAtual = 0;
+        posicaoNumerador = 0;
+    }
+    else if (s2)
+    {
+        andarAtual = 1;
+        posicaoNumerador = 60L * 2150L;
+    }
+    else if (s3)
+    {
+        andarAtual = 2;
+        posicaoNumerador = 120L * 2150L;
+    }
+    else if (s4)
+    {
+        andarAtual = 3;
+        posicaoNumerador = 180L * 2150L;
+    }
+
+
+    posicaoAtual = (uint16_t)(posicaoNumerador / 2150L);
+}
+
+uint8_t Sensores_ObterAndar(void)
+{
+    return andarAtual;
+}
+
+uint16_t Sensores_ObterPosicao(void)
+{
+    return posicaoAtual;
+}
+
+uint16_t Sensores_ObterVelocidade(void)
+{
+
+    return 0;
+}

@@ -1,28 +1,26 @@
 
-/**
-  Generated Main Source File
-
-  Device: PIC16F1827
-*/
-
 #include "mcc_generated_files/mcc.h"
 #include "motor.h"
-
+#include "sensores.h"
+#include "controle.h"
+#include "tempo.h"
 
 void main(void)
 {
-    // Inicializa o dispositivo e os periféricos configurados no MCC
     SYSTEM_Initialize();
 
-    // Garante que o motor comece parado
     Motor_Parar();
+
+    Tempo_Initialize();
+    Sensores_Initialize();
+    Controle_Initialize();
+
+    INTERRUPT_GlobalInterruptEnable();
+    INTERRUPT_PeripheralInterruptEnable();
 
     while (1)
     {
-        // Código principal do elevador será implementado aqui
+        Sensores_Processar();
+        Controle_Processar();
     }
 }
-
-/**
- End of File
-*/
