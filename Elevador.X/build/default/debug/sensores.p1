@@ -1,13 +1,16 @@
 Version 4.0 HI-TECH Software Intermediate Code
-[v F2850 `(v ~T0 @X0 0 tf ]
-[v F2509 `(v ~T0 @X0 0 tf ]
+[v F2854 `(v ~T0 @X0 0 tf ]
+"8 ./tempo.h
+[; ;./tempo.h: 8: uint32_t Tempo_Millis(void);
+[v _Tempo_Millis `(ul ~T0 @X0 0 ef ]
+[v F2513 `(v ~T0 @X0 0 tf ]
 "282 ./mcc_generated_files/pin_manager.h
 [; ;./mcc_generated_files/pin_manager.h: 282: void IOCBF0_SetInterruptHandler(void (* InterruptHandler)(void));
-[v _IOCBF0_SetInterruptHandler `(v ~T0 @X0 0 ef1`*F2509 ]
-[v F2517 `(v ~T0 @X0 0 tf ]
+[v _IOCBF0_SetInterruptHandler `(v ~T0 @X0 0 ef1`*F2513 ]
+[v F2521 `(v ~T0 @X0 0 tf ]
 "366
 [; ;./mcc_generated_files/pin_manager.h: 366: void IOCBF3_SetInterruptHandler(void (* InterruptHandler)(void));
-[v _IOCBF3_SetInterruptHandler `(v ~T0 @X0 0 ef1`*F2517 ]
+[v _IOCBF3_SetInterruptHandler `(v ~T0 @X0 0 ef1`*F2521 ]
 "419 D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h
 [; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 419:     struct {
 [s S35 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
@@ -515,343 +518,460 @@ Version 4.0 HI-TECH Software Intermediate Code
 [; <" TOSH equ 0FEFh ;# ">
 "65 ./mcc_generated_files/spi1.h
 [; ;./mcc_generated_files/spi1.h: 65: void (*MSSP1_InterruptHandler)(void);
-[v _MSSP1_InterruptHandler `*F2850 ~T0 @X0 1 e ]
-"7 sensores.c
-[; ;sensores.c: 7: static volatile uint8_t eventoS1 = 0;
+[v _MSSP1_InterruptHandler `*F2854 ~T0 @X0 1 e ]
+"8 sensores.c
+[; ;sensores.c: 8: static volatile uint8_t eventoS1 = 0;
 [v _eventoS1 `Vuc ~T0 @X0 1 s ]
 [i _eventoS1
 -> -> 0 `i `uc
 ]
-"8
-[; ;sensores.c: 8: static volatile uint8_t eventoS2 = 0;
+"9
+[; ;sensores.c: 9: static volatile uint8_t eventoS2 = 0;
 [v _eventoS2 `Vuc ~T0 @X0 1 s ]
 [i _eventoS2
 -> -> 0 `i `uc
 ]
-"11
-[; ;sensores.c: 11: static volatile uint8_t andarAtual = 255u;
+"12
+[; ;sensores.c: 12: static volatile uint8_t andarAtual = 255u;
 [v _andarAtual `Vuc ~T0 @X0 1 s ]
 [i _andarAtual
 -> -> 255 `ui `uc
 ]
-"12
-[; ;sensores.c: 12: static volatile uint16_t posicaoAtual = 0;
+"13
+[; ;sensores.c: 13: static volatile uint16_t posicaoAtual = 0;
 [v _posicaoAtual `Vus ~T0 @X0 1 s ]
 [i _posicaoAtual
 -> -> 0 `i `us
 ]
-"24
-[; ;sensores.c: 24: static int32_t posicaoNumerador = 0;
+"31
+[; ;sensores.c: 31: static int32_t posicaoNumerador = 0;
 [v _posicaoNumerador `l ~T0 @X0 1 s ]
 [i _posicaoNumerador
 -> -> 0 `i `l
 ]
-"25
-[; ;sensores.c: 25: static uint8_t encoderAnterior = 0;
+"32
+[; ;sensores.c: 32: static uint8_t encoderAnterior = 0;
 [v _encoderAnterior `uc ~T0 @X0 1 s ]
 [i _encoderAnterior
 -> -> 0 `i `uc
 ]
-"28
-[; ;sensores.c: 28: static void Sensores_S1_Interrupcao(void)
+"35
+[; ;sensores.c: 35: static uint32_t instantePulsoAnterior = 0;
+[v _instantePulsoAnterior `ul ~T0 @X0 1 s ]
+[i _instantePulsoAnterior
+-> -> -> 0 `i `l `ul
+]
+"36
+[; ;sensores.c: 36: static uint16_t velocidadeAtual = 0;
+[v _velocidadeAtual `us ~T0 @X0 1 s ]
+[i _velocidadeAtual
+-> -> 0 `i `us
+]
+"37
+[; ;sensores.c: 37: static uint8_t primeiroPulso = 1;
+[v _primeiroPulso `uc ~T0 @X0 1 s ]
+[i _primeiroPulso
+-> -> 1 `i `uc
+]
+"40
+[; ;sensores.c: 40: static void Sensores_S1_Interrupcao(void)
 [v _Sensores_S1_Interrupcao `(v ~T0 @X0 1 sf ]
-"29
-[; ;sensores.c: 29: {
+"41
+[; ;sensores.c: 41: {
 {
 [e :U _Sensores_S1_Interrupcao ]
 [f ]
-"30
-[; ;sensores.c: 30:     eventoS1 = 1;
+"42
+[; ;sensores.c: 42:     eventoS1 = 1;
 [e = _eventoS1 -> -> 1 `i `uc ]
-"31
-[; ;sensores.c: 31: }
+"43
+[; ;sensores.c: 43: }
 [e :UE 360 ]
 }
-"34
-[; ;sensores.c: 34: static void Sensores_S2_Interrupcao(void)
+"46
+[; ;sensores.c: 46: static void Sensores_S2_Interrupcao(void)
 [v _Sensores_S2_Interrupcao `(v ~T0 @X0 1 sf ]
-"35
-[; ;sensores.c: 35: {
+"47
+[; ;sensores.c: 47: {
 {
 [e :U _Sensores_S2_Interrupcao ]
 [f ]
-"36
-[; ;sensores.c: 36:     eventoS2 = 1;
+"48
+[; ;sensores.c: 48:     eventoS2 = 1;
 [e = _eventoS2 -> -> 1 `i `uc ]
-"37
-[; ;sensores.c: 37: }
+"49
+[; ;sensores.c: 49: }
 [e :UE 361 ]
 }
-"39
-[; ;sensores.c: 39: void Sensores_Initialize(void)
+"51
+[; ;sensores.c: 51: void Sensores_Initialize(void)
 [v _Sensores_Initialize `(v ~T0 @X0 1 ef ]
-"40
-[; ;sensores.c: 40: {
+"52
+[; ;sensores.c: 52: {
 {
 [e :U _Sensores_Initialize ]
 [f ]
-"41
-[; ;sensores.c: 41:     eventoS1 = 0;
+"53
+[; ;sensores.c: 53:     eventoS1 = 0;
 [e = _eventoS1 -> -> 0 `i `uc ]
-"42
-[; ;sensores.c: 42:     eventoS2 = 0;
-[e = _eventoS2 -> -> 0 `i `uc ]
-"44
-[; ;sensores.c: 44:     andarAtual = 255u;
-[e = _andarAtual -> -> 255 `ui `uc ]
-"45
-[; ;sensores.c: 45:     posicaoAtual = 0;
-[e = _posicaoAtual -> -> 0 `i `us ]
-"47
-[; ;sensores.c: 47:     posicaoNumerador = 0;
-[e = _posicaoNumerador -> -> 0 `i `l ]
-"50
-[; ;sensores.c: 50:     IOCBF0_SetInterruptHandler(Sensores_S1_Interrupcao);
-[e ( _IOCBF0_SetInterruptHandler (1 &U _Sensores_S1_Interrupcao ]
-"51
-[; ;sensores.c: 51:     IOCBF3_SetInterruptHandler(Sensores_S2_Interrupcao);
-[e ( _IOCBF3_SetInterruptHandler (1 &U _Sensores_S2_Interrupcao ]
 "54
-[; ;sensores.c: 54:     encoderAnterior = PORTAbits.RA4;
-[e = _encoderAnterior . . _PORTAbits 0 4 ]
+[; ;sensores.c: 54:     eventoS2 = 0;
+[e = _eventoS2 -> -> 0 `i `uc ]
+"56
+[; ;sensores.c: 56:     andarAtual = 255u;
+[e = _andarAtual -> -> 255 `ui `uc ]
 "57
-[; ;sensores.c: 57:     Sensores_Processar();
+[; ;sensores.c: 57:     posicaoAtual = 0;
+[e = _posicaoAtual -> -> 0 `i `us ]
+"59
+[; ;sensores.c: 59:     posicaoNumerador = 0;
+[e = _posicaoNumerador -> -> 0 `i `l ]
+"61
+[; ;sensores.c: 61:     velocidadeAtual = 0;
+[e = _velocidadeAtual -> -> 0 `i `us ]
+"62
+[; ;sensores.c: 62:     instantePulsoAnterior = Tempo_Millis();
+[e = _instantePulsoAnterior ( _Tempo_Millis ..  ]
+"63
+[; ;sensores.c: 63:     primeiroPulso = 1;
+[e = _primeiroPulso -> -> 1 `i `uc ]
+"65
+[; ;sensores.c: 65:     IOCBF0_SetInterruptHandler(Sensores_S1_Interrupcao);
+[e ( _IOCBF0_SetInterruptHandler (1 &U _Sensores_S1_Interrupcao ]
+"66
+[; ;sensores.c: 66:     IOCBF3_SetInterruptHandler(Sensores_S2_Interrupcao);
+[e ( _IOCBF3_SetInterruptHandler (1 &U _Sensores_S2_Interrupcao ]
+"68
+[; ;sensores.c: 68:     encoderAnterior = PORTAbits.RA4;
+[e = _encoderAnterior . . _PORTAbits 0 4 ]
+"70
+[; ;sensores.c: 70:     Sensores_Processar();
 [e ( _Sensores_Processar ..  ]
-"58
-[; ;sensores.c: 58: }
+"71
+[; ;sensores.c: 71: }
 [e :UE 362 ]
 }
-"60
-[; ;sensores.c: 60: void Sensores_Processar(void)
+"73
+[; ;sensores.c: 73: void Sensores_Processar(void)
 [v _Sensores_Processar `(v ~T0 @X0 1 ef ]
-"61
-[; ;sensores.c: 61: {
+"74
+[; ;sensores.c: 74: {
 {
 [e :U _Sensores_Processar ]
 [f ]
-"62
-[; ;sensores.c: 62:     uint8_t s1;
-[v _s1 `uc ~T0 @X0 1 a ]
-"63
-[; ;sensores.c: 63:     uint8_t s2;
-[v _s2 `uc ~T0 @X0 1 a ]
-"64
-[; ;sensores.c: 64:     uint8_t s3;
-[v _s3 `uc ~T0 @X0 1 a ]
-"65
-[; ;sensores.c: 65:     uint8_t s4;
-[v _s4 `uc ~T0 @X0 1 a ]
-"66
-[; ;sensores.c: 66:     uint8_t encoderAtual;
-[v _encoderAtual `uc ~T0 @X0 1 a ]
-"69
-[; ;sensores.c: 69:     s1 = (PORTBbits.RB0 == 0);
-[e = _s1 -> -> == -> . . _PORTBbits 0 0 `i -> 0 `i `i `uc ]
-"70
-[; ;sensores.c: 70:     s2 = (PORTBbits.RB3 == 0);
-[e = _s2 -> -> == -> . . _PORTBbits 0 3 `i -> 0 `i `i `uc ]
-"71
-[; ;sensores.c: 71:     s3 = CMP1_GetOutputStatus();
-[e = _s3 -> ( _CMP1_GetOutputStatus ..  `uc ]
-"72
-[; ;sensores.c: 72:     s4 = CMP2_GetOutputStatus();
-[e = _s4 -> ( _CMP2_GetOutputStatus ..  `uc ]
 "75
-[; ;sensores.c: 75:     eventoS1 = 0;
-[e = _eventoS1 -> -> 0 `i `uc ]
+[; ;sensores.c: 75:     uint8_t s1, s2, s3, s4;
+[v _s1 `uc ~T0 @X0 1 a ]
+[v _s2 `uc ~T0 @X0 1 a ]
+[v _s3 `uc ~T0 @X0 1 a ]
+[v _s4 `uc ~T0 @X0 1 a ]
 "76
-[; ;sensores.c: 76:     eventoS2 = 0;
-[e = _eventoS2 -> -> 0 `i `uc ]
+[; ;sensores.c: 76:     uint8_t encoderAtual;
+[v _encoderAtual `uc ~T0 @X0 1 a ]
+"78
+[; ;sensores.c: 78:     uint32_t instanteAtual;
+[v _instanteAtual `ul ~T0 @X0 1 a ]
 "79
-[; ;sensores.c: 79:     encoderAtual = PORTAbits.RA4;
-[e = _encoderAtual . . _PORTAbits 0 4 ]
+[; ;sensores.c: 79:     uint32_t intervaloPulso;
+[v _intervaloPulso `ul ~T0 @X0 1 a ]
 "81
-[; ;sensores.c: 81:     if ((encoderAtual != 0) && (encoderAnterior == 0))
-[e $ ! && != -> _encoderAtual `i -> 0 `i == -> _encoderAnterior `i -> 0 `i 364  ]
+[; ;sensores.c: 81:     s1 = (PORTBbits.RB0 == 0);
+[e = _s1 -> -> == -> . . _PORTBbits 0 0 `i -> 0 `i `i `uc ]
 "82
-[; ;sensores.c: 82:     {
-{
+[; ;sensores.c: 82:     s2 = (PORTBbits.RB3 == 0);
+[e = _s2 -> -> == -> . . _PORTBbits 0 3 `i -> 0 `i `i `uc ]
+"83
+[; ;sensores.c: 83:     s3 = CMP1_GetOutputStatus();
+[e = _s3 -> ( _CMP1_GetOutputStatus ..  `uc ]
 "84
-[; ;sensores.c: 84:         if (PORTAbits.RA7 != 0)
-[e $ ! != -> . . _PORTAbits 0 7 `i -> 0 `i 365  ]
-"85
-[; ;sensores.c: 85:         {
-{
+[; ;sensores.c: 84:     s4 = CMP2_GetOutputStatus();
+[e = _s4 -> ( _CMP2_GetOutputStatus ..  `uc ]
 "86
-[; ;sensores.c: 86:             posicaoNumerador += 1800L;
-[e =+ _posicaoNumerador -> 1800 `l ]
+[; ;sensores.c: 86:     eventoS1 = 0;
+[e = _eventoS1 -> -> 0 `i `uc ]
 "87
-[; ;sensores.c: 87:         }
-}
-[e $U 366  ]
+[; ;sensores.c: 87:     eventoS2 = 0;
+[e = _eventoS2 -> -> 0 `i `uc ]
 "89
-[; ;sensores.c: 89:         else
-[e :U 365 ]
+[; ;sensores.c: 89:     encoderAtual = PORTAbits.RA4;
+[e = _encoderAtual . . _PORTAbits 0 4 ]
 "90
-[; ;sensores.c: 90:         {
-{
-"91
-[; ;sensores.c: 91:             posicaoNumerador -= 1800L;
-[e =- _posicaoNumerador -> 1800 `l ]
-"92
-[; ;sensores.c: 92:         }
-}
-[e :U 366 ]
-"93
-[; ;sensores.c: 93:     }
-}
-[e :U 364 ]
+[; ;sensores.c: 90:     instanteAtual = Tempo_Millis();
+[e = _instanteAtual ( _Tempo_Millis ..  ]
 "95
-[; ;sensores.c: 95:     encoderAnterior = encoderAtual;
-[e = _encoderAnterior _encoderAtual ]
-"98
-[; ;sensores.c: 98:     if (posicaoNumerador < 0)
-[e $ ! < _posicaoNumerador -> -> 0 `i `l 367  ]
-"99
-[; ;sensores.c: 99:     {
+[; ;sensores.c: 95:     if ((encoderAtual != 0) && (encoderAnterior == 0))
+[e $ ! && != -> _encoderAtual `i -> 0 `i == -> _encoderAnterior `i -> 0 `i 364  ]
+"96
+[; ;sensores.c: 96:     {
 {
 "100
-[; ;sensores.c: 100:         posicaoNumerador = 0;
-[e = _posicaoNumerador -> -> 0 `i `l ]
+[; ;sensores.c: 100:         if (PORTAbits.RA7 != 0)
+[e $ ! != -> . . _PORTAbits 0 7 `i -> 0 `i 365  ]
 "101
-[; ;sensores.c: 101:     }
-}
-[e :U 367 ]
+[; ;sensores.c: 101:         {
+{
+"102
+[; ;sensores.c: 102:             posicaoNumerador += 1800L;
+[e =+ _posicaoNumerador -> 1800 `l ]
 "103
-[; ;sensores.c: 103:     if (posicaoNumerador > (180L * 2150L))
-[e $ ! > _posicaoNumerador * -> 180 `l -> 2150 `l 368  ]
-"104
-[; ;sensores.c: 104:     {
-{
-"105
-[; ;sensores.c: 105:         posicaoNumerador = 180L * 2150L;
-[e = _posicaoNumerador * -> 180 `l -> 2150 `l ]
-"106
-[; ;sensores.c: 106:     }
+[; ;sensores.c: 103:         }
 }
-[e :U 368 ]
-"109
-[; ;sensores.c: 109:     if (s1)
-[e $ ! != -> _s1 `i -> 0 `i 369  ]
-"110
-[; ;sensores.c: 110:     {
+[e $U 366  ]
+"104
+[; ;sensores.c: 104:         else
+[e :U 365 ]
+"105
+[; ;sensores.c: 105:         {
 {
-"111
-[; ;sensores.c: 111:         andarAtual = 0;
-[e = _andarAtual -> -> 0 `i `uc ]
+"106
+[; ;sensores.c: 106:             posicaoNumerador -= 1800L;
+[e =- _posicaoNumerador -> 1800 `l ]
+"107
+[; ;sensores.c: 107:         }
+}
+[e :U 366 ]
 "112
-[; ;sensores.c: 112:         posicaoNumerador = 0;
-[e = _posicaoNumerador -> -> 0 `i `l ]
+[; ;sensores.c: 112:         if (primeiroPulso == 0)
+[e $ ! == -> _primeiroPulso `i -> 0 `i 367  ]
 "113
-[; ;sensores.c: 113:     }
+[; ;sensores.c: 113:         {
+{
+"114
+[; ;sensores.c: 114:             intervaloPulso = instanteAtual - instantePulsoAnterior;
+[e = _intervaloPulso - _instanteAtual _instantePulsoAnterior ]
+"116
+[; ;sensores.c: 116:             if ((intervaloPulso > 0) &&
+[e $ ! && > _intervaloPulso -> -> -> 0 `i `l `ul <= _intervaloPulso -> 250 `ul 368  ]
+"118
+[; ;sensores.c: 118:             {
+{
+"119
+[; ;sensores.c: 119:                 velocidadeAtual =
+[e = _velocidadeAtual -> / + -> 8372 `ul / _intervaloPulso -> 2 `ul _intervaloPulso `us ]
+"123
+[; ;sensores.c: 123:                 if (velocidadeAtual > 511)
+[e $ ! > -> _velocidadeAtual `ui -> -> 511 `i `ui 369  ]
+"124
+[; ;sensores.c: 124:                 {
+{
+"125
+[; ;sensores.c: 125:                     velocidadeAtual = 511;
+[e = _velocidadeAtual -> -> 511 `i `us ]
+"126
+[; ;sensores.c: 126:                 }
+}
+[e :U 369 ]
+"127
+[; ;sensores.c: 127:             }
 }
 [e $U 370  ]
-"114
-[; ;sensores.c: 114:     else if (s2)
-[e :U 369 ]
-[e $ ! != -> _s2 `i -> 0 `i 371  ]
-"115
-[; ;sensores.c: 115:     {
-{
-"116
-[; ;sensores.c: 116:         andarAtual = 1;
-[e = _andarAtual -> -> 1 `i `uc ]
-"117
-[; ;sensores.c: 117:         posicaoNumerador = 60L * 2150L;
-[e = _posicaoNumerador * -> 60 `l -> 2150 `l ]
-"118
-[; ;sensores.c: 118:     }
-}
-[e $U 372  ]
-"119
-[; ;sensores.c: 119:     else if (s3)
-[e :U 371 ]
-[e $ ! != -> _s3 `i -> 0 `i 373  ]
-"120
-[; ;sensores.c: 120:     {
-{
-"121
-[; ;sensores.c: 121:         andarAtual = 2;
-[e = _andarAtual -> -> 2 `i `uc ]
-"122
-[; ;sensores.c: 122:         posicaoNumerador = 120L * 2150L;
-[e = _posicaoNumerador * -> 120 `l -> 2150 `l ]
-"123
-[; ;sensores.c: 123:     }
-}
-[e $U 374  ]
-"124
-[; ;sensores.c: 124:     else if (s4)
-[e :U 373 ]
-[e $ ! != -> _s4 `i -> 0 `i 375  ]
-"125
-[; ;sensores.c: 125:     {
-{
-"126
-[; ;sensores.c: 126:         andarAtual = 3;
-[e = _andarAtual -> -> 3 `i `uc ]
-"127
-[; ;sensores.c: 127:         posicaoNumerador = 180L * 2150L;
-[e = _posicaoNumerador * -> 180 `l -> 2150 `l ]
 "128
-[; ;sensores.c: 128:     }
-}
-[e :U 375 ]
-[e :U 374 ]
-[e :U 372 ]
-[e :U 370 ]
+[; ;sensores.c: 128:             else
+[e :U 368 ]
+"129
+[; ;sensores.c: 129:             {
+{
+"130
+[; ;sensores.c: 130:                 velocidadeAtual = 0;
+[e = _velocidadeAtual -> -> 0 `i `us ]
 "131
-[; ;sensores.c: 131:     posicaoAtual = (uint16_t)(posicaoNumerador / 2150L);
-[e = _posicaoAtual -> / _posicaoNumerador -> 2150 `l `us ]
+[; ;sensores.c: 131:             }
+}
+[e :U 370 ]
 "132
-[; ;sensores.c: 132: }
+[; ;sensores.c: 132:         }
+}
+[e :U 367 ]
+"134
+[; ;sensores.c: 134:         instantePulsoAnterior = instanteAtual;
+[e = _instantePulsoAnterior _instanteAtual ]
+"135
+[; ;sensores.c: 135:         primeiroPulso = 0;
+[e = _primeiroPulso -> -> 0 `i `uc ]
+"136
+[; ;sensores.c: 136:     }
+}
+[e :U 364 ]
+"138
+[; ;sensores.c: 138:     encoderAnterior = encoderAtual;
+[e = _encoderAnterior _encoderAtual ]
+"143
+[; ;sensores.c: 143:     if ((instanteAtual - instantePulsoAnterior) >
+[e $ ! > - _instanteAtual _instantePulsoAnterior -> 250 `ul 371  ]
+"145
+[; ;sensores.c: 145:     {
+{
+"146
+[; ;sensores.c: 146:         velocidadeAtual = 0;
+[e = _velocidadeAtual -> -> 0 `i `us ]
+"147
+[; ;sensores.c: 147:         primeiroPulso = 1;
+[e = _primeiroPulso -> -> 1 `i `uc ]
+"148
+[; ;sensores.c: 148:     }
+}
+[e :U 371 ]
+"153
+[; ;sensores.c: 153:     if (posicaoNumerador < 0)
+[e $ ! < _posicaoNumerador -> -> 0 `i `l 372  ]
+"154
+[; ;sensores.c: 154:     {
+{
+"155
+[; ;sensores.c: 155:         posicaoNumerador = 0;
+[e = _posicaoNumerador -> -> 0 `i `l ]
+"156
+[; ;sensores.c: 156:     }
+}
+[e :U 372 ]
+"158
+[; ;sensores.c: 158:     if (posicaoNumerador > (180L * 2150L))
+[e $ ! > _posicaoNumerador * -> 180 `l -> 2150 `l 373  ]
+"159
+[; ;sensores.c: 159:     {
+{
+"160
+[; ;sensores.c: 160:         posicaoNumerador = 180L * 2150L;
+[e = _posicaoNumerador * -> 180 `l -> 2150 `l ]
+"161
+[; ;sensores.c: 161:     }
+}
+[e :U 373 ]
+"166
+[; ;sensores.c: 166:     if (s1)
+[e $ ! != -> _s1 `i -> 0 `i 374  ]
+"167
+[; ;sensores.c: 167:     {
+{
+"168
+[; ;sensores.c: 168:         andarAtual = 0;
+[e = _andarAtual -> -> 0 `i `uc ]
+"169
+[; ;sensores.c: 169:         posicaoNumerador = 0;
+[e = _posicaoNumerador -> -> 0 `i `l ]
+"170
+[; ;sensores.c: 170:     }
+}
+[e $U 375  ]
+"171
+[; ;sensores.c: 171:     else if (s2)
+[e :U 374 ]
+[e $ ! != -> _s2 `i -> 0 `i 376  ]
+"172
+[; ;sensores.c: 172:     {
+{
+"173
+[; ;sensores.c: 173:         andarAtual = 1;
+[e = _andarAtual -> -> 1 `i `uc ]
+"174
+[; ;sensores.c: 174:         posicaoNumerador = 60L * 2150L;
+[e = _posicaoNumerador * -> 60 `l -> 2150 `l ]
+"175
+[; ;sensores.c: 175:     }
+}
+[e $U 377  ]
+"176
+[; ;sensores.c: 176:     else if (s3)
+[e :U 376 ]
+[e $ ! != -> _s3 `i -> 0 `i 378  ]
+"177
+[; ;sensores.c: 177:     {
+{
+"178
+[; ;sensores.c: 178:         andarAtual = 2;
+[e = _andarAtual -> -> 2 `i `uc ]
+"179
+[; ;sensores.c: 179:         posicaoNumerador = 120L * 2150L;
+[e = _posicaoNumerador * -> 120 `l -> 2150 `l ]
+"180
+[; ;sensores.c: 180:     }
+}
+[e $U 379  ]
+"181
+[; ;sensores.c: 181:     else if (s4)
+[e :U 378 ]
+[e $ ! != -> _s4 `i -> 0 `i 380  ]
+"182
+[; ;sensores.c: 182:     {
+{
+"183
+[; ;sensores.c: 183:         andarAtual = 3;
+[e = _andarAtual -> -> 3 `i `uc ]
+"184
+[; ;sensores.c: 184:         posicaoNumerador = 180L * 2150L;
+[e = _posicaoNumerador * -> 180 `l -> 2150 `l ]
+"185
+[; ;sensores.c: 185:     }
+}
+[e $U 381  ]
+"186
+[; ;sensores.c: 186:     else
+[e :U 380 ]
+"187
+[; ;sensores.c: 187:     {
+{
+"188
+[; ;sensores.c: 188:         andarAtual = 255u;
+[e = _andarAtual -> -> 255 `ui `uc ]
+"189
+[; ;sensores.c: 189:     }
+}
+[e :U 381 ]
+[e :U 379 ]
+[e :U 377 ]
+[e :U 375 ]
+"191
+[; ;sensores.c: 191:     posicaoAtual = (uint16_t)(posicaoNumerador / 2150L);
+[e = _posicaoAtual -> / _posicaoNumerador -> 2150 `l `us ]
+"192
+[; ;sensores.c: 192: }
 [e :UE 363 ]
 }
-"134
-[; ;sensores.c: 134: uint8_t Sensores_ObterAndar(void)
+"194
+[; ;sensores.c: 194: uint8_t Sensores_ObterAndar(void)
 [v _Sensores_ObterAndar `(uc ~T0 @X0 1 ef ]
-"135
-[; ;sensores.c: 135: {
+"195
+[; ;sensores.c: 195: {
 {
 [e :U _Sensores_ObterAndar ]
 [f ]
-"136
-[; ;sensores.c: 136:     return andarAtual;
+"196
+[; ;sensores.c: 196:     return andarAtual;
 [e ) _andarAtual ]
-[e $UE 376  ]
-"137
-[; ;sensores.c: 137: }
-[e :UE 376 ]
+[e $UE 382  ]
+"197
+[; ;sensores.c: 197: }
+[e :UE 382 ]
 }
-"139
-[; ;sensores.c: 139: uint16_t Sensores_ObterPosicao(void)
+"199
+[; ;sensores.c: 199: uint16_t Sensores_ObterPosicao(void)
 [v _Sensores_ObterPosicao `(us ~T0 @X0 1 ef ]
-"140
-[; ;sensores.c: 140: {
+"200
+[; ;sensores.c: 200: {
 {
 [e :U _Sensores_ObterPosicao ]
 [f ]
-"141
-[; ;sensores.c: 141:     return posicaoAtual;
+"201
+[; ;sensores.c: 201:     return posicaoAtual;
 [e ) _posicaoAtual ]
-[e $UE 377  ]
-"142
-[; ;sensores.c: 142: }
-[e :UE 377 ]
+[e $UE 383  ]
+"202
+[; ;sensores.c: 202: }
+[e :UE 383 ]
 }
-"144
-[; ;sensores.c: 144: uint16_t Sensores_ObterVelocidade(void)
+"204
+[; ;sensores.c: 204: uint16_t Sensores_ObterVelocidade(void)
 [v _Sensores_ObterVelocidade `(us ~T0 @X0 1 ef ]
-"145
-[; ;sensores.c: 145: {
+"205
+[; ;sensores.c: 205: {
 {
 [e :U _Sensores_ObterVelocidade ]
 [f ]
-"147
-[; ;sensores.c: 147:     return 0;
-[e ) -> -> 0 `i `us ]
-[e $UE 378  ]
-"148
-[; ;sensores.c: 148: }
-[e :UE 378 ]
+"206
+[; ;sensores.c: 206:     return velocidadeAtual;
+[e ) _velocidadeAtual ]
+[e $UE 384  ]
+"207
+[; ;sensores.c: 207: }
+[e :UE 384 ]
 }

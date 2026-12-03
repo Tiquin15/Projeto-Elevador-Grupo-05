@@ -3,4 +3,5 @@ controle.c  \
 controle.h  \
 elevador.h  \
 motor.h  \
-sensores.h 
+sensores.h  \
+tempo.h 

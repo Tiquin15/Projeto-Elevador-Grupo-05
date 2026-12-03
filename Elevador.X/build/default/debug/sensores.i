@@ -150,6 +150,17 @@ typedef struct
 
 } EstadoElevador_t;
 # 4 "sensores.c" 2
+# 1 "./tempo.h" 1
+
+
+
+
+
+
+void Tempo_Initialize(void);
+uint32_t Tempo_Millis(void);
+uint32_t Tempo_Decorrido(uint32_t instanteInicial);
+# 5 "sensores.c" 2
 # 1 "./mcc_generated_files/mcc.h" 1
 # 49 "./mcc_generated_files/mcc.h"
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/xc.h" 1 3
@@ -4754,7 +4765,7 @@ void SYSTEM_Initialize(void);
 void OSCILLATOR_Initialize(void);
 # 105 "./mcc_generated_files/mcc.h"
 void WDT_Initialize(void);
-# 5 "sensores.c" 2
+# 6 "sensores.c" 2
 
 
 static volatile uint8_t eventoS1 = 0;
@@ -4763,9 +4774,14 @@ static volatile uint8_t eventoS2 = 0;
 
 static volatile uint8_t andarAtual = 255u;
 static volatile uint16_t posicaoAtual = 0;
-# 24 "sensores.c"
+# 31 "sensores.c"
 static int32_t posicaoNumerador = 0;
 static uint8_t encoderAnterior = 0;
+
+
+static uint32_t instantePulsoAnterior = 0;
+static uint16_t velocidadeAtual = 0;
+static uint8_t primeiroPulso = 1;
 
 
 static void Sensores_S1_Interrupcao(void)
@@ -4789,53 +4805,96 @@ void Sensores_Initialize(void)
 
     posicaoNumerador = 0;
 
+    velocidadeAtual = 0;
+    instantePulsoAnterior = Tempo_Millis();
+    primeiroPulso = 1;
 
     IOCBF0_SetInterruptHandler(Sensores_S1_Interrupcao);
     IOCBF3_SetInterruptHandler(Sensores_S2_Interrupcao);
 
-
     encoderAnterior = PORTAbits.RA4;
-
 
     Sensores_Processar();
 }
 
 void Sensores_Processar(void)
 {
-    uint8_t s1;
-    uint8_t s2;
-    uint8_t s3;
-    uint8_t s4;
+    uint8_t s1, s2, s3, s4;
     uint8_t encoderAtual;
 
+    uint32_t instanteAtual;
+    uint32_t intervaloPulso;
 
     s1 = (PORTBbits.RB0 == 0);
     s2 = (PORTBbits.RB3 == 0);
     s3 = CMP1_GetOutputStatus();
     s4 = CMP2_GetOutputStatus();
 
-
     eventoS1 = 0;
     eventoS2 = 0;
 
-
     encoderAtual = PORTAbits.RA4;
+    instanteAtual = Tempo_Millis();
+
+
+
 
     if ((encoderAtual != 0) && (encoderAnterior == 0))
     {
+
+
 
         if (PORTAbits.RA7 != 0)
         {
             posicaoNumerador += 1800L;
         }
-
         else
         {
             posicaoNumerador -= 1800L;
         }
+
+
+
+
+        if (primeiroPulso == 0)
+        {
+            intervaloPulso = instanteAtual - instantePulsoAnterior;
+
+            if ((intervaloPulso > 0) &&
+                (intervaloPulso <= 250UL))
+            {
+                velocidadeAtual =
+                    (uint16_t)((8372UL +
+                    (intervaloPulso / 2UL)) / intervaloPulso);
+
+                if (velocidadeAtual > 511)
+                {
+                    velocidadeAtual = 511;
+                }
+            }
+            else
+            {
+                velocidadeAtual = 0;
+            }
+        }
+
+        instantePulsoAnterior = instanteAtual;
+        primeiroPulso = 0;
     }
 
     encoderAnterior = encoderAtual;
+
+
+
+
+    if ((instanteAtual - instantePulsoAnterior) >
+        250UL)
+    {
+        velocidadeAtual = 0;
+        primeiroPulso = 1;
+    }
+
+
 
 
     if (posicaoNumerador < 0)
@@ -4847,6 +4906,8 @@ void Sensores_Processar(void)
     {
         posicaoNumerador = 180L * 2150L;
     }
+
+
 
 
     if (s1)
@@ -4869,7 +4930,10 @@ void Sensores_Processar(void)
         andarAtual = 3;
         posicaoNumerador = 180L * 2150L;
     }
-
+    else
+    {
+        andarAtual = 255u;
+    }
 
     posicaoAtual = (uint16_t)(posicaoNumerador / 2150L);
 }
@@ -4886,6 +4950,5 @@ uint16_t Sensores_ObterPosicao(void)
 
 uint16_t Sensores_ObterVelocidade(void)
 {
-
-    return 0;
+    return velocidadeAtual;
 }
