@@ -11,10 +11,6 @@
 # All addresses and the length are given in unqualified hexadecimal
 # in delta units.  Any other numeric values are decimal.
 %PSECTS
-$C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_15.o
-reset_vec CODE 0 0 0 2 2 1
-end_init CODE 0 4F 4F 2 2 1
-config CONFIG 4 8007 8007 2 2 1
 $dist/default/debug\Elevador.X.debug.o
 cinit CODE 0 51 51 24 2 1
 text1 CODE 0 10D 10D 28 2 1
@@ -72,6 +68,10 @@ dataBANK0 BANK0 1 6C 6C 3 1 1
 dataCOMMON COMMON 1 7D 7D 1 1 1
 clrtext CODE 0 234 234 6 2 1
 bssCOMMON COMMON 1 70 70 9 1 1
+config CONFIG 4 8007 8007 2 2 1
+$C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
+reset_vec CODE 0 0 0 2 2 1
+end_init CODE 0 4F 4F 2 2 1
 config CONFIG 4 8007 8007 2 2 1
 # %UNUSED Section
 # This section enumerates the unused ranges of each CLASS. Each entry
@@ -148,32 +148,32 @@ STRING 294-FFF 2
 # All other numeric values are in decimal.
 %LINETAB
 $dist/default/debug\Elevador.X.debug.o
-51 cinit CODE >7052:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-51 cinit CODE >7055:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-51 cinit CODE >7173:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-54 cinit CODE >7174:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-55 cinit CODE >7178:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-58 cinit CODE >7179:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-59 cinit CODE >7180:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-5C cinit CODE >7181:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-5D cinit CODE >7182:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-60 cinit CODE >7183:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-61 cinit CODE >7200:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-62 cinit CODE >7201:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-63 cinit CODE >7202:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-64 cinit CODE >7203:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-65 cinit CODE >7204:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-66 cinit CODE >7205:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-69 cinit CODE >7209:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-6A cinit CODE >7210:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-6B cinit CODE >7211:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-6C cinit CODE >7212:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-6D cinit CODE >7213:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-6E cinit CODE >7214:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-71 cinit CODE >7220:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-71 cinit CODE >7222:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-72 cinit CODE >7223:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-73 cinit CODE >7224:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
+51 cinit CODE >7052:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+51 cinit CODE >7055:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+51 cinit CODE >7173:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+54 cinit CODE >7174:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+55 cinit CODE >7178:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+58 cinit CODE >7179:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+59 cinit CODE >7180:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+5C cinit CODE >7181:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+5D cinit CODE >7182:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+60 cinit CODE >7183:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+61 cinit CODE >7200:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+62 cinit CODE >7201:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+63 cinit CODE >7202:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+64 cinit CODE >7203:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+65 cinit CODE >7204:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+66 cinit CODE >7205:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+69 cinit CODE >7209:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+6A cinit CODE >7210:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+6B cinit CODE >7211:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+6C cinit CODE >7212:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+6D cinit CODE >7213:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+6E cinit CODE >7214:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+71 cinit CODE >7220:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+71 cinit CODE >7222:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+72 cinit CODE >7223:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+73 cinit CODE >7224:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
 4 intentry CODE >52:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/interrupt_manager.c
 A intentry CODE >55:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/interrupt_manager.c
 12 intentry CODE >57:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/interrupt_manager.c
@@ -422,14 +422,14 @@ FD text10 CODE >111:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final El
 1CD maintext CODE >11:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
 1D1 maintext CODE >13:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
 1D1 maintext CODE >15:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
-234 clrtext CODE >7189:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-234 clrtext CODE >7190:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-235 clrtext CODE >7191:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-235 clrtext CODE >7192:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-236 clrtext CODE >7193:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-237 clrtext CODE >7194:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-238 clrtext CODE >7195:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
-239 clrtext CODE >7196:C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_1.s
+234 clrtext CODE >7189:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+234 clrtext CODE >7190:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+235 clrtext CODE >7191:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+235 clrtext CODE >7192:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+236 clrtext CODE >7193:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+237 clrtext CODE >7194:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+238 clrtext CODE >7195:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+239 clrtext CODE >7196:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
 # %SYMTAB Section
 # An enumeration of all symbols in the program.
 # The beginning of the section is indicated by %SYMTAB.
@@ -470,14 +470,14 @@ _TMR2 1A 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _WPUA 20C 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _WPUB 20D 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 __end_of_IOCBF0_SetInterruptHandler 4A4 0 CODE 0 text12 dist/default/debug\Elevador.X.debug.o
-___sp 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_15.o
+___sp 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
 _fila 20 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
 _main 38E 0 CODE 0 maintext dist/default/debug\Elevador.X.debug.o
 btemp 7E 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _IOCBF0_DefaultInterruptHandler 524 0 CODE 0 text35 dist/default/debug\Elevador.X.debug.o
-___stack_hi 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_15.o
-___stack_lo 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_15.o
-start 9E 0 CODE 0 init C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_15.o
+___stack_hi 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
+___stack_lo 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
+start 9E 0 CODE 0 init C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
 _TMR0_InterruptHandler 60 0 BANK0 1 nvBANK0 dist/default/debug\Elevador.X.debug.o
 __end_of_PWM3_LoadDutyValue 298 0 CODE 0 text25 dist/default/debug\Elevador.X.debug.o
 __HbssCOMMON 0 0 ABS 0 bssCOMMON -
@@ -494,12 +494,12 @@ __end_of_spi1_configuration 4DC 0 STRCODE 0 stringtext1 dist/default/debug\Eleva
 _TMR2_Initialize 41C 0 CODE 0 text3 dist/default/debug\Elevador.X.debug.o
 __HdataCOMMON 0 0 ABS 0 dataCOMMON -
 TMR0_SetInterruptHandler@InterruptHandler 79 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
-intlevel0 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_15.o
-intlevel1 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_15.o
-intlevel2 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_15.o
-intlevel3 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_15.o
-intlevel4 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_15.o
-intlevel5 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_15.o
+intlevel0 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
+intlevel1 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
+intlevel2 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
+intlevel3 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
+intlevel4 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
+intlevel5 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
 __LbssCOMMON 0 0 ABS 0 bssCOMMON -
 PWM3_LoadDutyValue@dutyValue 79 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
 wtemp0 7E 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
@@ -541,8 +541,8 @@ __LnvBANK1 0 0 ABS 0 nvBANK1 -
 Motor_SetDirecao@sentido 79 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
 _estadoControle 5E 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
 _OPTION_REG 95 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
-___stackhi 0 0 ABS 0 - C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_15.o
-___stacklo 0 0 ABS 0 - C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_15.o
+___stackhi 0 0 ABS 0 - C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
+___stacklo 0 0 ABS 0 - C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
 _posicaoAtual 55 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
 _indiceColetaInicial 6E 0 BANK0 1 dataBANK0 dist/default/debug\Elevador.X.debug.o
 _EUSART_Initialize 15C 0 CODE 0 text15 dist/default/debug\Elevador.X.debug.o
@@ -572,7 +572,7 @@ __end_of_EUSART_DefaultOverrunErrorHandler 504 0 CODE 0 text38 dist/default/debu
 _IOCBF0_InterruptHandler 68 0 BANK0 1 nvBANK0 dist/default/debug\Elevador.X.debug.o
 _IOCBF3_SetInterruptHandler 48C 0 CODE 0 text11 dist/default/debug\Elevador.X.debug.o
 _WDTCON 97 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
-___int_sp 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_15.o
+___int_sp 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
 __end_of_PWM3_Initialize 41C 0 CODE 0 text9 dist/default/debug\Elevador.X.debug.o
 __Hbank0 0 0 ABS 0 bank0 -
 __Hbank1 0 0 ABS 0 bank1 -
@@ -737,7 +737,7 @@ __end_of_Sensores_S2_Interrupcao 4F4 0 CODE 0 text33 dist/default/debug\Elevador
 __HnvBANK0 0 0 ABS 0 nvBANK0 -
 __HnvBANK1 0 0 ABS 0 nvBANK1 -
 __Lintentry 8 0 CODE 0 intentry -
-reset_vec 0 0 CODE 0 reset_vec C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_15.o
+reset_vec 0 0 CODE 0 reset_vec C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
 _CCPTMRS0bits 29E 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 __pdataBANK0 6C 0 BANK0 1 dataBANK0 dist/default/debug\Elevador.X.debug.o
 ltemp0a 80 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
@@ -872,8 +872,8 @@ _eventoS2 5C 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
 __Lreset_vec 0 0 CODE 0 reset_vec -
 __Hstringtext1 0 0 ABS 0 stringtext1 -
 _eusartRxStatusBuffer 2F 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
-___heap_hi 0 0 ABS 0 - C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_15.o
-___heap_lo 0 0 ABS 0 - C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_15.o
+___heap_hi 0 0 ABS 0 - C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
+___heap_lo 0 0 ABS 0 - C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
 _andarProcessado 7D 0 COMMON 1 dataCOMMON dist/default/debug\Elevador.X.debug.o
 __end_of_IOCBF0_DefaultInterruptHandler 526 0 CODE 0 text35 dist/default/debug\Elevador.X.debug.o
 _IOCBF0_ISR 370 0 CODE 0 text34 dist/default/debug\Elevador.X.debug.o
@@ -936,8 +936,8 @@ _eusartRxTail 77 0 COMMON 1 bssCOMMON dist/default/debug\Elevador.X.debug.o
 __end_of_IOCBF0_ISR 38E 0 CODE 0 text34 dist/default/debug\Elevador.X.debug.o
 __end_of_IOCBF3_ISR 370 0 CODE 0 text31 dist/default/debug\Elevador.X.debug.o
 ttemp0a 7F 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
-___int_stack_hi 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_15.o
-___int_stack_lo 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcCs9oo.2\driver_tmp_15.o
+___int_stack_hi 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
+___int_stack_lo 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
 __end_of_EUSART_SetRxInterruptHandler 4B0 0 CODE 0 text16 dist/default/debug\Elevador.X.debug.o
 _OSCILLATOR_Initialize 44C 0 CODE 0 text13 dist/default/debug\Elevador.X.debug.o
 __end_of_TMR2_Initialize 42C 0 CODE 0 text3 dist/default/debug\Elevador.X.debug.o

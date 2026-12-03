@@ -1,7 +1,7 @@
 
 
 Microchip MPLAB XC8 Assembler V3.10 build 20250813170317 
-                                                                                               Thu Dec  3 16:46:29 2026
+                                                                                               Thu Dec  3 16:55:51 2026
 
 Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1 
      1                           	processor	16F1827
@@ -4015,8 +4015,8 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   4009                           ;main.c: 9:     Motor_Parar();
   4010     01CA  3182  222D  3181   	fcall	_Motor_Parar
   4011                           
-  4012                           ;main.c: 11:     Motor_SetDirecao(1u);
-  4013     01CD  3001               	movlw	1
+  4012                           ;main.c: 11:     Motor_SetDirecao(0u);
+  4013     01CD  3000               	movlw	0
   4014     01CE  3181  21F9  3181   	fcall	_Motor_SetDirecao
   4015     01D1                     l577:	
   4016                           ;main.c: 13:     while (1)
@@ -7307,7 +7307,7 @@ DATA                 0      0      97      0.0%
 
 
 Microchip Technology PIC Macro Assembler V3.10 build 20250813170317 
-Symbol Table                                                                                   Thu Dec  3 16:46:29 2026
+Symbol Table                                                                                   Thu Dec  3 16:55:51 2026
 
                 ?_EUSART_SetRxInterruptHandler 0079               ??_IOCBF3_DefaultInterruptHandler 0079  
               ?_IOCBF3_DefaultInterruptHandler 0079                                             l42 022C  

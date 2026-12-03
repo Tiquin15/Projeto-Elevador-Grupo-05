@@ -503,8 +503,8 @@ Version 4.0 HI-TECH Software Intermediate Code
 [; ;main.c: 9:     Motor_Parar();
 [e ( _Motor_Parar ..  ]
 "11
-[; ;main.c: 11:     Motor_SetDirecao(1u);
-[e ( _Motor_SetDirecao (1 -> -> 1 `ui `uc ]
+[; ;main.c: 11:     Motor_SetDirecao(0u);
+[e ( _Motor_SetDirecao (1 -> -> 0 `ui `uc ]
 "13
 [; ;main.c: 13:     while (1)
 [e :U 361 ]
