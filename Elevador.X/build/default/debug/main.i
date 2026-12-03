@@ -4723,7 +4723,8 @@ void main(void)
 
     Motor_Parar();
 
-    Motor_SetDirecao(0u);
+    Motor_SetDirecao(1u);
+    Motor_SetDuty(1023);
 
     while (1)
     {

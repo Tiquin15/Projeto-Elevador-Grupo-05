@@ -12,64 +12,65 @@
 # in delta units.  Any other numeric values are decimal.
 %PSECTS
 $dist/default/debug\Elevador.X.debug.o
-cinit CODE 0 51 51 24 2 1
-text1 CODE 0 10D 10D 28 2 1
-text2 CODE 0 26E 26E 4 2 1
-text3 CODE 0 20E 20E 8 2 1
-text4 CODE 0 1D4 1D4 D 2 1
-text5 CODE 0 161 161 14 2 1
-text6 CODE 0 23A 23A 6 2 1
-text7 CODE 0 14C 14C 15 2 1
-text8 CODE 0 240 240 6 2 1
-text9 CODE 0 205 205 9 2 1
-text10 CODE 0 DE DE 2F 2 1
-text11 CODE 0 246 246 6 2 1
-text12 CODE 0 24C 24C 6 2 1
-text13 CODE 0 226 226 7 2 1
-text14 CODE 0 272 272 4 2 1
-text15 CODE 0 AE AE 30 2 1
-text16 CODE 0 252 252 6 2 1
-text17 CODE 0 258 258 6 2 1
-text18 CODE 0 25E 25E 6 2 1
-text19 CODE 0 264 264 6 2 1
-text20 CODE 0 1E1 1E1 C 2 1
-text21 CODE 0 1ED 1ED C 2 1
-text22 CODE 0 216 216 8 2 1
-text23 CODE 0 1F9 1F9 C 2 1
-text24 CODE 0 22D 22D 7 2 1
-text25 CODE 0 135 135 17 2 1
-text27 CODE 0 199 199 10 2 1
-text28 CODE 0 290 290 1 2 1
-text29 CODE 0 21E 21E 8 2 1
-text30 CODE 0 188 188 11 2 1
-text31 CODE 0 1A9 1A9 F 2 1
-text32 CODE 0 291 291 1 2 1
-text33 CODE 0 276 276 4 2 1
-text34 CODE 0 1B8 1B8 F 2 1
-text35 CODE 0 292 292 1 2 1
-text36 CODE 0 27A 27A 4 2 1
-text37 CODE 0 75 75 39 2 1
-text38 CODE 0 27E 27E 4 2 1
-text39 CODE 0 293 293 1 2 1
-text40 CODE 0 282 282 4 2 1
-text41 CODE 0 175 175 13 2 1
-text42 CODE 0 289 289 3 2 1
-text43 CODE 0 28C 28C 3 2 1
-nvBANK0 BANK0 1 60 60 C 1 1
-nvBANK1 BANK1 1 A0 A0 4 1 1
-idataCOMMON CODE 0 28F 28F 1 2 1
-maintext CODE 0 1C7 1C7 D 2 1
-cstackCOMMON COMMON 1 79 79 4 1 1
-stringtext1 STRCODE 0 26A 26A 4 2 1
+cinit CODE 0 51 51 23 2 1
+text1 CODE 0 10C 10C 28 2 1
+text2 CODE 0 28A 28A 4 2 1
+text3 CODE 0 22A 22A 8 2 1
+text4 CODE 0 1F0 1F0 D 2 1
+text5 CODE 0 189 189 14 2 1
+text6 CODE 0 256 256 6 2 1
+text7 CODE 0 14B 14B 15 2 1
+text8 CODE 0 25C 25C 6 2 1
+text9 CODE 0 221 221 9 2 1
+text10 CODE 0 DD DD 2F 2 1
+text11 CODE 0 262 262 6 2 1
+text12 CODE 0 268 268 6 2 1
+text13 CODE 0 242 242 7 2 1
+text14 CODE 0 28E 28E 4 2 1
+text15 CODE 0 AD AD 30 2 1
+text16 CODE 0 26E 26E 6 2 1
+text17 CODE 0 274 274 6 2 1
+text18 CODE 0 27A 27A 6 2 1
+text19 CODE 0 280 280 6 2 1
+text20 CODE 0 1FD 1FD C 2 1
+text21 CODE 0 209 209 C 2 1
+text22 CODE 0 232 232 8 2 1
+text23 CODE 0 160 160 15 2 1
+text24 CODE 0 215 215 C 2 1
+text25 CODE 0 249 249 7 2 1
+text26 CODE 0 134 134 17 2 1
+text28 CODE 0 1C2 1C2 10 2 1
+text29 CODE 0 2AC 2AC 1 2 1
+text30 CODE 0 23A 23A 8 2 1
+text31 CODE 0 1B1 1B1 11 2 1
+text32 CODE 0 1D2 1D2 F 2 1
+text33 CODE 0 2AD 2AD 1 2 1
+text34 CODE 0 292 292 4 2 1
+text35 CODE 0 1E1 1E1 F 2 1
+text36 CODE 0 2AE 2AE 1 2 1
+text37 CODE 0 296 296 4 2 1
+text38 CODE 0 74 74 39 2 1
+text39 CODE 0 29A 29A 4 2 1
+text40 CODE 0 2AF 2AF 1 2 1
+text41 CODE 0 29E 29E 4 2 1
+text42 CODE 0 19D 19D 14 2 1
+text43 CODE 0 2A5 2A5 3 2 1
+text44 CODE 0 2A8 2A8 3 2 1
+nvBANK0 BANK0 1 62 62 A 1 1
+nvBANK1 BANK1 1 A0 A0 6 1 1
+idataCOMMON CODE 0 2AB 2AB 1 2 1
+maintext CODE 0 175 175 14 2 1
+cstackCOMMON COMMON 1 77 77 6 1 1
+stringtext1 STRCODE 0 286 286 4 2 1
 intentry CODE 0 4 4 4B 2 1
-bssBANK0 BANK0 1 20 20 40 1 1
-idataBANK0 CODE 0 286 286 3 2 1
+bssBANK0 BANK0 1 20 20 42 1 1
+idataBANK0 CODE 0 2A2 2A2 3 2 1
 dataBANK0 BANK0 1 6C 6C 3 1 1
 dataCOMMON COMMON 1 7D 7D 1 1 1
-clrtext CODE 0 234 234 6 2 1
-bssCOMMON COMMON 1 70 70 9 1 1
+clrtext CODE 0 250 250 6 2 1
+bssCOMMON COMMON 1 70 70 7 1 1
 config CONFIG 4 8007 8007 2 2 1
-$C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
+$C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_15.o
 reset_vec CODE 0 0 0 2 2 1
 end_init CODE 0 4F 4F 2 2 1
 config CONFIG 4 8007 8007 2 2 1
@@ -80,19 +81,19 @@ config CONFIG 4 8007 8007 2 2 1
 # Addresses given in the range are in hexadecimal and units of delta.
 %UNUSED
 RAM 6F-6F 1
-RAM A4-EF 1
+RAM A6-EF 1
 RAM 120-16F 1
 RAM 1A0-1EF 1
 RAM 220-24F 1
 BANK0 6F-6F 1
-BANK1 A4-EF 1
+BANK1 A6-EF 1
 BANK2 120-16F 1
 BANK3 1A0-1EF 1
 BANK4 220-24F 1
 CONST 2-3 2
-CONST 294-FFF 2
+CONST 2B0-FFF 2
 ENTRY 2-3 2
-ENTRY 294-FFF 2
+ENTRY 2B0-FFF 2
 IDLOC 8000-8003 2
 SFR10 500-56F 1
 SFR11 580-5EF 1
@@ -117,7 +118,7 @@ SFR29 E80-EEF 1
 SFR30 F00-F6F 1
 SFR31 F80-FEF 1
 CODE 2-3 2
-CODE 294-FFF 2
+CODE 2B0-FFF 2
 SFR0 0-1F 1
 SFR1 80-9F 1
 SFR2 100-11F 1
@@ -131,9 +132,9 @@ SFR9 480-4EF 1
 BIGRAM 2000-216F 1
 EEDATA F000-F0FF 2
 STRCODE 2-3 2
-STRCODE 294-FFF 2
+STRCODE 2B0-FFF 2
 STRING 2-3 2
-STRING 294-FFF 2
+STRING 2B0-FFF 2
 # %LINETAB Section
 # This section enumerates the file/line to address mappings.
 # The beginning of the section is indicated by %LINETAB.
@@ -148,32 +149,33 @@ STRING 294-FFF 2
 # All other numeric values are in decimal.
 %LINETAB
 $dist/default/debug\Elevador.X.debug.o
-51 cinit CODE >7052:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-51 cinit CODE >7055:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-51 cinit CODE >7173:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-54 cinit CODE >7174:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-55 cinit CODE >7178:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-58 cinit CODE >7179:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-59 cinit CODE >7180:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-5C cinit CODE >7181:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-5D cinit CODE >7182:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-60 cinit CODE >7183:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-61 cinit CODE >7200:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-62 cinit CODE >7201:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-63 cinit CODE >7202:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-64 cinit CODE >7203:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-65 cinit CODE >7204:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-66 cinit CODE >7205:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-69 cinit CODE >7209:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-6A cinit CODE >7210:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-6B cinit CODE >7211:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-6C cinit CODE >7212:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-6D cinit CODE >7213:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-6E cinit CODE >7214:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-71 cinit CODE >7220:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-71 cinit CODE >7222:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-72 cinit CODE >7223:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-73 cinit CODE >7224:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+51 cinit CODE >7054:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+51 cinit CODE >7057:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+51 cinit CODE >7175:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+54 cinit CODE >7176:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+55 cinit CODE >7180:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+58 cinit CODE >7181:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+59 cinit CODE >7182:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+5C cinit CODE >7183:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+5D cinit CODE >7184:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+60 cinit CODE >7185:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+61 cinit CODE >7202:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+62 cinit CODE >7203:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+63 cinit CODE >7204:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+64 cinit CODE >7205:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+65 cinit CODE >7206:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+66 cinit CODE >7207:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+67 cinit CODE >7208:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+68 cinit CODE >7212:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+69 cinit CODE >7213:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+6A cinit CODE >7214:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+6B cinit CODE >7215:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+6C cinit CODE >7216:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+6D cinit CODE >7217:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+70 cinit CODE >7223:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+70 cinit CODE >7225:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+71 cinit CODE >7226:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+72 cinit CODE >7227:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
 4 intentry CODE >52:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/interrupt_manager.c
 A intentry CODE >55:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/interrupt_manager.c
 12 intentry CODE >57:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/interrupt_manager.c
@@ -187,249 +189,257 @@ A intentry CODE >55:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final El
 40 intentry CODE >73:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/interrupt_manager.c
 4A intentry CODE >75:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/interrupt_manager.c
 4D intentry CODE >78:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/interrupt_manager.c
-28C text43 CODE >85:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
-28C text43 CODE >88:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
-28E text43 CODE >89:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
-289 text42 CODE >85:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
-289 text42 CODE >88:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
-28B text42 CODE >89:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
-175 text41 CODE >197:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-175 text41 CODE >199:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-17E text41 CODE >200:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-180 text41 CODE >200:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-184 text41 CODE >202:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-185 text41 CODE >204:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-187 text41 CODE >205:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-282 text40 CODE >217:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-282 text40 CODE >218:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-285 text40 CODE >219:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-293 text39 CODE >207:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-27E text38 CODE >209:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-27E text38 CODE >212:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-280 text38 CODE >213:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-281 text38 CODE >215:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-75 text37 CODE >173:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-75 text37 CODE >176:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-7A text37 CODE >178:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-7F text37 CODE >179:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-84 text37 CODE >180:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-8A text37 CODE >183:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-8F text37 CODE >184:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-94 text37 CODE >185:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-9A text37 CODE >188:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-A3 text37 CODE >189:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-A9 text37 CODE >190:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-AA text37 CODE >191:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-AD text37 CODE >195:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-27A text36 CODE >40:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
-27A text36 CODE >42:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
-27D text36 CODE >43:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
-292 text35 CODE >158:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-292 text35 CODE >161:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-1B8 text34 CODE >136:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-1B8 text34 CODE >141:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-1BF text34 CODE >143:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-1C4 text34 CODE >145:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-1C6 text34 CODE >146:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-276 text33 CODE >46:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
-276 text33 CODE >48:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
-279 text33 CODE >49:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
-291 text32 CODE >188:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-291 text32 CODE >191:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-1A9 text31 CODE >166:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-1A9 text31 CODE >171:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-1B0 text31 CODE >173:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-1B5 text31 CODE >175:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-1B7 text31 CODE >176:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-188 text30 CODE >119:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-188 text30 CODE >122:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-18D text30 CODE >124:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-190 text30 CODE >127:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-195 text30 CODE >129:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-198 text30 CODE >131:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-21E text29 CODE >9:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\tempo.c
-21E text29 CODE >11:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\tempo.c
-225 text29 CODE >12:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\tempo.c
-290 text28 CODE >129:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
-290 text28 CODE >132:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
-199 text27 CODE >108:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
-199 text27 CODE >112:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
-19A text27 CODE >114:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
-19D text27 CODE >116:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
-1A3 text27 CODE >118:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
-1A8 text27 CODE >122:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
-135 text25 CODE >82:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
-135 text25 CODE >85:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
-140 text25 CODE >88:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
-14B text25 CODE >89:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
-22D text24 CODE >36:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
-22D text24 CODE >38:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
-233 text24 CODE >39:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
-1F9 text23 CODE >12:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
-1FA text23 CODE >14:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
-1FF text23 CODE >17:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
-202 text23 CODE >22:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
-204 text23 CODE >24:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
-216 text22 CODE >67:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
-216 text22 CODE >72:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
-219 text22 CODE >75:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
-21A text22 CODE >78:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
-21B text22 CODE >81:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
-21D text22 CODE >83:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
-1ED text21 CODE >58:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
-1ED text21 CODE >65:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
-1EF text21 CODE >68:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
-1F2 text21 CODE >71:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
-1F4 text21 CODE >74:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
-1F6 text21 CODE >77:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
-1F8 text21 CODE >78:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
-1E1 text20 CODE >58:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
-1E1 text20 CODE >65:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
-1E3 text20 CODE >68:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
-1E6 text20 CODE >71:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
-1E8 text20 CODE >74:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
-1EA text20 CODE >77:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
-1EC text20 CODE >78:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
-264 text19 CODE >229:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-264 text19 CODE >230:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-269 text19 CODE >231:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-25E text18 CODE >221:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-25E text18 CODE >222:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-263 text18 CODE >223:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-258 text17 CODE >225:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-258 text17 CODE >226:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-25D text17 CODE >227:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-252 text16 CODE >234:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-252 text16 CODE >235:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-257 text16 CODE >236:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-AE text15 CODE >83:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-AE text15 CODE >86:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-B0 text15 CODE >87:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-B7 text15 CODE >91:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-BA text15 CODE >94:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-BC text15 CODE >97:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-BE text15 CODE >100:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-C0 text15 CODE >103:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-C1 text15 CODE >106:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-C8 text15 CODE >107:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-CF text15 CODE >108:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-D6 text15 CODE >110:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-D8 text15 CODE >113:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-D9 text15 CODE >114:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-DA text15 CODE >115:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-DB text15 CODE >118:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-DD text15 CODE >119:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
-272 text14 CODE >58:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/fvr.c
-272 text14 CODE >61:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/fvr.c
-275 text14 CODE >62:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/fvr.c
-226 text13 CODE >68:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
-226 text13 CODE >71:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
-229 text13 CODE >73:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
-22A text13 CODE >75:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
-22C text13 CODE >76:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
-24C text12 CODE >151:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-24C text12 CODE >152:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-251 text12 CODE >153:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-246 text11 CODE >181:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-246 text11 CODE >182:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-24B text11 CODE >183:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-DE text10 CODE >58:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-DE text10 CODE >63:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-E0 text10 CODE >64:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-E2 text10 CODE >69:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-E5 text10 CODE >70:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-E7 text10 CODE >75:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-EA text10 CODE >76:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-EC text10 CODE >81:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-EE text10 CODE >82:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-EF text10 CODE >83:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-F1 text10 CODE >89:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-F4 text10 CODE >90:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-F6 text10 CODE >96:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-F8 text10 CODE >98:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-F9 text10 CODE >100:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-FA text10 CODE >102:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-FB text10 CODE >104:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-FC text10 CODE >106:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-FD text10 CODE >111:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-104 text10 CODE >112:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-10B text10 CODE >115:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-10C text10 CODE >117:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
-205 text9 CODE >64:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
-205 text9 CODE >69:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
-208 text9 CODE >72:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
-209 text9 CODE >75:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
-20A text9 CODE >78:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
-20D text9 CODE >80:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
-240 text8 CODE >153:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
-240 text8 CODE >155:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
-245 text8 CODE >156:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
-14C text7 CODE >62:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
-14C text7 CODE >65:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
-14F text7 CODE >66:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
-151 text7 CODE >67:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
-153 text7 CODE >68:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
-155 text7 CODE >69:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
-15C text7 CODE >70:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
-15E text7 CODE >71:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
-160 text7 CODE >72:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
-23A text6 CODE >125:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
-23A text6 CODE >126:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
-23F text6 CODE >127:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
-161 text5 CODE >64:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
-161 text5 CODE >69:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
-166 text5 CODE >72:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
-169 text5 CODE >75:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
-16B text5 CODE >78:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
-16C text5 CODE >81:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
-16D text5 CODE >84:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
-174 text5 CODE >85:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
-1D4 text4 CODE >63:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
-1D4 text4 CODE >68:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
-1D6 text4 CODE >71:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
-1D8 text4 CODE >74:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
-1D9 text4 CODE >77:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
-1DA text4 CODE >80:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
-1DE text4 CODE >83:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
-1E0 text4 CODE >84:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
-20E text3 CODE >62:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr2.c
-20E text3 CODE >67:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr2.c
-211 text3 CODE >70:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr2.c
-212 text3 CODE >73:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr2.c
-213 text3 CODE >76:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr2.c
-215 text3 CODE >77:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr2.c
-26E text2 CODE >78:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
-26E text2 CODE >81:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
-271 text2 CODE >82:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
-10D text1 CODE >50:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
-10D text1 CODE >53:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
-110 text1 CODE >54:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
-113 text1 CODE >55:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
-116 text1 CODE >56:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
-119 text1 CODE >57:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
-11C text1 CODE >58:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
-11F text1 CODE >59:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
-122 text1 CODE >60:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
-125 text1 CODE >61:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
-128 text1 CODE >62:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
-12B text1 CODE >63:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
-12E text1 CODE >64:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
-131 text1 CODE >65:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
-134 text1 CODE >66:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
-1C7 maintext CODE >5:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
-1C7 maintext CODE >7:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
-1CA maintext CODE >9:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
-1CD maintext CODE >11:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
-1D1 maintext CODE >13:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
-1D1 maintext CODE >15:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
-234 clrtext CODE >7189:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-234 clrtext CODE >7190:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-235 clrtext CODE >7191:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-235 clrtext CODE >7192:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-236 clrtext CODE >7193:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-237 clrtext CODE >7194:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-238 clrtext CODE >7195:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
-239 clrtext CODE >7196:C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_1.s
+2A8 text44 CODE >85:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
+2A8 text44 CODE >88:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
+2AA text44 CODE >89:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
+2A5 text43 CODE >85:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
+2A5 text43 CODE >88:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
+2A7 text43 CODE >89:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
+19D text42 CODE >197:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+19D text42 CODE >199:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+1A6 text42 CODE >200:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+1A8 text42 CODE >200:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+1AC text42 CODE >202:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+1AD text42 CODE >204:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+1B0 text42 CODE >205:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+29E text41 CODE >217:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+29E text41 CODE >218:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+2A1 text41 CODE >219:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+2AF text40 CODE >207:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+29A text39 CODE >209:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+29A text39 CODE >212:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+29C text39 CODE >213:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+29D text39 CODE >215:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+74 text38 CODE >173:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+74 text38 CODE >176:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+79 text38 CODE >178:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+7E text38 CODE >179:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+83 text38 CODE >180:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+89 text38 CODE >183:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+8E text38 CODE >184:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+93 text38 CODE >185:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+99 text38 CODE >188:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+A2 text38 CODE >189:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+A8 text38 CODE >190:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+A9 text38 CODE >191:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+AC text38 CODE >195:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+296 text37 CODE >40:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
+296 text37 CODE >42:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
+299 text37 CODE >43:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
+2AE text36 CODE >158:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+2AE text36 CODE >161:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+1E1 text35 CODE >136:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+1E1 text35 CODE >141:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+1E8 text35 CODE >143:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+1ED text35 CODE >145:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+1EF text35 CODE >146:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+292 text34 CODE >46:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
+292 text34 CODE >48:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
+295 text34 CODE >49:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
+2AD text33 CODE >188:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+2AD text33 CODE >191:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+1D2 text32 CODE >166:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+1D2 text32 CODE >171:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+1D9 text32 CODE >173:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+1DE text32 CODE >175:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+1E0 text32 CODE >176:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+1B1 text31 CODE >119:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+1B1 text31 CODE >122:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+1B6 text31 CODE >124:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+1B9 text31 CODE >127:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+1BE text31 CODE >129:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+1C1 text31 CODE >131:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+23A text30 CODE >9:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\tempo.c
+23A text30 CODE >11:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\tempo.c
+241 text30 CODE >12:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\tempo.c
+2AC text29 CODE >129:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+2AC text29 CODE >132:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+1C2 text28 CODE >108:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+1C2 text28 CODE >112:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+1C3 text28 CODE >114:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+1C6 text28 CODE >116:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+1CC text28 CODE >118:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+1D1 text28 CODE >122:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+134 text26 CODE >82:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
+134 text26 CODE >85:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
+13F text26 CODE >88:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
+14A text26 CODE >89:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
+249 text25 CODE >36:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
+249 text25 CODE >38:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
+24F text25 CODE >39:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
+215 text24 CODE >12:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
+216 text24 CODE >14:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
+21B text24 CODE >17:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
+21E text24 CODE >22:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
+220 text24 CODE >24:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
+160 text23 CODE >26:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
+160 text23 CODE >28:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
+163 text23 CODE >28:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
+165 text23 CODE >28:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
+169 text23 CODE >30:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
+16D text23 CODE >33:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
+174 text23 CODE >34:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
+232 text22 CODE >67:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
+232 text22 CODE >72:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
+235 text22 CODE >75:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
+236 text22 CODE >78:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
+237 text22 CODE >81:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
+239 text22 CODE >83:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
+209 text21 CODE >58:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
+209 text21 CODE >65:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
+20B text21 CODE >68:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
+20E text21 CODE >71:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
+210 text21 CODE >74:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
+212 text21 CODE >77:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
+214 text21 CODE >78:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
+1FD text20 CODE >58:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
+1FD text20 CODE >65:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
+1FF text20 CODE >68:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
+202 text20 CODE >71:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
+204 text20 CODE >74:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
+206 text20 CODE >77:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
+208 text20 CODE >78:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
+280 text19 CODE >229:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+280 text19 CODE >230:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+285 text19 CODE >231:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+27A text18 CODE >221:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+27A text18 CODE >222:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+27F text18 CODE >223:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+274 text17 CODE >225:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+274 text17 CODE >226:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+279 text17 CODE >227:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+26E text16 CODE >234:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+26E text16 CODE >235:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+273 text16 CODE >236:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+AD text15 CODE >83:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+AD text15 CODE >86:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+AF text15 CODE >87:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+B6 text15 CODE >91:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+B9 text15 CODE >94:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+BB text15 CODE >97:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+BD text15 CODE >100:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+BF text15 CODE >103:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+C0 text15 CODE >106:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+C7 text15 CODE >107:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+CE text15 CODE >108:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+D5 text15 CODE >110:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+D7 text15 CODE >113:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+D8 text15 CODE >114:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+D9 text15 CODE >115:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+DA text15 CODE >118:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+DC text15 CODE >119:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+28E text14 CODE >58:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/fvr.c
+28E text14 CODE >61:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/fvr.c
+291 text14 CODE >62:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/fvr.c
+242 text13 CODE >68:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+242 text13 CODE >71:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+245 text13 CODE >73:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+246 text13 CODE >75:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+248 text13 CODE >76:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+268 text12 CODE >151:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+268 text12 CODE >152:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+26D text12 CODE >153:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+262 text11 CODE >181:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+262 text11 CODE >182:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+267 text11 CODE >183:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+DD text10 CODE >58:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+DD text10 CODE >63:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+DF text10 CODE >64:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+E1 text10 CODE >69:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+E4 text10 CODE >70:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+E6 text10 CODE >75:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+E9 text10 CODE >76:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+EB text10 CODE >81:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+ED text10 CODE >82:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+EE text10 CODE >83:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+F0 text10 CODE >89:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+F3 text10 CODE >90:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+F5 text10 CODE >96:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+F7 text10 CODE >98:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+F8 text10 CODE >100:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+F9 text10 CODE >102:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+FA text10 CODE >104:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+FB text10 CODE >106:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+FC text10 CODE >111:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+103 text10 CODE >112:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+10A text10 CODE >115:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+10B text10 CODE >117:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+221 text9 CODE >64:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
+221 text9 CODE >69:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
+224 text9 CODE >72:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
+225 text9 CODE >75:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
+226 text9 CODE >78:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
+229 text9 CODE >80:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
+25C text8 CODE >153:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+25C text8 CODE >155:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+261 text8 CODE >156:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+14B text7 CODE >62:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+14B text7 CODE >65:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+14E text7 CODE >66:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+150 text7 CODE >67:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+152 text7 CODE >68:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+154 text7 CODE >69:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+15B text7 CODE >70:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+15D text7 CODE >71:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+15F text7 CODE >72:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+256 text6 CODE >125:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+256 text6 CODE >126:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+25B text6 CODE >127:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+189 text5 CODE >64:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+189 text5 CODE >69:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+18E text5 CODE >72:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+191 text5 CODE >75:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+193 text5 CODE >78:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+194 text5 CODE >81:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+195 text5 CODE >84:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+19C text5 CODE >85:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+1F0 text4 CODE >63:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
+1F0 text4 CODE >68:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
+1F2 text4 CODE >71:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
+1F4 text4 CODE >74:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
+1F5 text4 CODE >77:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
+1F6 text4 CODE >80:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
+1FA text4 CODE >83:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
+1FC text4 CODE >84:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
+22A text3 CODE >62:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr2.c
+22A text3 CODE >67:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr2.c
+22D text3 CODE >70:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr2.c
+22E text3 CODE >73:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr2.c
+22F text3 CODE >76:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr2.c
+231 text3 CODE >77:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr2.c
+28A text2 CODE >78:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+28A text2 CODE >81:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+28D text2 CODE >82:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+10C text1 CODE >50:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+10C text1 CODE >53:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+10F text1 CODE >54:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+112 text1 CODE >55:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+115 text1 CODE >56:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+118 text1 CODE >57:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+11B text1 CODE >58:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+11E text1 CODE >59:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+121 text1 CODE >60:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+124 text1 CODE >61:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+127 text1 CODE >62:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+12A text1 CODE >63:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+12D text1 CODE >64:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+130 text1 CODE >65:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+133 text1 CODE >66:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+175 maintext CODE >5:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
+175 maintext CODE >7:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
+178 maintext CODE >9:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
+17B maintext CODE >11:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
+17F maintext CODE >12:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
+186 maintext CODE >14:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
+186 maintext CODE >16:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
+250 clrtext CODE >7191:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+250 clrtext CODE >7192:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+251 clrtext CODE >7193:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+251 clrtext CODE >7194:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+252 clrtext CODE >7195:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+253 clrtext CODE >7196:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+254 clrtext CODE >7197:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
+255 clrtext CODE >7198:C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_1.s
 # %SYMTAB Section
 # An enumeration of all symbols in the program.
 # The beginning of the section is indicated by %SYMTAB.
@@ -445,9 +455,9 @@ FD text10 CODE >111:D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final El
 ___latbits 1 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 __LdataBANK0 0 0 ABS 0 dataBANK0 -
 _sentidoAtual 72 0 COMMON 1 bssCOMMON dist/default/debug\Elevador.X.debug.o
-__end_of_IOCBF3_SetInterruptHandler 498 0 CODE 0 text11 dist/default/debug\Elevador.X.debug.o
-__Hspace_0 294 0 ABS 0 - -
-__Hspace_1 A4 0 ABS 0 - -
+__end_of_IOCBF3_SetInterruptHandler 4D0 0 CODE 0 text11 dist/default/debug\Elevador.X.debug.o
+__Hspace_0 2B0 0 ABS 0 - -
+__Hspace_1 A6 0 ABS 0 - -
 __Hspace_2 0 0 ABS 0 - -
 __Hspace_3 0 0 ABS 0 - -
 __Hspace_4 10010 0 ABS 0 - -
@@ -458,9 +468,10 @@ _CM2CON0 113 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _CM2CON1 114 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 __Heeprom_data 0 0 EEDATA 3 eeprom_data -
 _T1CONbits 18 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
-__end_of_PIN_MANAGER_IOC 332 0 CODE 0 text30 dist/default/debug\Elevador.X.debug.o
+__end_of_PIN_MANAGER_IOC 384 0 CODE 0 text31 dist/default/debug\Elevador.X.debug.o
 __L__absolute__ 0 0 ABS 0 __absolute__ -
-__end_of_WDT_Initialize 4E4 0 CODE 0 text2 dist/default/debug\Elevador.X.debug.o
+__end_of_Motor_SetDuty 2EA 0 CODE 0 text23 dist/default/debug\Elevador.X.debug.o
+__end_of_WDT_Initialize 51C 0 CODE 0 text2 dist/default/debug\Elevador.X.debug.o
 __Hstrings 0 0 ABS 0 strings -
 _EUSART_RxDefaultInterruptHandler 64 0 BANK0 1 nvBANK0 dist/default/debug\Elevador.X.debug.o
 _LATA 10C 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
@@ -469,60 +480,61 @@ _TMR0 15 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _TMR2 1A 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _WPUA 20C 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _WPUB 20D 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
-__end_of_IOCBF0_SetInterruptHandler 4A4 0 CODE 0 text12 dist/default/debug\Elevador.X.debug.o
-___sp 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
+__end_of_IOCBF0_SetInterruptHandler 4DC 0 CODE 0 text12 dist/default/debug\Elevador.X.debug.o
+___sp 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_15.o
 _fila 20 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
-_main 38E 0 CODE 0 maintext dist/default/debug\Elevador.X.debug.o
+_main 2EA 0 CODE 0 maintext dist/default/debug\Elevador.X.debug.o
 btemp 7E 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
-_IOCBF0_DefaultInterruptHandler 524 0 CODE 0 text35 dist/default/debug\Elevador.X.debug.o
-___stack_hi 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
-___stack_lo 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
-start 9E 0 CODE 0 init C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
-_TMR0_InterruptHandler 60 0 BANK0 1 nvBANK0 dist/default/debug\Elevador.X.debug.o
-__end_of_PWM3_LoadDutyValue 298 0 CODE 0 text25 dist/default/debug\Elevador.X.debug.o
+_IOCBF0_DefaultInterruptHandler 55C 0 CODE 0 text36 dist/default/debug\Elevador.X.debug.o
+___stack_hi 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_15.o
+___stack_lo 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_15.o
+Motor_SetDuty@duty 7B 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
+start 9E 0 CODE 0 init C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_15.o
+_TMR0_InterruptHandler 62 0 BANK0 1 nvBANK0 dist/default/debug\Elevador.X.debug.o
+__end_of_PWM3_LoadDutyValue 296 0 CODE 0 text26 dist/default/debug\Elevador.X.debug.o
 __HbssCOMMON 0 0 ABS 0 bssCOMMON -
-__end_of_SPI1_Initialize 2C2 0 CODE 0 text7 dist/default/debug\Elevador.X.debug.o
-__end_of_TMR0_SetInterruptHandler 480 0 CODE 0 text6 dist/default/debug\Elevador.X.debug.o
-_IOCBF3_DefaultInterruptHandler 522 0 CODE 0 text32 dist/default/debug\Elevador.X.debug.o
-__end_of_EUSART_SetFramingErrorHandler 4C8 0 CODE 0 text18 dist/default/debug\Elevador.X.debug.o
-__end_of_EUSART_SetOverrunErrorHandler 4BC 0 CODE 0 text17 dist/default/debug\Elevador.X.debug.o
+__end_of_SPI1_Initialize 2C0 0 CODE 0 text7 dist/default/debug\Elevador.X.debug.o
+__end_of_TMR0_SetInterruptHandler 4B8 0 CODE 0 text6 dist/default/debug\Elevador.X.debug.o
+_IOCBF3_DefaultInterruptHandler 55A 0 CODE 0 text33 dist/default/debug\Elevador.X.debug.o
+__end_of_EUSART_SetFramingErrorHandler 500 0 CODE 0 text18 dist/default/debug\Elevador.X.debug.o
+__end_of_EUSART_SetOverrunErrorHandler 4F4 0 CODE 0 text17 dist/default/debug\Elevador.X.debug.o
 _OPTION_REGbits 95 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 __LidataBANK0 0 0 ABS 0 idataBANK0 -
-__end_of_EUSART_Initialize 1BC 0 CODE 0 text15 dist/default/debug\Elevador.X.debug.o
+__end_of_EUSART_Initialize 1BA 0 CODE 0 text15 dist/default/debug\Elevador.X.debug.o
 __Hpowerup 0 0 CODE 0 powerup -
-__end_of_spi1_configuration 4DC 0 STRCODE 0 stringtext1 dist/default/debug\Elevador.X.debug.o
-_TMR2_Initialize 41C 0 CODE 0 text3 dist/default/debug\Elevador.X.debug.o
+__end_of_spi1_configuration 514 0 STRCODE 0 stringtext1 dist/default/debug\Elevador.X.debug.o
+_TMR2_Initialize 454 0 CODE 0 text3 dist/default/debug\Elevador.X.debug.o
 __HdataCOMMON 0 0 ABS 0 dataCOMMON -
-TMR0_SetInterruptHandler@InterruptHandler 79 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
-intlevel0 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
-intlevel1 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
-intlevel2 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
-intlevel3 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
-intlevel4 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
-intlevel5 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
+TMR0_SetInterruptHandler@InterruptHandler 77 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
+intlevel0 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_15.o
+intlevel1 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_15.o
+intlevel2 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_15.o
+intlevel3 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_15.o
+intlevel4 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_15.o
+intlevel5 0 0 ENTRY 0 functab C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_15.o
 __LbssCOMMON 0 0 ABS 0 bssCOMMON -
-PWM3_LoadDutyValue@dutyValue 79 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
+PWM3_LoadDutyValue@dutyValue 77 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
 wtemp0 7E 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
-_PWM3_LoadDutyValue 26A 0 CODE 0 text25 dist/default/debug\Elevador.X.debug.o
+_PWM3_LoadDutyValue 268 0 CODE 0 text26 dist/default/debug\Elevador.X.debug.o
 __Hfunctab 0 0 ENTRY 0 functab -
 _primeiroPulso 6C 0 BANK0 1 dataBANK0 dist/default/debug\Elevador.X.debug.o
-_EUSART_DefaultFramingErrorHandler 526 0 CODE 0 text39 dist/default/debug\Elevador.X.debug.o
-_EUSART_DefaultOverrunErrorHandler 4FC 0 CODE 0 text38 dist/default/debug\Elevador.X.debug.o
-_PIN_MANAGER_IOC 310 0 CODE 0 text30 dist/default/debug\Elevador.X.debug.o
-__end_of_Motor_Parar 468 0 CODE 0 text24 dist/default/debug\Elevador.X.debug.o
+_EUSART_DefaultFramingErrorHandler 55E 0 CODE 0 text40 dist/default/debug\Elevador.X.debug.o
+_EUSART_DefaultOverrunErrorHandler 534 0 CODE 0 text39 dist/default/debug\Elevador.X.debug.o
+_PIN_MANAGER_IOC 362 0 CODE 0 text31 dist/default/debug\Elevador.X.debug.o
+__end_of_Motor_Parar 4A0 0 CODE 0 text25 dist/default/debug\Elevador.X.debug.o
 _IOCBF3_InterruptHandler 66 0 BANK0 1 nvBANK0 dist/default/debug\Elevador.X.debug.o
 __Hclrtext 0 0 ABS 0 clrtext -
-__pidataCOMMON 51E 0 CODE 0 idataCOMMON dist/default/debug\Elevador.X.debug.o
-_SPI1_Initialize 298 0 CODE 0 text7 dist/default/debug\Elevador.X.debug.o
+__pidataCOMMON 556 0 CODE 0 idataCOMMON dist/default/debug\Elevador.X.debug.o
+_SPI1_Initialize 296 0 CODE 0 text7 dist/default/debug\Elevador.X.debug.o
 _ADCON0 9D 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _ADCON1 9E 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _ADRESH 9C 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _ADRESL 9B 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
-_spi1_configuration 4D4 0 STRCODE 0 stringtext1 dist/default/debug\Elevador.X.debug.o
+_spi1_configuration 50C 0 STRCODE 0 stringtext1 dist/default/debug\Elevador.X.debug.o
 _ANSELA 18C 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _ANSELB 18D 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
-_FVR_Initialize 4E4 0 CODE 0 text14 dist/default/debug\Elevador.X.debug.o
-_TMR0_DefaultInterruptHandler 520 0 CODE 0 text28 dist/default/debug\Elevador.X.debug.o
+_FVR_Initialize 51C 0 CODE 0 text14 dist/default/debug\Elevador.X.debug.o
+_TMR0_DefaultInterruptHandler 558 0 CODE 0 text29 dist/default/debug\Elevador.X.debug.o
 _MSSP1_InterruptHandler 6A 0 BANK0 1 nvBANK0 dist/default/debug\Elevador.X.debug.o
 _BORCON 116 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 __LdataCOMMON 0 0 ABS 0 dataCOMMON -
@@ -530,50 +542,50 @@ _CCPR3H 312 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _CCPR3L 311 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _FVRCONbits 117 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 __end_of_INTERRUPT_InterruptManager 9E 0 CODE 0 intentry dist/default/debug\Elevador.X.debug.o
-IOCBF3_SetInterruptHandler@InterruptHandler 79 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
-EUSART_SetRxInterruptHandler@interruptHandler 79 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
-_Sensores_S1_Interrupcao 4F4 0 CODE 0 text36 dist/default/debug\Elevador.X.debug.o
-__end_of_Sensores_S1_Interrupcao 4FC 0 CODE 0 text36 dist/default/debug\Elevador.X.debug.o
+IOCBF3_SetInterruptHandler@InterruptHandler 77 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
+EUSART_SetRxInterruptHandler@interruptHandler 77 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
+_Sensores_S1_Interrupcao 52C 0 CODE 0 text37 dist/default/debug\Elevador.X.debug.o
+__end_of_Sensores_S1_Interrupcao 534 0 CODE 0 text37 dist/default/debug\Elevador.X.debug.o
 __Lmaintext 0 0 ABS 0 maintext -
 _FVRCON 117 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 __LnvBANK0 0 0 ABS 0 nvBANK0 -
 __LnvBANK1 0 0 ABS 0 nvBANK1 -
-Motor_SetDirecao@sentido 79 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
+Motor_SetDirecao@sentido 77 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
 _estadoControle 5E 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
 _OPTION_REG 95 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
-___stackhi 0 0 ABS 0 - C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
-___stacklo 0 0 ABS 0 - C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
+___stackhi 0 0 ABS 0 - C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_15.o
+___stacklo 0 0 ABS 0 - C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_15.o
 _posicaoAtual 55 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
 _indiceColetaInicial 6E 0 BANK0 1 dataBANK0 dist/default/debug\Elevador.X.debug.o
-_EUSART_Initialize 15C 0 CODE 0 text15 dist/default/debug\Elevador.X.debug.o
+_EUSART_Initialize 15A 0 CODE 0 text15 dist/default/debug\Elevador.X.debug.o
 __LidataCOMMON 0 0 ABS 0 idataCOMMON -
 _sentidoPendente 71 0 COMMON 1 bssCOMMON dist/default/debug\Elevador.X.debug.o
-_PIN_MANAGER_Initialize 1BC 0 CODE 0 text10 dist/default/debug\Elevador.X.debug.o
-__end_of_FVR_Initialize 4EC 0 CODE 0 text14 dist/default/debug\Elevador.X.debug.o
+_PIN_MANAGER_Initialize 1BA 0 CODE 0 text10 dist/default/debug\Elevador.X.debug.o
+__end_of_FVR_Initialize 524 0 CODE 0 text14 dist/default/debug\Elevador.X.debug.o
 start_initialization A2 0 CODE 0 cinit dist/default/debug\Elevador.X.debug.o
 _instantePulsoAnterior 43 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
-_EUSART_SetErrorHandler 4C8 0 CODE 0 text19 dist/default/debug\Elevador.X.debug.o
+_EUSART_SetErrorHandler 500 0 CODE 0 text19 dist/default/debug\Elevador.X.debug.o
 _OSCCON 99 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
-IOCBF0_SetInterruptHandler@InterruptHandler 79 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
+IOCBF0_SetInterruptHandler@InterruptHandler 77 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
 _TRISBbits 8D 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
-EUSART_SetOverrunErrorHandler@interruptHandler 79 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
+EUSART_SetOverrunErrorHandler@interruptHandler 77 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
 _eusartRxBuffer 37 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
-__end_of_EUSART_DefaultErrorHandler 50C 0 CODE 0 text40 dist/default/debug\Elevador.X.debug.o
-_EUSART_RxDataHandler 2EA 0 CODE 0 text41 dist/default/debug\Elevador.X.debug.o
-__end_of_CMP1_Initialize 3F2 0 CODE 0 text21 dist/default/debug\Elevador.X.debug.o
-_andarAlvo 73 0 COMMON 1 bssCOMMON dist/default/debug\Elevador.X.debug.o
-__end_of_SYSTEM_Initialize 26A 0 CODE 0 text1 dist/default/debug\Elevador.X.debug.o
-clear_ram0 468 0 CODE 0 clrtext dist/default/debug\Elevador.X.debug.o
+__end_of_EUSART_DefaultErrorHandler 544 0 CODE 0 text41 dist/default/debug\Elevador.X.debug.o
+_EUSART_RxDataHandler 33A 0 CODE 0 text42 dist/default/debug\Elevador.X.debug.o
+__end_of_CMP1_Initialize 42A 0 CODE 0 text21 dist/default/debug\Elevador.X.debug.o
+_andarAlvo 5F 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
+__end_of_SYSTEM_Initialize 268 0 CODE 0 text1 dist/default/debug\Elevador.X.debug.o
+clear_ram0 4A0 0 CODE 0 clrtext dist/default/debug\Elevador.X.debug.o
 _SPBRGH 19C 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _SPBRGL 19B 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _T1GCON 19 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
-__end_of_EUSART_DefaultFramingErrorHandler 528 0 CODE 0 text39 dist/default/debug\Elevador.X.debug.o
-__end_of_EUSART_DefaultOverrunErrorHandler 504 0 CODE 0 text38 dist/default/debug\Elevador.X.debug.o
+__end_of_EUSART_DefaultFramingErrorHandler 560 0 CODE 0 text40 dist/default/debug\Elevador.X.debug.o
+__end_of_EUSART_DefaultOverrunErrorHandler 53C 0 CODE 0 text39 dist/default/debug\Elevador.X.debug.o
 _IOCBF0_InterruptHandler 68 0 BANK0 1 nvBANK0 dist/default/debug\Elevador.X.debug.o
-_IOCBF3_SetInterruptHandler 48C 0 CODE 0 text11 dist/default/debug\Elevador.X.debug.o
+_IOCBF3_SetInterruptHandler 4C4 0 CODE 0 text11 dist/default/debug\Elevador.X.debug.o
 _WDTCON 97 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
-___int_sp 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
-__end_of_PWM3_Initialize 41C 0 CODE 0 text9 dist/default/debug\Elevador.X.debug.o
+___int_sp 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_15.o
+__end_of_PWM3_Initialize 454 0 CODE 0 text9 dist/default/debug\Elevador.X.debug.o
 __Hbank0 0 0 ABS 0 bank0 -
 __Hbank1 0 0 ABS 0 bank1 -
 __Hbank2 0 0 ABS 0 bank2 -
@@ -584,7 +596,7 @@ __Hbank6 0 0 BANK6 1 bank6 -
 __Hbank7 0 0 BANK7 1 bank7 -
 __Hbank8 0 0 BANK8 1 bank8 -
 __Hbank9 0 0 BANK9 1 bank9 -
-__Hcinit EA 0 CODE 0 cinit -
+__Hcinit E8 0 CODE 0 cinit -
 __Hsfr10 0 0 ABS 0 sfr10 -
 __Hsfr11 0 0 ABS 0 sfr11 -
 __Hsfr12 0 0 ABS 0 sfr12 -
@@ -634,7 +646,7 @@ __Hbigram 0 0 ABS 0 bigram -
 __Hmaintext 0 0 ABS 0 maintext -
 __Hcommon 0 0 ABS 0 common -
 __Hconfig 10012 0 CONFIG 4 config -
-_IOCBF0_SetInterruptHandler 498 0 CODE 0 text12 dist/default/debug\Elevador.X.debug.o
+_IOCBF0_SetInterruptHandler 4D0 0 CODE 0 text12 dist/default/debug\Elevador.X.debug.o
 __Lbank0 0 0 ABS 0 bank0 -
 __Lbank1 0 0 ABS 0 bank1 -
 __Lbank2 0 0 ABS 0 bank2 -
@@ -648,7 +660,7 @@ __Lbank9 0 0 BANK9 1 bank9 -
 __Lcinit A2 0 CODE 0 cinit -
 _inverterAposParada 70 0 COMMON 1 bssCOMMON dist/default/debug\Elevador.X.debug.o
 _T1GCONbits 19 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
-EUSART_SetErrorHandler@interruptHandler 79 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
+EUSART_SetErrorHandler@interruptHandler 77 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
 __Lsfr10 0 0 ABS 0 sfr10 -
 __Lsfr11 0 0 ABS 0 sfr11 -
 __Lsfr12 0 0 ABS 0 sfr12 -
@@ -676,7 +688,7 @@ _APFCON0 11D 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _APFCON1 11E 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _PORTAbits C 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _PORTBbits D 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
-_CMP1_Initialize 3DA 0 CODE 0 text21 dist/default/debug\Elevador.X.debug.o
+_CMP1_Initialize 412 0 CODE 0 text21 dist/default/debug\Elevador.X.debug.o
 _INTCONbits B 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _contadorMillis 3F 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
 __Habs1 0 0 ABS 0 abs1 -
@@ -711,84 +723,85 @@ __Lsfr8 0 0 ABS 0 sfr8 -
 __Lsfr9 0 0 ABS 0 sfr9 -
 __Lsivt 9E 0 CODE 0 sivt -
 __Ltext 0 0 ABS 0 text -
-__pstringtext1 4D4 0 STRCODE 0 stringtext1 dist/default/debug\Elevador.X.debug.o
-__pnvBANK0 60 0 BANK0 1 nvBANK0 dist/default/debug\Elevador.X.debug.o
+__pstringtext1 50C 0 STRCODE 0 stringtext1 dist/default/debug\Elevador.X.debug.o
+__pnvBANK0 62 0 BANK0 1 nvBANK0 dist/default/debug\Elevador.X.debug.o
 __pnvBANK1 A0 0 BANK1 1 nvBANK1 dist/default/debug\Elevador.X.debug.o
 _SSP1CON1 215 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _SSP1CON2 216 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _SSP1STAT 214 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 int$flags 7E 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 __HcstackCOMMON 0 0 ABS 0 cstackCOMMON -
-_SPI1_SetInterruptHandler 480 0 CODE 0 text8 dist/default/debug\Elevador.X.debug.o
+_SPI1_SetInterruptHandler 4B8 0 CODE 0 text8 dist/default/debug\Elevador.X.debug.o
 _PR2 1B 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
-__S0 294 0 ABS 0 - -
-__S1 A4 0 ABS 0 - -
+__S0 2B0 0 ABS 0 - -
+__S1 A6 0 ABS 0 - -
 __S3 0 0 ABS 0 - -
 _andarAtual 6D 0 BANK0 1 dataBANK0 dist/default/debug\Elevador.X.debug.o
 _SPI1_Isr 0 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
-__end_of_TMR0_DefaultInterruptHandler 522 0 CODE 0 text28 dist/default/debug\Elevador.X.debug.o
-_PWM3_Initialize 40A 0 CODE 0 text9 dist/default/debug\Elevador.X.debug.o
-__end_of_EUSART_Receive_ISR 15C 0 CODE 0 text37 dist/default/debug\Elevador.X.debug.o
+__end_of_TMR0_DefaultInterruptHandler 55A 0 CODE 0 text29 dist/default/debug\Elevador.X.debug.o
+_PWM3_Initialize 442 0 CODE 0 text9 dist/default/debug\Elevador.X.debug.o
+__end_of_EUSART_Receive_ISR 15A 0 CODE 0 text38 dist/default/debug\Elevador.X.debug.o
 __HidataCOMMON 0 0 ABS 0 idataCOMMON -
-_Sensores_S2_Interrupcao 4EC 0 CODE 0 text33 dist/default/debug\Elevador.X.debug.o
-_SYSTEM_Initialize 21A 0 CODE 0 text1 dist/default/debug\Elevador.X.debug.o
-__end_of_CMP2_Initialize 3DA 0 CODE 0 text20 dist/default/debug\Elevador.X.debug.o
-__end_of_Sensores_S2_Interrupcao 4F4 0 CODE 0 text33 dist/default/debug\Elevador.X.debug.o
+_Sensores_S2_Interrupcao 524 0 CODE 0 text34 dist/default/debug\Elevador.X.debug.o
+_SYSTEM_Initialize 218 0 CODE 0 text1 dist/default/debug\Elevador.X.debug.o
+__end_of_CMP2_Initialize 412 0 CODE 0 text20 dist/default/debug\Elevador.X.debug.o
+__end_of_Sensores_S2_Interrupcao 52C 0 CODE 0 text34 dist/default/debug\Elevador.X.debug.o
 __HnvBANK0 0 0 ABS 0 nvBANK0 -
 __HnvBANK1 0 0 ABS 0 nvBANK1 -
 __Lintentry 8 0 CODE 0 intentry -
-reset_vec 0 0 CODE 0 reset_vec C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
+reset_vec 0 0 CODE 0 reset_vec C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_15.o
 _CCPTMRS0bits 29E 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 __pdataBANK0 6C 0 BANK0 1 dataBANK0 dist/default/debug\Elevador.X.debug.o
 ltemp0a 80 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 __LbssBANK0 0 0 ABS 0 bssBANK0 -
 __Lstringtext1 0 0 ABS 0 stringtext1 -
 _INTERRUPT_InterruptManager 8 0 CODE 0 intentry dist/default/debug\Elevador.X.debug.o
-_ADC_Initialize 42C 0 CODE 0 text22 dist/default/debug\Elevador.X.debug.o
+_ADC_Initialize 464 0 CODE 0 text22 dist/default/debug\Elevador.X.debug.o
 _RCSTAbits 19D 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _PIE1bits 91 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _PIE2bits 92 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _IOCBFbits 396 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
-EUSART_SetFramingErrorHandler@interruptHandler 79 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
+EUSART_SetFramingErrorHandler@interruptHandler 77 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
 _IOCBNbits 395 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _IOCBPbits 394 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
-_TMR0_ISR 332 0 CODE 0 text27 dist/default/debug\Elevador.X.debug.o
-__ptext10 1BC 0 CODE 0 text10 dist/default/debug\Elevador.X.debug.o
-__ptext11 48C 0 CODE 0 text11 dist/default/debug\Elevador.X.debug.o
-__ptext12 498 0 CODE 0 text12 dist/default/debug\Elevador.X.debug.o
-__ptext13 44C 0 CODE 0 text13 dist/default/debug\Elevador.X.debug.o
-__ptext14 4E4 0 CODE 0 text14 dist/default/debug\Elevador.X.debug.o
-__ptext15 15C 0 CODE 0 text15 dist/default/debug\Elevador.X.debug.o
-__ptext16 4A4 0 CODE 0 text16 dist/default/debug\Elevador.X.debug.o
-__ptext17 4B0 0 CODE 0 text17 dist/default/debug\Elevador.X.debug.o
-__ptext18 4BC 0 CODE 0 text18 dist/default/debug\Elevador.X.debug.o
-__ptext19 4C8 0 CODE 0 text19 dist/default/debug\Elevador.X.debug.o
-__ptext20 3C2 0 CODE 0 text20 dist/default/debug\Elevador.X.debug.o
-__ptext21 3DA 0 CODE 0 text21 dist/default/debug\Elevador.X.debug.o
-__ptext22 42C 0 CODE 0 text22 dist/default/debug\Elevador.X.debug.o
-__ptext23 3F2 0 CODE 0 text23 dist/default/debug\Elevador.X.debug.o
-__ptext24 45A 0 CODE 0 text24 dist/default/debug\Elevador.X.debug.o
-__ptext25 26A 0 CODE 0 text25 dist/default/debug\Elevador.X.debug.o
-__ptext27 332 0 CODE 0 text27 dist/default/debug\Elevador.X.debug.o
-__ptext28 520 0 CODE 0 text28 dist/default/debug\Elevador.X.debug.o
-__ptext29 43C 0 CODE 0 text29 dist/default/debug\Elevador.X.debug.o
-__ptext30 310 0 CODE 0 text30 dist/default/debug\Elevador.X.debug.o
-__ptext31 352 0 CODE 0 text31 dist/default/debug\Elevador.X.debug.o
-__ptext32 522 0 CODE 0 text32 dist/default/debug\Elevador.X.debug.o
-__ptext33 4EC 0 CODE 0 text33 dist/default/debug\Elevador.X.debug.o
-__ptext34 370 0 CODE 0 text34 dist/default/debug\Elevador.X.debug.o
-__ptext35 524 0 CODE 0 text35 dist/default/debug\Elevador.X.debug.o
-__ptext36 4F4 0 CODE 0 text36 dist/default/debug\Elevador.X.debug.o
-__ptext37 EA 0 CODE 0 text37 dist/default/debug\Elevador.X.debug.o
-__ptext38 4FC 0 CODE 0 text38 dist/default/debug\Elevador.X.debug.o
-__ptext39 526 0 CODE 0 text39 dist/default/debug\Elevador.X.debug.o
-__ptext40 504 0 CODE 0 text40 dist/default/debug\Elevador.X.debug.o
-__ptext41 2EA 0 CODE 0 text41 dist/default/debug\Elevador.X.debug.o
-__ptext42 512 0 CODE 0 text42 dist/default/debug\Elevador.X.debug.o
-__ptext43 518 0 CODE 0 text43 dist/default/debug\Elevador.X.debug.o
-_EUSART_Receive_ISR EA 0 CODE 0 text37 dist/default/debug\Elevador.X.debug.o
-__end_of_PIN_MANAGER_Initialize 21A 0 CODE 0 text10 dist/default/debug\Elevador.X.debug.o
-__end_of_TMR0_Initialize 2EA 0 CODE 0 text5 dist/default/debug\Elevador.X.debug.o
+_TMR0_ISR 384 0 CODE 0 text28 dist/default/debug\Elevador.X.debug.o
+__ptext10 1BA 0 CODE 0 text10 dist/default/debug\Elevador.X.debug.o
+__ptext11 4C4 0 CODE 0 text11 dist/default/debug\Elevador.X.debug.o
+__ptext12 4D0 0 CODE 0 text12 dist/default/debug\Elevador.X.debug.o
+__ptext13 484 0 CODE 0 text13 dist/default/debug\Elevador.X.debug.o
+__ptext14 51C 0 CODE 0 text14 dist/default/debug\Elevador.X.debug.o
+__ptext15 15A 0 CODE 0 text15 dist/default/debug\Elevador.X.debug.o
+__ptext16 4DC 0 CODE 0 text16 dist/default/debug\Elevador.X.debug.o
+__ptext17 4E8 0 CODE 0 text17 dist/default/debug\Elevador.X.debug.o
+__ptext18 4F4 0 CODE 0 text18 dist/default/debug\Elevador.X.debug.o
+__ptext19 500 0 CODE 0 text19 dist/default/debug\Elevador.X.debug.o
+__ptext20 3FA 0 CODE 0 text20 dist/default/debug\Elevador.X.debug.o
+__ptext21 412 0 CODE 0 text21 dist/default/debug\Elevador.X.debug.o
+__ptext22 464 0 CODE 0 text22 dist/default/debug\Elevador.X.debug.o
+__ptext23 2C0 0 CODE 0 text23 dist/default/debug\Elevador.X.debug.o
+__ptext24 42A 0 CODE 0 text24 dist/default/debug\Elevador.X.debug.o
+__ptext25 492 0 CODE 0 text25 dist/default/debug\Elevador.X.debug.o
+__ptext26 268 0 CODE 0 text26 dist/default/debug\Elevador.X.debug.o
+__ptext28 384 0 CODE 0 text28 dist/default/debug\Elevador.X.debug.o
+__ptext29 558 0 CODE 0 text29 dist/default/debug\Elevador.X.debug.o
+__ptext30 474 0 CODE 0 text30 dist/default/debug\Elevador.X.debug.o
+__ptext31 362 0 CODE 0 text31 dist/default/debug\Elevador.X.debug.o
+__ptext32 3A4 0 CODE 0 text32 dist/default/debug\Elevador.X.debug.o
+__ptext33 55A 0 CODE 0 text33 dist/default/debug\Elevador.X.debug.o
+__ptext34 524 0 CODE 0 text34 dist/default/debug\Elevador.X.debug.o
+__ptext35 3C2 0 CODE 0 text35 dist/default/debug\Elevador.X.debug.o
+__ptext36 55C 0 CODE 0 text36 dist/default/debug\Elevador.X.debug.o
+__ptext37 52C 0 CODE 0 text37 dist/default/debug\Elevador.X.debug.o
+__ptext38 E8 0 CODE 0 text38 dist/default/debug\Elevador.X.debug.o
+__ptext39 534 0 CODE 0 text39 dist/default/debug\Elevador.X.debug.o
+__ptext40 55E 0 CODE 0 text40 dist/default/debug\Elevador.X.debug.o
+__ptext41 53C 0 CODE 0 text41 dist/default/debug\Elevador.X.debug.o
+__ptext42 33A 0 CODE 0 text42 dist/default/debug\Elevador.X.debug.o
+__ptext43 54A 0 CODE 0 text43 dist/default/debug\Elevador.X.debug.o
+__ptext44 550 0 CODE 0 text44 dist/default/debug\Elevador.X.debug.o
+_EUSART_Receive_ISR E8 0 CODE 0 text38 dist/default/debug\Elevador.X.debug.o
+__end_of_PIN_MANAGER_Initialize 218 0 CODE 0 text10 dist/default/debug\Elevador.X.debug.o
+__end_of_TMR0_Initialize 33A 0 CODE 0 text5 dist/default/debug\Elevador.X.debug.o
 _BAUDCON 19F 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 __Lbank10 0 0 BANK10 1 bank10 -
 __Lbank11 0 0 BANK11 1 bank11 -
@@ -812,20 +825,20 @@ __Lbank28 0 0 BANK28 1 bank28 -
 __Lbank29 0 0 BANK29 1 bank29 -
 __Lbank30 0 0 BANK30 1 bank30 -
 __Lbank31 0 0 BANK31 1 bank31 -
-__pmaintext 38E 0 CODE 0 maintext dist/default/debug\Elevador.X.debug.o
+__pmaintext 2EA 0 CODE 0 maintext dist/default/debug\Elevador.X.debug.o
 __Lbigram 0 0 ABS 0 bigram -
-__end_of_EUSART_SetErrorHandler 4D4 0 CODE 0 text19 dist/default/debug\Elevador.X.debug.o
+__end_of_EUSART_SetErrorHandler 50C 0 CODE 0 text19 dist/default/debug\Elevador.X.debug.o
 __Lcommon 0 0 ABS 0 common -
 __Lconfig 0 0 CONFIG 4 config -
-__end_of_TMR0_ISR 352 0 CODE 0 text27 dist/default/debug\Elevador.X.debug.o
+__end_of_TMR0_ISR 3A4 0 CODE 0 text28 dist/default/debug\Elevador.X.debug.o
 _LATAbits 10C 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
-_CMP2_Initialize 3C2 0 CODE 0 text20 dist/default/debug\Elevador.X.debug.o
-_TMR0_SetInterruptHandler 474 0 CODE 0 text6 dist/default/debug\Elevador.X.debug.o
-_EUSART_FramingErrorHandler 62 0 BANK0 1 nvBANK0 dist/default/debug\Elevador.X.debug.o
-__end_of_Tempo_Interrupcao 44C 0 CODE 0 text29 dist/default/debug\Elevador.X.debug.o
+_CMP2_Initialize 3FA 0 CODE 0 text20 dist/default/debug\Elevador.X.debug.o
+_TMR0_SetInterruptHandler 4AC 0 CODE 0 text6 dist/default/debug\Elevador.X.debug.o
+_EUSART_FramingErrorHandler A4 0 BANK1 1 nvBANK1 dist/default/debug\Elevador.X.debug.o
+__end_of_Tempo_Interrupcao 484 0 CODE 0 text30 dist/default/debug\Elevador.X.debug.o
 _EUSART_OverrunErrorHandler A2 0 BANK1 1 nvBANK1 dist/default/debug\Elevador.X.debug.o
 _posicaoNumerador 47 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
-_EUSART_SetRxInterruptHandler 4A4 0 CODE 0 text16 dist/default/debug\Elevador.X.debug.o
+_EUSART_SetRxInterruptHandler 4DC 0 CODE 0 text16 dist/default/debug\Elevador.X.debug.o
 _OSCTUNE 98 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _ADCON0bits 9D 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _EUSART_ErrorHandler A0 0 BANK1 1 nvBANK1 dist/default/debug\Elevador.X.debug.o
@@ -835,74 +848,75 @@ __Lspace_2 0 0 ABS 0 - -
 __Lspace_3 0 0 ABS 0 - -
 __Lspace_4 0 0 ABS 0 - -
 __pbssCOMMON 70 0 COMMON 1 bssCOMMON dist/default/debug\Elevador.X.debug.o
-__end_of_ADC_Initialize 43C 0 CODE 0 text22 dist/default/debug\Elevador.X.debug.o
-SPI1_SetInterruptHandler@handler 79 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
+__end_of_ADC_Initialize 474 0 CODE 0 text22 dist/default/debug\Elevador.X.debug.o
+SPI1_SetInterruptHandler@handler 77 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
 _PIR1bits 11 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _PIR2bits 12 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 __Lend_init 9E 0 CODE 0 end_init -
-_EUSART_DefaultErrorHandler 504 0 CODE 0 text40 dist/default/debug\Elevador.X.debug.o
+_EUSART_DefaultErrorHandler 53C 0 CODE 0 text41 dist/default/debug\Elevador.X.debug.o
 __LcstackCOMMON 0 0 ABS 0 cstackCOMMON -
-_EUSART_SetFramingErrorHandler 4BC 0 CODE 0 text18 dist/default/debug\Elevador.X.debug.o
-_EUSART_SetOverrunErrorHandler 4B0 0 CODE 0 text17 dist/default/debug\Elevador.X.debug.o
-end_of_initialization E2 0 CODE 0 cinit dist/default/debug\Elevador.X.debug.o
-_TMR0_Initialize 2C2 0 CODE 0 text5 dist/default/debug\Elevador.X.debug.o
+_EUSART_SetFramingErrorHandler 4F4 0 CODE 0 text18 dist/default/debug\Elevador.X.debug.o
+_EUSART_SetOverrunErrorHandler 4E8 0 CODE 0 text17 dist/default/debug\Elevador.X.debug.o
+end_of_initialization E0 0 CODE 0 cinit dist/default/debug\Elevador.X.debug.o
+_TMR0_Initialize 312 0 CODE 0 text5 dist/default/debug\Elevador.X.debug.o
 __Hintentry 9E 0 CODE 0 intentry -
-_Motor_SetDirecao 3F2 0 CODE 0 text23 dist/default/debug\Elevador.X.debug.o
+_Motor_SetDirecao 42A 0 CODE 0 text24 dist/default/debug\Elevador.X.debug.o
 __Lstrings 0 0 ABS 0 strings -
 __Hreset_vec 4 0 CODE 0 reset_vec -
 __HbssBANK0 0 0 ABS 0 bssBANK0 -
-_Motor_Parar 45A 0 CODE 0 text24 dist/default/debug\Elevador.X.debug.o
-__ptext1 21A 0 CODE 0 text1 dist/default/debug\Elevador.X.debug.o
-__ptext2 4DC 0 CODE 0 text2 dist/default/debug\Elevador.X.debug.o
-__ptext3 41C 0 CODE 0 text3 dist/default/debug\Elevador.X.debug.o
-__ptext4 3A8 0 CODE 0 text4 dist/default/debug\Elevador.X.debug.o
-__ptext5 2C2 0 CODE 0 text5 dist/default/debug\Elevador.X.debug.o
-__ptext6 474 0 CODE 0 text6 dist/default/debug\Elevador.X.debug.o
-__ptext7 298 0 CODE 0 text7 dist/default/debug\Elevador.X.debug.o
-__ptext8 480 0 CODE 0 text8 dist/default/debug\Elevador.X.debug.o
-__ptext9 40A 0 CODE 0 text9 dist/default/debug\Elevador.X.debug.o
+_Motor_Parar 492 0 CODE 0 text25 dist/default/debug\Elevador.X.debug.o
+_Motor_SetDuty 2C0 0 CODE 0 text23 dist/default/debug\Elevador.X.debug.o
+__ptext1 218 0 CODE 0 text1 dist/default/debug\Elevador.X.debug.o
+__ptext2 514 0 CODE 0 text2 dist/default/debug\Elevador.X.debug.o
+__ptext3 454 0 CODE 0 text3 dist/default/debug\Elevador.X.debug.o
+__ptext4 3E0 0 CODE 0 text4 dist/default/debug\Elevador.X.debug.o
+__ptext5 312 0 CODE 0 text5 dist/default/debug\Elevador.X.debug.o
+__ptext6 4AC 0 CODE 0 text6 dist/default/debug\Elevador.X.debug.o
+__ptext7 296 0 CODE 0 text7 dist/default/debug\Elevador.X.debug.o
+__ptext8 4B8 0 CODE 0 text8 dist/default/debug\Elevador.X.debug.o
+__ptext9 442 0 CODE 0 text9 dist/default/debug\Elevador.X.debug.o
 _encoderAnterior 5B 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
 __Lpowerup 0 0 CODE 0 powerup -
 __Leeprom_data 0 0 EEDATA 3 eeprom_data -
 __H__absolute__ 0 0 ABS 0 __absolute__ -
-__end_of_TMR1_Initialize 3C2 0 CODE 0 text4 dist/default/debug\Elevador.X.debug.o
+__end_of_TMR1_Initialize 3FA 0 CODE 0 text4 dist/default/debug\Elevador.X.debug.o
 _CMOUTbits 115 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _eventoS1 5D 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
 _eventoS2 5C 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
 __Lreset_vec 0 0 CODE 0 reset_vec -
 __Hstringtext1 0 0 ABS 0 stringtext1 -
 _eusartRxStatusBuffer 2F 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
-___heap_hi 0 0 ABS 0 - C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
-___heap_lo 0 0 ABS 0 - C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
+___heap_hi 0 0 ABS 0 - C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_15.o
+___heap_lo 0 0 ABS 0 - C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_15.o
 _andarProcessado 7D 0 COMMON 1 dataCOMMON dist/default/debug\Elevador.X.debug.o
-__end_of_IOCBF0_DefaultInterruptHandler 526 0 CODE 0 text35 dist/default/debug\Elevador.X.debug.o
-_IOCBF0_ISR 370 0 CODE 0 text34 dist/default/debug\Elevador.X.debug.o
-__end_of__initialization E2 0 CODE 0 cinit dist/default/debug\Elevador.X.debug.o
-_IOCBF3_ISR 352 0 CODE 0 text31 dist/default/debug\Elevador.X.debug.o
+__end_of_IOCBF0_DefaultInterruptHandler 55E 0 CODE 0 text36 dist/default/debug\Elevador.X.debug.o
+_IOCBF0_ISR 3C2 0 CODE 0 text35 dist/default/debug\Elevador.X.debug.o
+__end_of__initialization E0 0 CODE 0 cinit dist/default/debug\Elevador.X.debug.o
+_IOCBF3_ISR 3A4 0 CODE 0 text32 dist/default/debug\Elevador.X.debug.o
 __Lfunctab 0 0 ENTRY 0 functab -
-_timer0ReloadVal 75 0 COMMON 1 bssCOMMON dist/default/debug\Elevador.X.debug.o
-__end_of_IOCBF3_DefaultInterruptHandler 524 0 CODE 0 text32 dist/default/debug\Elevador.X.debug.o
-__pidataBANK0 50C 0 CODE 0 idataBANK0 dist/default/debug\Elevador.X.debug.o
-_Tempo_Interrupcao 43C 0 CODE 0 text29 dist/default/debug\Elevador.X.debug.o
-_eusartRxCount 76 0 COMMON 1 bssCOMMON dist/default/debug\Elevador.X.debug.o
+_timer0ReloadVal 74 0 COMMON 1 bssCOMMON dist/default/debug\Elevador.X.debug.o
+__end_of_IOCBF3_DefaultInterruptHandler 55C 0 CODE 0 text33 dist/default/debug\Elevador.X.debug.o
+__pidataBANK0 544 0 CODE 0 idataBANK0 dist/default/debug\Elevador.X.debug.o
+_Tempo_Interrupcao 474 0 CODE 0 text30 dist/default/debug\Elevador.X.debug.o
+_eusartRxCount 61 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
 __Lclrtext 0 0 ABS 0 clrtext -
 _SSP1CON1bits 215 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _timer1ReloadVal 57 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
 _velocidadeAtual 53 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
-__pcstackCOMMON 79 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
+__pcstackCOMMON 77 0 COMMON 1 cstackCOMMON dist/default/debug\Elevador.X.debug.o
 wtemp0a 7F 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _TXSTAbits 19E 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _SSP1ADD 212 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _SSP1BUF 211 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 __Hend_init A2 0 CODE 0 end_init -
-__end_of_SPI1_SetInterruptHandler 48C 0 CODE 0 text8 dist/default/debug\Elevador.X.debug.o
+__end_of_SPI1_SetInterruptHandler 4C4 0 CODE 0 text8 dist/default/debug\Elevador.X.debug.o
 _instanteInversao 4B 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
-_CMP1_ISR 518 0 CODE 0 text43 dist/default/debug\Elevador.X.debug.o
-_CMP2_ISR 512 0 CODE 0 text42 dist/default/debug\Elevador.X.debug.o
-_quantidadeSolicitacoes 74 0 COMMON 1 bssCOMMON dist/default/debug\Elevador.X.debug.o
-__end_of_main 3A8 0 CODE 0 maintext dist/default/debug\Elevador.X.debug.o
-__end_of_Motor_SetDirecao 40A 0 CODE 0 text23 dist/default/debug\Elevador.X.debug.o
-__end_of_EUSART_RxDataHandler 310 0 CODE 0 text41 dist/default/debug\Elevador.X.debug.o
+_CMP1_ISR 550 0 CODE 0 text44 dist/default/debug\Elevador.X.debug.o
+_CMP2_ISR 54A 0 CODE 0 text43 dist/default/debug\Elevador.X.debug.o
+_quantidadeSolicitacoes 73 0 COMMON 1 bssCOMMON dist/default/debug\Elevador.X.debug.o
+__end_of_main 312 0 CODE 0 maintext dist/default/debug\Elevador.X.debug.o
+__end_of_Motor_SetDirecao 442 0 CODE 0 text24 dist/default/debug\Elevador.X.debug.o
+__end_of_EUSART_RxDataHandler 362 0 CODE 0 text42 dist/default/debug\Elevador.X.debug.o
 _RCREG 199 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _RCSTA 19D 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _T1CON 18 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
@@ -916,31 +930,31 @@ _TXSTA 19E 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 _instanteChegada 4F 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
 __Hram 0 0 ABS 0 ram -
 __Lram 0 0 ABS 0 ram -
-_TMR1_Initialize 3A8 0 CODE 0 text4 dist/default/debug\Elevador.X.debug.o
-__end_of_CMP1_ISR 51E 0 CODE 0 text43 dist/default/debug\Elevador.X.debug.o
-__end_of_CMP2_ISR 518 0 CODE 0 text42 dist/default/debug\Elevador.X.debug.o
-_eusartRxLastError 5F 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
-_WDT_Initialize 4DC 0 CODE 0 text2 dist/default/debug\Elevador.X.debug.o
+_TMR1_Initialize 3E0 0 CODE 0 text4 dist/default/debug\Elevador.X.debug.o
+__end_of_CMP1_ISR 556 0 CODE 0 text44 dist/default/debug\Elevador.X.debug.o
+__end_of_CMP2_ISR 550 0 CODE 0 text43 dist/default/debug\Elevador.X.debug.o
+_eusartRxLastError 60 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
+_WDT_Initialize 514 0 CODE 0 text2 dist/default/debug\Elevador.X.debug.o
 __pintentry 8 0 CODE 0 intentry dist/default/debug\Elevador.X.debug.o
 _CCP3CON 313 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 __HdataBANK0 0 0 ABS 0 dataBANK0 -
-__end_of_OSCILLATOR_Initialize 45A 0 CODE 0 text13 dist/default/debug\Elevador.X.debug.o
+__end_of_OSCILLATOR_Initialize 492 0 CODE 0 text13 dist/default/debug\Elevador.X.debug.o
 __initialization A2 0 CODE 0 cinit dist/default/debug\Elevador.X.debug.o
 btemp0 7E 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 btemp1 7F 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
 __pbssBANK0 20 0 BANK0 1 bssBANK0 dist/default/debug\Elevador.X.debug.o
 __pdataCOMMON 7D 0 COMMON 1 dataCOMMON dist/default/debug\Elevador.X.debug.o
 _T2CONbits 1C 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
-_eusartRxHead 78 0 COMMON 1 bssCOMMON dist/default/debug\Elevador.X.debug.o
-_eusartRxTail 77 0 COMMON 1 bssCOMMON dist/default/debug\Elevador.X.debug.o
-__end_of_IOCBF0_ISR 38E 0 CODE 0 text34 dist/default/debug\Elevador.X.debug.o
-__end_of_IOCBF3_ISR 370 0 CODE 0 text31 dist/default/debug\Elevador.X.debug.o
+_eusartRxHead 76 0 COMMON 1 bssCOMMON dist/default/debug\Elevador.X.debug.o
+_eusartRxTail 75 0 COMMON 1 bssCOMMON dist/default/debug\Elevador.X.debug.o
+__end_of_IOCBF0_ISR 3E0 0 CODE 0 text35 dist/default/debug\Elevador.X.debug.o
+__end_of_IOCBF3_ISR 3C2 0 CODE 0 text32 dist/default/debug\Elevador.X.debug.o
 ttemp0a 7F 0 ABS 0 - dist/default/debug\Elevador.X.debug.o
-___int_stack_hi 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
-___int_stack_lo 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcAsgwk.0\driver_tmp_15.o
-__end_of_EUSART_SetRxInterruptHandler 4B0 0 CODE 0 text16 dist/default/debug\Elevador.X.debug.o
-_OSCILLATOR_Initialize 44C 0 CODE 0 text13 dist/default/debug\Elevador.X.debug.o
-__end_of_TMR2_Initialize 42C 0 CODE 0 text3 dist/default/debug\Elevador.X.debug.o
+___int_stack_hi 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_15.o
+___int_stack_lo 0 0 STACK 2 stack C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_15.o
+__end_of_EUSART_SetRxInterruptHandler 4E8 0 CODE 0 text16 dist/default/debug\Elevador.X.debug.o
+_OSCILLATOR_Initialize 484 0 CODE 0 text13 dist/default/debug\Elevador.X.debug.o
+__end_of_TMR2_Initialize 464 0 CODE 0 text3 dist/default/debug\Elevador.X.debug.o
 # %SPLITSTAB Section
 # This section enumerates all the psect splits performed by the assembler.
 # The beginning of the section is indicated by %SPLITSTAB.
@@ -966,10 +980,10 @@ __end_of_TMR2_Initialize 42C 0 CODE 0 text3 dist/default/debug\Elevador.X.debug.
 # and size are in units of delta. The file address is in units of bytes.
 # All other numeric quantities are in decimal.
 %SEGMENTS
-text2 0 26E 4DC 26 2
-nvBANK1 1 A0 A0 4 1
-stringtext1 0 26A 4D4 4 2
-intentry 0 4 8 266 2
+text2 0 28A 514 26 2
+nvBANK1 1 A0 A0 6 1
+stringtext1 0 286 50C 4 2
+intentry 0 4 8 282 2
 reset_vec 0 0 0 2 2
 bssBANK0 1 20 20 4F 1
 bssCOMMON 1 70 70 E 1

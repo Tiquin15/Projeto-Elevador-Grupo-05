@@ -8,8 +8,9 @@ void main(void)
 
     Motor_Parar();
 
-    Motor_SetDirecao(MOTOR_DESCER);
-
+    Motor_SetDirecao(MOTOR_SUBIR);
+    Motor_SetDuty(1023);
+    
     while (1)
     {
     }

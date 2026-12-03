@@ -10,6 +10,9 @@ Version 4.0 HI-TECH Software Intermediate Code
 "12
 [; ;./motor.h: 12: void Motor_SetDirecao(uint8_t sentido);
 [v _Motor_SetDirecao `(v ~T0 @X0 0 ef1`uc ]
+"13
+[; ;./motor.h: 13: void Motor_SetDuty(uint16_t duty);
+[v _Motor_SetDuty `(v ~T0 @X0 0 ef1`us ]
 "38 D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h
 [; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 38: __asm("INDF0 equ 00h");
 [; <" INDF0 equ 00h ;# ">
@@ -503,21 +506,24 @@ Version 4.0 HI-TECH Software Intermediate Code
 [; ;main.c: 9:     Motor_Parar();
 [e ( _Motor_Parar ..  ]
 "11
-[; ;main.c: 11:     Motor_SetDirecao(0u);
-[e ( _Motor_SetDirecao (1 -> -> 0 `ui `uc ]
-"13
-[; ;main.c: 13:     while (1)
-[e :U 361 ]
+[; ;main.c: 11:     Motor_SetDirecao(1u);
+[e ( _Motor_SetDirecao (1 -> -> 1 `ui `uc ]
+"12
+[; ;main.c: 12:     Motor_SetDuty(1023);
+[e ( _Motor_SetDuty (1 -> -> 1023 `i `us ]
 "14
-[; ;main.c: 14:     {
-{
+[; ;main.c: 14:     while (1)
+[e :U 361 ]
 "15
-[; ;main.c: 15:     }
+[; ;main.c: 15:     {
+{
+"16
+[; ;main.c: 16:     }
 }
 [e :U 360 ]
 [e $U 361  ]
 [e :U 362 ]
-"16
-[; ;main.c: 16: }
+"17
+[; ;main.c: 17: }
 [e :UE 359 ]
 }
