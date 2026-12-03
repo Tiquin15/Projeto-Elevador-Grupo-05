@@ -9,7 +9,7 @@ void Sensores_Initialize(void);
 /* Processamento de posição e velocidade */
 void Sensores_Processar(void);
 
-/* Retorna o último andar identificado (0 a 3) */
+/* Retorna o último andar identificado (0 a 3) ou 255 entre andares */
 uint8_t Sensores_ObterAndar(void);
 
 /* Retorna a posição em milímetros */
