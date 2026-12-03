@@ -1,7 +1,7 @@
 
 
 Microchip MPLAB XC8 Assembler V3.10 build 20250813170317 
-                                                                                               Thu Dec  3 17:30:37 2026
+                                                                                               Thu Dec  3 18:02:03 2026
 
 Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1 
      1                           	processor	16F1827
@@ -3771,10 +3771,10 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   3765     0077                     ?_TMR0_DefaultInterruptHandler:	
   3766                           ; 1 bytes @ 0x0
   3767                           
-  3768     0077                     ?_Motor_Parar:	
+  3768     0077                     ?_Motor_SetDirecao:	
   3769                           ; 1 bytes @ 0x0
   3770                           
-  3771     0077                     ?_Motor_SetDirecao:	
+  3771     0077                     ?_Motor_Parar:	
   3772                           ; 1 bytes @ 0x0
   3773                           
   3774     0077                     ?_SYSTEM_Initialize:	
@@ -3984,7 +3984,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   3978 ;;
   3979 ;; *************** function _main *****************
   3980 ;; Defined at:
-  3981 ;;		line 5 in file "main.c"
+  3981 ;;		line 6 in file "main.c"
   3982 ;; Parameters:    Size  Location     Type
   3983 ;;		None
   3984 ;; Auto vars:     Size  Location     Type
@@ -4022,27 +4022,27 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   4016                           ; Regs used in _main: [wreg+status,2+status,0+pclath+cstack]
   4017                           
   4018                           
-  4019                           ;main.c: 7:     SYSTEM_Initialize();
+  4019                           ;main.c: 8:     SYSTEM_Initialize();
   4020     0175  3181  210C  3181   	fcall	_SYSTEM_Initialize
   4021                           
-  4022                           ;main.c: 9:     Motor_Parar();
-  4023     0178  3182  2249  3181   	fcall	_Motor_Parar
-  4024                           
-  4025                           ;main.c: 11:     Motor_SetDirecao(1u);
-  4026     017B  3001               	movlw	1
-  4027     017C  3182  2215  3181   	fcall	_Motor_SetDirecao
-  4028                           
-  4029                           ;main.c: 12:     Motor_SetDuty(1023);
-  4030     017F  30FF               	movlw	255
-  4031     0180  00FB               	movwf	Motor_SetDuty@duty
-  4032     0181  3003               	movlw	3
-  4033     0182  00FC               	movwf	Motor_SetDuty@duty+1
-  4034     0183  3181  2160  3181   	fcall	_Motor_SetDuty
+  4022                           ;main.c: 9:     Motor_SetDirecao(1u);
+  4023     0178  3001               	movlw	1
+  4024     0179  3182  2215  3181   	fcall	_Motor_SetDirecao
+  4025                           
+  4026                           ;main.c: 10:     Motor_SetDuty(512);
+  4027     017C  3000               	movlw	0
+  4028     017D  00FB               	movwf	Motor_SetDuty@duty
+  4029     017E  3002               	movlw	2
+  4030     017F  00FC               	movwf	Motor_SetDuty@duty+1
+  4031     0180  3181  2160  3181   	fcall	_Motor_SetDuty
+  4032                           
+  4033                           ;main.c: 11:     Motor_Parar();
+  4034     0183  3182  2249  3181   	fcall	_Motor_Parar
   4035     0186                     l579:	
-  4036                           ;main.c: 14:     while (1)
+  4036                           ;main.c: 13:     while (1)
   4037                           
   4038     0186                     l580:	
-  4039                           ;main.c: 15:     {;main.c: 16:     }
+  4039                           ;main.c: 14:     {;main.c: 15:     }
   4040                           
   4041     0186  2986               	goto	l579
   4042     0187  3180  284F         	ljmp	start
@@ -5564,7 +5564,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   5548     0160                     _Motor_SetDuty:	
   5549                           ;psect for function _Motor_SetDuty
   5550                           
-  5551     0160                     l2662:	
+  5551     0160                     l2660:	
   5552                           ;incstack = 0
   5553                           ; Regs used in _Motor_SetDuty: [wreg+status,2+status,0+pclath+cstack]
   5554                           
@@ -5580,16 +5580,16 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   5563     0166  2968               	goto	u1391
   5564     0167  2969               	goto	u1390
   5565     0168                     u1391:
-  5566     0168  296D               	goto	l2666
+  5566     0168  296D               	goto	l2664
   5567     0169                     u1390:
-  5568     0169                     l2664:
+  5568     0169                     l2662:
   5569                           
   5570                           ;motor.c: 29:     {;motor.c: 30:         duty = 1023;
   5571     0169  30FF               	movlw	255
   5572     016A  00FB               	movwf	Motor_SetDuty@duty
   5573     016B  3003               	movlw	3
   5574     016C  00FC               	movwf	Motor_SetDuty@duty+1
-  5575     016D                     l2666:
+  5575     016D                     l2664:
   5576                           
   5577                           ;motor.c: 33:     PWM3_LoadDutyValue(duty);
   5578     016D  087C               	movf	Motor_SetDuty@duty+1,w
@@ -5642,7 +5642,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   5625                           ; Regs used in _Motor_SetDirecao: [wreg+status,2+status,0]
   5626                           ;Motor_SetDirecao@sentido stored from wreg
   5627     0215  00F7               	movwf	Motor_SetDirecao@sentido
-  5628     0216                     l2660:
+  5628     0216                     l2658:
   5629                           
   5630                           ;motor.c: 12: void Motor_SetDirecao(uint8_t sentido);motor.c: 13: {;motor.c: 14:     if 
       +                          (sentido == 1u)
@@ -5708,7 +5708,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   5690     0249                     _Motor_Parar:	
   5691                           ;psect for function _Motor_Parar
   5692                           
-  5693     0249                     l2658:	
+  5693     0249                     l2666:	
   5694                           ;incstack = 0
   5695                           ; Regs used in _Motor_Parar: [wreg+status,2+status,0+pclath+cstack]
   5696                           
@@ -7036,9 +7036,9 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
   6996                           ;	In-Circuit Debugger Mode
   6997                           ;	DEBUG = 0x1, unprogrammed default
   6998                           ;	Low-Voltage Programming Enable
-  6999                           ;	LVP = ON, Low-voltage programming enabled
+  6999                           ;	LVP = OFF, High-voltage on MCLR/VPP must be used for programming
   7000     8008                     	org	32776
-  7001     8008  3EFF               	dw	16127
+  7001     8008  1EFF               	dw	7935
 
 Data Sizes:
     Strings     0
@@ -7410,7 +7410,7 @@ DATA                 0      0      99      0.0%
 
 
 Microchip Technology PIC Macro Assembler V3.10 build 20250813170317 
-Symbol Table                                                                                   Thu Dec  3 17:30:37 2026
+Symbol Table                                                                                   Thu Dec  3 18:02:03 2026
 
                 ?_EUSART_SetRxInterruptHandler 0077               ??_IOCBF3_DefaultInterruptHandler 0077  
               ?_IOCBF3_DefaultInterruptHandler 0077                                             l42 0248  
@@ -7464,17 +7464,17 @@ Symbol Table                                                                    
                                          l2466 026E                                           l2570 00C0  
                                          l2562 00B9                                           l2490 014B  
                                          l2538 0191                                           l2554 01FA  
-                                         l2546 01F0                                           l2660 0216  
+                                         l2546 01F0                                           l2660 0160  
                                          l2468 027A                                           l2572 00C7  
                                          l2564 00BB                                           l2556 00AD  
                                          l2492 0154                                           l2484 0256  
-                                         l2548 01F2                                           l2662 0160  
+                                         l2548 01F2                                           l2662 0169  
                                          l2574 00CE                                           l2566 00BD  
                                          l2558 00AF                                           l2494 015B  
-                                         l2664 0169                                           l2576 00DA  
+                                         l2664 016D                                           l2576 00DA  
                                          l2568 00BF                                           l2496 015D  
                                          l2752 0175                                           l2594 0134  
-                                         l2658 0249                                           l2666 016D  
+                                         l2666 0249                                           l2658 0216  
                                          l2498 00DD                                           l2598 010C  
                                          u1315 0143                                           _LATA 010C  
                                          _LATB 010D                                           u1380 021B  

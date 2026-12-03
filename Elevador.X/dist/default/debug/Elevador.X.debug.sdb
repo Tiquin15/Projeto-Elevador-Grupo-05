@@ -3,18 +3,18 @@
 [d edition pro ]
 [d chip 16F1827 ]
 [d frameptr 6 ]
-"74 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+"74 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
 [e E358 . `uc
 SPI1_DEFAULT 0
 ]
-"85 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
+"85 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
 [e E2495 . `uc
 TEMP 2
 channel_Temp 29
 channel_DAC 30
 channel_FVR 31
 ]
-"34 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\controle.c
+"34 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\controle.c
 [e E71 . `uc
 SOLICITACAO_LIVRE 0
 SOLICITACAO_AGUARDANDO 1
@@ -50,7 +50,7 @@ CONTROLE_ANDARES_IGUAIS 3
 [v ___eecpymem __eecpymem `(v  1 e 1 0 ]
 "39
 [v ___memcpyee __memcpyee `(v  1 e 1 0 ]
-"54 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\controle.c
+"54 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\controle.c
 [v _Controle_ObterSentidoSolicitacao Controle_ObterSentidoSolicitacao `(uc  1 s 1 Controle_ObterSentidoSolicitacao ]
 "67
 [v _Controle_LocalizarSolicitacaoAguardando Controle_LocalizarSolicitacaoAguardando `(uc  1 s 1 Controle_LocalizarSolicitacaoAguardando ]
@@ -68,23 +68,23 @@ CONTROLE_ANDARES_IGUAIS 3
 [v _Controle_PlanejarContinuidade Controle_PlanejarContinuidade `(v  1 s 1 Controle_PlanejarContinuidade ]
 "335
 [v _Controle_IniciarAtendimento Controle_IniciarAtendimento `(v  1 s 1 Controle_IniciarAtendimento ]
-"5 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
+"6 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
 [v _main main `(v  1 e 1 0 ]
-"67 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
+"67 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
 [v _ADC_Initialize ADC_Initialize `(v  1 e 1 0 ]
-"58 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
+"58 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
 [v _CMP1_Initialize CMP1_Initialize `(v  1 e 1 0 ]
 "80
 [v _CMP1_GetOutputStatus CMP1_GetOutputStatus `(a  1 e 1 0 ]
 "85
 [v _CMP1_ISR CMP1_ISR `(v  1 e 1 0 ]
-"58 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
+"58 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
 [v _CMP2_Initialize CMP2_Initialize `(v  1 e 1 0 ]
 "80
 [v _CMP2_GetOutputStatus CMP2_GetOutputStatus `(a  1 e 1 0 ]
 "85
 [v _CMP2_ISR CMP2_ISR `(v  1 e 1 0 ]
-"83 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+"83 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
 [v _EUSART_Initialize EUSART_Initialize `(v  1 e 1 0 ]
 "173
 [v _EUSART_Receive_ISR EUSART_Receive_ISR `(v  1 e 1 0 ]
@@ -104,17 +104,17 @@ CONTROLE_ANDARES_IGUAIS 3
 [v _EUSART_SetErrorHandler EUSART_SetErrorHandler `(v  1 e 1 0 ]
 "234
 [v _EUSART_SetRxInterruptHandler EUSART_SetRxInterruptHandler `(v  1 e 1 0 ]
-"58 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/fvr.c
+"58 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/fvr.c
 [v _FVR_Initialize FVR_Initialize `(v  1 e 1 0 ]
-"52 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/interrupt_manager.c
+"52 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/interrupt_manager.c
 [v _INTERRUPT_InterruptManager INTERRUPT_InterruptManager `II(v  1 e 1 0 ]
-"50 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+"50 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
 [v _SYSTEM_Initialize SYSTEM_Initialize `(v  1 e 1 0 ]
 "68
 [v _OSCILLATOR_Initialize OSCILLATOR_Initialize `(v  1 e 1 0 ]
 "78
 [v _WDT_Initialize WDT_Initialize `(v  1 e 1 0 ]
-"58 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+"58 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
 [v _PIN_MANAGER_Initialize PIN_MANAGER_Initialize `(v  1 e 1 0 ]
 "119
 [v _PIN_MANAGER_IOC PIN_MANAGER_IOC `(v  1 e 1 0 ]
@@ -130,11 +130,11 @@ CONTROLE_ANDARES_IGUAIS 3
 [v _IOCBF3_SetInterruptHandler IOCBF3_SetInterruptHandler `(v  1 e 1 0 ]
 "188
 [v _IOCBF3_DefaultInterruptHandler IOCBF3_DefaultInterruptHandler `(v  1 e 1 0 ]
-"64 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
+"64 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
 [v _PWM3_Initialize PWM3_Initialize `(v  1 e 1 0 ]
 "82
 [v _PWM3_LoadDutyValue PWM3_LoadDutyValue `(v  1 e 1 0 ]
-"62 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+"62 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
 [v _SPI1_Initialize SPI1_Initialize `(v  1 e 1 0 ]
 "94
 [v _SPI1_ExchangeByte SPI1_ExchangeByte `(uc  1 e 1 0 ]
@@ -142,7 +142,7 @@ CONTROLE_ANDARES_IGUAIS 3
 [v _SPI1_Isr SPI1_Isr `(v  1 e 1 0 ]
 "153
 [v _SPI1_SetInterruptHandler SPI1_SetInterruptHandler `(v  1 e 1 0 ]
-"64 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+"64 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
 [v _TMR0_Initialize TMR0_Initialize `(v  1 e 1 0 ]
 "108
 [v _TMR0_ISR TMR0_ISR `(v  1 e 1 0 ]
@@ -150,19 +150,19 @@ CONTROLE_ANDARES_IGUAIS 3
 [v _TMR0_SetInterruptHandler TMR0_SetInterruptHandler `(v  1 e 1 0 ]
 "129
 [v _TMR0_DefaultInterruptHandler TMR0_DefaultInterruptHandler `(v  1 e 1 0 ]
-"63 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
+"63 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
 [v _TMR1_Initialize TMR1_Initialize `(v  1 e 1 0 ]
 "113
 [v _TMR1_WriteTimer TMR1_WriteTimer `(v  1 e 1 0 ]
-"62 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr2.c
+"62 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr2.c
 [v _TMR2_Initialize TMR2_Initialize `(v  1 e 1 0 ]
-"12 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
+"12 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
 [v _Motor_SetDirecao Motor_SetDirecao `(v  1 e 1 0 ]
 "26
 [v _Motor_SetDuty Motor_SetDuty `(v  1 e 1 0 ]
 "36
 [v _Motor_Parar Motor_Parar `(v  1 e 1 0 ]
-"40 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
+"40 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
 [v _Sensores_S1_Interrupcao Sensores_S1_Interrupcao `(v  1 s 1 Sensores_S1_Interrupcao ]
 "46
 [v _Sensores_S2_Interrupcao Sensores_S2_Interrupcao `(v  1 s 1 Sensores_S2_Interrupcao ]
@@ -172,16 +172,16 @@ CONTROLE_ANDARES_IGUAIS 3
 [v _Sensores_ObterAndar Sensores_ObterAndar `(uc  1 e 1 0 ]
 "199
 [v _Sensores_ObterPosicao Sensores_ObterPosicao `(us  1 e 2 0 ]
-"9 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\tempo.c
+"9 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\tempo.c
 [v _Tempo_Interrupcao Tempo_Interrupcao `(v  1 s 1 Tempo_Interrupcao ]
 "23
 [v _Tempo_Millis Tempo_Millis `(ul  1 e 4 0 ]
 "35
 [v _Tempo_Decorrido Tempo_Decorrido `(ul  1 e 4 0 ]
-"65 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X/mcc_generated_files/spi1.h
+"65 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X/mcc_generated_files/spi1.h
 [v _MSSP1_InterruptHandler MSSP1_InterruptHandler `*.37(v  1 e 2 0 ]
 [s S1324 . 3 `uc 1 origem 1 0 `uc 1 destino 1 1 `E71 1 estado 1 2 ]
-"34 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\controle.c
+"34 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\controle.c
 [v _fila fila `[5]S1324  1 s 15 fila ]
 "36
 [v _quantidadeSolicitacoes quantidadeSolicitacoes `uc  1 s 1 quantidadeSolicitacoes ]
@@ -606,7 +606,7 @@ CONTROLE_ANDARES_IGUAIS 3
 ]
 [u S216 . 1 `S205 1 . 1 0 `S214 1 . 1 0 ]
 [v _IOCBFbits IOCBFbits `VES216  1 e 1 @918 ]
-"63 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+"63 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
 [v _eusartRxHead eusartRxHead `VEuc  1 e 1 0 ]
 "64
 [v _eusartRxTail eusartRxTail `VEuc  1 e 1 0 ]
@@ -632,20 +632,20 @@ CONTROLE_ANDARES_IGUAIS 3
 [v _EUSART_OverrunErrorHandler EUSART_OverrunErrorHandler `*.37(v  1 e 2 0 ]
 "77
 [v _EUSART_ErrorHandler EUSART_ErrorHandler `*.37(v  1 e 2 0 ]
-"54 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+"54 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
 [v _IOCBF0_InterruptHandler IOCBF0_InterruptHandler `*.37(v  1 e 2 0 ]
 "55
 [v _IOCBF3_InterruptHandler IOCBF3_InterruptHandler `*.37(v  1 e 2 0 ]
 [s S408 . 4 `uc 1 con1 1 0 `uc 1 stat 1 1 `uc 1 add 1 2 `uc 1 operation 1 3 ]
-"58 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+"58 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
 [v _spi1_configuration spi1_configuration `DC[1]S408  1 s 4 spi1_configuration ]
-"58 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+"58 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
 [v _timer0ReloadVal timer0ReloadVal `VEuc  1 e 1 0 ]
 "59
 [v _TMR0_InterruptHandler TMR0_InterruptHandler `*.37(v  1 e 2 0 ]
-"57 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
+"57 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
 [v _timer1ReloadVal timer1ReloadVal `VEus  1 e 2 0 ]
-"8 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
+"8 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
 [v _eventoS1 eventoS1 `VEuc  1 s 1 eventoS1 ]
 "9
 [v _eventoS2 eventoS2 `VEuc  1 s 1 eventoS2 ]
@@ -663,14 +663,14 @@ CONTROLE_ANDARES_IGUAIS 3
 [v _velocidadeAtual velocidadeAtual `us  1 s 2 velocidadeAtual ]
 "37
 [v _primeiroPulso primeiroPulso `uc  1 s 1 primeiroPulso ]
-"6 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\tempo.c
+"6 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\tempo.c
 [v _contadorMillis contadorMillis `VEul  1 s 4 contadorMillis ]
-"5 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
+"6 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
 [v _main main `(v  1 e 1 0 ]
 {
-"17
+"16
 } 0
-"50 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+"50 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
 [v _SYSTEM_Initialize SYSTEM_Initialize `(v  1 e 1 0 ]
 {
 "66
@@ -680,17 +680,17 @@ CONTROLE_ANDARES_IGUAIS 3
 {
 "82
 } 0
-"62 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr2.c
+"62 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr2.c
 [v _TMR2_Initialize TMR2_Initialize `(v  1 e 1 0 ]
 {
 "77
 } 0
-"63 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
+"63 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
 [v _TMR1_Initialize TMR1_Initialize `(v  1 e 1 0 ]
 {
 "84
 } 0
-"64 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+"64 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
 [v _TMR0_Initialize TMR0_Initialize `(v  1 e 1 0 ]
 {
 "85
@@ -701,7 +701,7 @@ CONTROLE_ANDARES_IGUAIS 3
 [v TMR0_SetInterruptHandler@InterruptHandler InterruptHandler `*.37(v  1 p 2 0 ]
 "127
 } 0
-"62 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+"62 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
 [v _SPI1_Initialize SPI1_Initialize `(v  1 e 1 0 ]
 {
 "72
@@ -712,12 +712,12 @@ CONTROLE_ANDARES_IGUAIS 3
 [v SPI1_SetInterruptHandler@handler handler `*.37(v  1 p 2 0 ]
 "156
 } 0
-"64 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
+"64 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
 [v _PWM3_Initialize PWM3_Initialize `(v  1 e 1 0 ]
 {
 "80
 } 0
-"58 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+"58 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
 [v _PIN_MANAGER_Initialize PIN_MANAGER_Initialize `(v  1 e 1 0 ]
 {
 "117
@@ -734,17 +734,17 @@ CONTROLE_ANDARES_IGUAIS 3
 [v IOCBF0_SetInterruptHandler@InterruptHandler InterruptHandler `*.37(v  1 p 2 0 ]
 "153
 } 0
-"68 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+"68 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
 [v _OSCILLATOR_Initialize OSCILLATOR_Initialize `(v  1 e 1 0 ]
 {
 "76
 } 0
-"58 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/fvr.c
+"58 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/fvr.c
 [v _FVR_Initialize FVR_Initialize `(v  1 e 1 0 ]
 {
 "62
 } 0
-"83 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+"83 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
 [v _EUSART_Initialize EUSART_Initialize `(v  1 e 1 0 ]
 {
 "119
@@ -773,22 +773,22 @@ CONTROLE_ANDARES_IGUAIS 3
 [v EUSART_SetErrorHandler@interruptHandler interruptHandler `*.37(v  1 p 2 0 ]
 "231
 } 0
-"58 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
+"58 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
 [v _CMP2_Initialize CMP2_Initialize `(v  1 e 1 0 ]
 {
 "78
 } 0
-"58 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
+"58 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
 [v _CMP1_Initialize CMP1_Initialize `(v  1 e 1 0 ]
 {
 "78
 } 0
-"67 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
+"67 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
 [v _ADC_Initialize ADC_Initialize `(v  1 e 1 0 ]
 {
 "83
 } 0
-"26 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
+"26 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
 [v _Motor_SetDuty Motor_SetDuty `(v  1 e 1 0 ]
 {
 [v Motor_SetDuty@duty duty `us  1 p 2 4 ]
@@ -808,18 +808,18 @@ CONTROLE_ANDARES_IGUAIS 3
 {
 "39
 } 0
-"82 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
+"82 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
 [v _PWM3_LoadDutyValue PWM3_LoadDutyValue `(v  1 e 1 0 ]
 {
 [v PWM3_LoadDutyValue@dutyValue dutyValue `us  1 p 2 0 ]
 "89
 } 0
-"52 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/interrupt_manager.c
+"52 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/interrupt_manager.c
 [v _INTERRUPT_InterruptManager INTERRUPT_InterruptManager `II(v  1 e 1 0 ]
 {
 "78
 } 0
-"108 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+"108 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
 [v _TMR0_ISR TMR0_ISR `(v  1 e 1 0 ]
 {
 "122
@@ -829,12 +829,12 @@ CONTROLE_ANDARES_IGUAIS 3
 {
 "132
 } 0
-"9 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\tempo.c
+"9 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\tempo.c
 [v _Tempo_Interrupcao Tempo_Interrupcao `(v  1 s 1 Tempo_Interrupcao ]
 {
 "12
 } 0
-"119 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+"119 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
 [v _PIN_MANAGER_IOC PIN_MANAGER_IOC `(v  1 e 1 0 ]
 {
 "131
@@ -849,12 +849,12 @@ CONTROLE_ANDARES_IGUAIS 3
 {
 "191
 } 0
-"46 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
+"46 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
 [v _Sensores_S2_Interrupcao Sensores_S2_Interrupcao `(v  1 s 1 Sensores_S2_Interrupcao ]
 {
 "49
 } 0
-"136 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+"136 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
 [v _IOCBF0_ISR IOCBF0_ISR `(v  1 e 1 0 ]
 {
 "146
@@ -864,12 +864,12 @@ CONTROLE_ANDARES_IGUAIS 3
 {
 "161
 } 0
-"40 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
+"40 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
 [v _Sensores_S1_Interrupcao Sensores_S1_Interrupcao `(v  1 s 1 Sensores_S1_Interrupcao ]
 {
 "43
 } 0
-"173 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+"173 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
 [v _EUSART_Receive_ISR EUSART_Receive_ISR `(v  1 e 1 0 ]
 {
 "195
@@ -893,12 +893,12 @@ CONTROLE_ANDARES_IGUAIS 3
 {
 "205
 } 0
-"85 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
+"85 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
 [v _CMP2_ISR CMP2_ISR `(v  1 e 1 0 ]
 {
 "89
 } 0
-"85 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
+"85 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
 [v _CMP1_ISR CMP1_ISR `(v  1 e 1 0 ]
 {
 "89

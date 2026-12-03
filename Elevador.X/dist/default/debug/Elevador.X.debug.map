@@ -6,10 +6,10 @@ Linker command line:
   --edf=D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\dat\20260422061108_en.msgs \
   -cn -h+dist/default/debug\Elevador.X.debug.sym \
   --cmf=dist/default/debug\Elevador.X.debug.cmf -z -Q16F1827 \
-  -oC:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_3.o \
+  -oC:\Users\victo\AppData\Local\Temp\xcAsgog.0\driver_tmp_3.o \
   --defsym=__MPLAB_BUILD=1 --fixupoverflow=error \
   -Mdist/default/debug/Elevador.X.debug.map \
-  --md=C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_0.dat -E1 \
+  --md=C:\Users\victo\AppData\Local\Temp\xcAsgog.0\driver_tmp_0.dat -E1 \
   -ver=XC8 Compiler -ACODE=00h-07FFhx2 -ASTRCODE=00h-0FFFh \
   -ASTRING=00h-0FFhx16 -ACONST=00h-0FFhx16 -AENTRY=00h-0FFhx16 \
   -ACOMMON=070h-07Fh -ABANK0=020h-06Fh -ABANK1=0A0h-0EFh \
@@ -32,7 +32,7 @@ Linker command line:
   -peeprom_data=EEDATA -DEEDATA=2 -DCODE=2 -DSTRCODE=2 -DSTRING=2 -DCONST=2 \
   -DENTRY=2 -preset_vec=00h,intentry=04h,sivt,init,end_init -ppowerup=CODE \
   -pcinit=CODE -pfunctab=ENTRY -k \
-  C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_15.o \
+  C:\Users\victo\AppData\Local\Temp\xcAsgog.0\driver_tmp_15.o \
   dist/default/debug\Elevador.X.debug.o 
 
 Object code version is 3.11
@@ -42,7 +42,7 @@ Machine type is 16F1827
 
 
                 Name                               Link     Load   Length Selector   Space Scale
-C:\Users\victo\AppData\Local\Temp\xcAs32c.0\driver_tmp_15.o
+C:\Users\victo\AppData\Local\Temp\xcAsgog.0\driver_tmp_15.o
                 end_init                             4F       4F        2        8       0
                 reset_vec                             0        0        2        0       0
                 config                             8007     8007        2        0       4

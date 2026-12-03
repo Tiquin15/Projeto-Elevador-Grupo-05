@@ -8,8 +8,6 @@
 # 2 "<built-in>" 2
 # 1 "main.c" 2
 
-# 1 "./mcc_generated_files/mcc.h" 1
-# 49 "./mcc_generated_files/mcc.h"
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/xc.h" 1 3
 # 18 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/xc.h" 3
 extern const char __xc8_OPTIM_SPEED;
@@ -4324,7 +4322,9 @@ extern __bank0 unsigned char __resetbits;
 extern __bank0 __bit __powerdown;
 extern __bank0 __bit __timeout;
 # 29 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/xc.h" 2 3
-# 50 "./mcc_generated_files/mcc.h" 2
+# 3 "main.c" 2
+# 1 "./mcc_generated_files/mcc.h" 1
+# 50 "./mcc_generated_files/mcc.h"
 # 1 "./mcc_generated_files/device_config.h" 1
 # 51 "./mcc_generated_files/mcc.h" 2
 # 1 "./mcc_generated_files/pin_manager.h" 1
@@ -4709,22 +4709,20 @@ void SYSTEM_Initialize(void);
 void OSCILLATOR_Initialize(void);
 # 105 "./mcc_generated_files/mcc.h"
 void WDT_Initialize(void);
-# 3 "main.c" 2
+# 4 "main.c" 2
 # 1 "./motor.h" 1
 # 12 "./motor.h"
 void Motor_SetDirecao(uint8_t sentido);
 void Motor_SetDuty(uint16_t duty);
 void Motor_Parar(void);
-# 4 "main.c" 2
+# 5 "main.c" 2
 
 void main(void)
 {
     SYSTEM_Initialize();
-
-    Motor_Parar();
-
     Motor_SetDirecao(1u);
-    Motor_SetDuty(1023);
+    Motor_SetDuty(512);
+    Motor_Parar();
 
     while (1)
     {

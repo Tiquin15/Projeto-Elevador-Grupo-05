@@ -4,15 +4,15 @@ Version 4.0 HI-TECH Software Intermediate Code
 "80 ./mcc_generated_files/mcc.h
 [; ;./mcc_generated_files/mcc.h: 80: void SYSTEM_Initialize(void);
 [v _SYSTEM_Initialize `(v ~T0 @X0 0 ef ]
-"14 ./motor.h
-[; ;./motor.h: 14: void Motor_Parar(void);
-[v _Motor_Parar `(v ~T0 @X0 0 ef ]
-"12
+"12 ./motor.h
 [; ;./motor.h: 12: void Motor_SetDirecao(uint8_t sentido);
 [v _Motor_SetDirecao `(v ~T0 @X0 0 ef1`uc ]
 "13
 [; ;./motor.h: 13: void Motor_SetDuty(uint16_t duty);
 [v _Motor_SetDuty `(v ~T0 @X0 0 ef1`us ]
+"14
+[; ;./motor.h: 14: void Motor_Parar(void);
+[v _Motor_Parar `(v ~T0 @X0 0 ef ]
 "38 D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h
 [; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 38: __asm("INDF0 equ 00h");
 [; <" INDF0 equ 00h ;# ">
@@ -491,39 +491,39 @@ Version 4.0 HI-TECH Software Intermediate Code
 [; ;./mcc_generated_files/spi1.h: 65: void (*MSSP1_InterruptHandler)(void);
 [v _MSSP1_InterruptHandler `*F2835 ~T0 @X0 1 e ]
 [v $root$_main `(v ~T0 @X0 0 e ]
-"5 main.c
-[; ;main.c: 5: void main(void)
+"6 main.c
+[; ;main.c: 6: void main(void)
 [v _main `(v ~T0 @X0 1 ef ]
-"6
-[; ;main.c: 6: {
+"7
+[; ;main.c: 7: {
 {
 [e :U _main ]
 [f ]
-"7
-[; ;main.c: 7:     SYSTEM_Initialize();
+"8
+[; ;main.c: 8:     SYSTEM_Initialize();
 [e ( _SYSTEM_Initialize ..  ]
 "9
-[; ;main.c: 9:     Motor_Parar();
-[e ( _Motor_Parar ..  ]
-"11
-[; ;main.c: 11:     Motor_SetDirecao(1u);
+[; ;main.c: 9:     Motor_SetDirecao(1u);
 [e ( _Motor_SetDirecao (1 -> -> 1 `ui `uc ]
-"12
-[; ;main.c: 12:     Motor_SetDuty(1023);
-[e ( _Motor_SetDuty (1 -> -> 1023 `i `us ]
-"14
-[; ;main.c: 14:     while (1)
+"10
+[; ;main.c: 10:     Motor_SetDuty(512);
+[e ( _Motor_SetDuty (1 -> -> 512 `i `us ]
+"11
+[; ;main.c: 11:     Motor_Parar();
+[e ( _Motor_Parar ..  ]
+"13
+[; ;main.c: 13:     while (1)
 [e :U 361 ]
-"15
-[; ;main.c: 15:     {
+"14
+[; ;main.c: 14:     {
 {
-"16
-[; ;main.c: 16:     }
+"15
+[; ;main.c: 15:     }
 }
 [e :U 360 ]
 [e $U 361  ]
 [e :U 362 ]
-"17
-[; ;main.c: 17: }
+"16
+[; ;main.c: 16: }
 [e :UE 359 ]
 }

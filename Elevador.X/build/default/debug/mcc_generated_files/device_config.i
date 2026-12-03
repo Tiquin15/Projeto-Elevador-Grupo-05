@@ -24,4 +24,4 @@
 #pragma config PLLEN = OFF
 #pragma config STVREN = ON
 #pragma config BORV = LO
-#pragma config LVP = ON
+#pragma config LVP = OFF
