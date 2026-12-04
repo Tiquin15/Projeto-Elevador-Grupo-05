@@ -7,7 +7,6 @@
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/language_support.h" 1 3
 # 2 "<built-in>" 2
 # 1 "main.c" 2
-
 # 1 "./mcc_generated_files/mcc.h" 1
 # 49 "./mcc_generated_files/mcc.h"
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/xc.h" 1 3
@@ -4709,19 +4708,60 @@ void SYSTEM_Initialize(void);
 void OSCILLATOR_Initialize(void);
 # 105 "./mcc_generated_files/mcc.h"
 void WDT_Initialize(void);
-# 3 "main.c" 2
+# 2 "main.c" 2
+# 1 "./sensores.h" 1
 
-volatile uint8_t cmp1_teste = 0;
-volatile uint8_t cmp2_teste = 0;
+
+
+
+
+
+void Sensores_Initialize(void);
+
+
+void Sensores_Processar(void);
+
+
+uint8_t Sensores_ObterAndar(void);
+
+
+uint16_t Sensores_ObterPosicao(void);
+
+
+uint16_t Sensores_ObterVelocidade(void);
+# 3 "main.c" 2
+# 1 "./tempo.h" 1
+
+
+
+
+
+
+void Tempo_Initialize(void);
+uint32_t Tempo_Millis(void);
+uint32_t Tempo_Decorrido(uint32_t instanteInicial);
+# 4 "main.c" 2
 
 volatile uint8_t s1_teste = 0;
 volatile uint8_t s2_teste = 0;
 
+volatile uint8_t cmp1_teste = 0;
+volatile uint8_t cmp2_teste = 0;
+
+volatile uint8_t encoder_teste = 0;
+volatile uint8_t dir_teste = 0;
+
 volatile uint8_t andar_teste = 255;
+
+volatile uint16_t posicao_teste = 0;
+volatile uint16_t velocidade_teste = 0;
 
 void main(void)
 {
     SYSTEM_Initialize();
+
+    Tempo_Initialize();
+    Sensores_Initialize();
 
     (INTCONbits.GIE = 1);
     (INTCONbits.PEIE = 1);
@@ -4729,34 +4769,25 @@ void main(void)
     while (1)
     {
 
+        s1_teste = (PORTBbits.RB0 == 0);
+        s2_teste = (PORTBbits.RB3 == 0);
+
 
         cmp1_teste = CMP1_GetOutputStatus();
         cmp2_teste = CMP2_GetOutputStatus();
 
 
-        s1_teste = (PORTBbits.RB0 == 0);
-        s2_teste = (PORTBbits.RB3 == 0);
+        encoder_teste = PORTAbits.RA4;
 
 
-        if (s1_teste)
-        {
-            andar_teste = 0;
-        }
-        else if (s2_teste)
-        {
-            andar_teste = 1;
-        }
-        else if (cmp1_teste)
-        {
-            andar_teste = 2;
-        }
-        else if (cmp2_teste)
-        {
-            andar_teste = 3;
-        }
-        else
-        {
-            andar_teste = 255;
-        }
+        do { LATAbits.LATA7 = 1; } while(0);
+        dir_teste = LATAbits.LATA7;
+
+        Sensores_Processar();
+
+
+        andar_teste = Sensores_ObterAndar();
+        posicao_teste = Sensores_ObterPosicao();
+        velocidade_teste = Sensores_ObterVelocidade();
     }
 }
