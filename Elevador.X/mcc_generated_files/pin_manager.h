@@ -99,16 +99,6 @@
 #define TEMP_SetAnalogMode()      do { ANSELAbits.ANSA2 = 1; } while(0)
 #define TEMP_SetDigitalMode()     do { ANSELAbits.ANSA2 = 0; } while(0)
 
-// get/set RA3 procedures
-#define RA3_SetHigh()            do { LATAbits.LATA3 = 1; } while(0)
-#define RA3_SetLow()             do { LATAbits.LATA3 = 0; } while(0)
-#define RA3_Toggle()             do { LATAbits.LATA3 = ~LATAbits.LATA3; } while(0)
-#define RA3_GetValue()              PORTAbits.RA3
-#define RA3_SetDigitalInput()    do { TRISAbits.TRISA3 = 1; } while(0)
-#define RA3_SetDigitalOutput()   do { TRISAbits.TRISA3 = 0; } while(0)
-#define RA3_SetAnalogMode()         do { ANSELAbits.ANSA3 = 1; } while(0)
-#define RA3_SetDigitalMode()        do { ANSELAbits.ANSA3 = 0; } while(0)
-
 // get/set ENC aliases
 #define ENC_TRIS                 TRISAbits.TRISA4
 #define ENC_LAT                  LATAbits.LATA4
