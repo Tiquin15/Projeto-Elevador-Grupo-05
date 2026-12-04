@@ -68,7 +68,7 @@ CONTROLE_ANDARES_IGUAIS 3
 [v _Controle_PlanejarContinuidade Controle_PlanejarContinuidade `(v  1 s 1 Controle_PlanejarContinuidade ]
 "335
 [v _Controle_IniciarAtendimento Controle_IniciarAtendimento `(v  1 s 1 Controle_IniciarAtendimento ]
-"19 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
+"10 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
 [v _main main `(v  1 e 1 0 ]
 "67 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
 [v _ADC_Initialize ADC_Initialize `(v  1 e 1 0 ]
@@ -186,9 +186,9 @@ CONTROLE_ANDARES_IGUAIS 3
 [v _Tempo_Decorrido Tempo_Decorrido `(ul  1 e 4 0 ]
 "65 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X/mcc_generated_files/spi1.h
 [v _MSSP1_InterruptHandler MSSP1_InterruptHandler `*.37(v  1 e 2 0 ]
-[s S1435 . 3 `uc 1 origem 1 0 `uc 1 destino 1 1 `E71 1 estado 1 2 ]
+[s S1393 . 3 `uc 1 origem 1 0 `uc 1 destino 1 1 `E71 1 estado 1 2 ]
 "34 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\controle.c
-[v _fila fila `[5]S1435  1 s 15 fila ]
+[v _fila fila `[5]S1393  1 s 15 fila ]
 "36
 [v _quantidadeSolicitacoes quantidadeSolicitacoes `uc  1 s 1 quantidadeSolicitacoes ]
 "37
@@ -226,7 +226,7 @@ CONTROLE_ANDARES_IGUAIS 3
 ]
 [u S317 . 1 `S303 1 . 1 0 `S312 1 . 1 0 ]
 [v _INTCONbits INTCONbits `VES317  1 e 1 @11 ]
-[s S1310 . 1 `uc 1 RA0 1 0 :1:0 
+[s S1312 . 1 `uc 1 RA0 1 0 :1:0 
 `uc 1 RA1 1 0 :1:1 
 `uc 1 RA2 1 0 :1:2 
 `uc 1 RA3 1 0 :1:3 
@@ -236,9 +236,9 @@ CONTROLE_ANDARES_IGUAIS 3
 `uc 1 RA7 1 0 :1:7 
 ]
 "430
-[u S1319 . 1 `S1310 1 . 1 0 ]
-[v _PORTAbits PORTAbits `VES1319  1 e 1 @12 ]
-[s S1287 . 1 `uc 1 RB0 1 0 :1:0 
+[u S1321 . 1 `S1312 1 . 1 0 ]
+[v _PORTAbits PORTAbits `VES1321  1 e 1 @12 ]
+[s S1506 . 1 `uc 1 RB0 1 0 :1:0 
 `uc 1 RB1 1 0 :1:1 
 `uc 1 RB2 1 0 :1:2 
 `uc 1 RB3 1 0 :1:3 
@@ -248,8 +248,8 @@ CONTROLE_ANDARES_IGUAIS 3
 `uc 1 RB7 1 0 :1:7 
 ]
 "492
-[u S1296 . 1 `S1287 1 . 1 0 ]
-[v _PORTBbits PORTBbits `VES1296  1 e 1 @13 ]
+[u S1515 . 1 `S1506 1 . 1 0 ]
+[v _PORTBbits PORTBbits `VES1515  1 e 1 @13 ]
 [s S85 . 1 `uc 1 TMR1IF 1 0 :1:0 
 `uc 1 TMR2IF 1 0 :1:1 
 `uc 1 CCP1IF 1 0 :1:2 
@@ -426,7 +426,7 @@ CONTROLE_ANDARES_IGUAIS 3
 [v _ADCON1 ADCON1 `VEuc  1 e 1 @158 ]
 "2023
 [v _LATA LATA `VEuc  1 e 1 @268 ]
-[s S1331 . 1 `uc 1 LATA0 1 0 :1:0 
+[s S1287 . 1 `uc 1 LATA0 1 0 :1:0 
 `uc 1 LATA1 1 0 :1:1 
 `uc 1 LATA2 1 0 :1:2 
 `uc 1 LATA3 1 0 :1:3 
@@ -436,8 +436,8 @@ CONTROLE_ANDARES_IGUAIS 3
 `uc 1 LATA7 1 0 :1:7 
 ]
 "2040
-[u S1340 . 1 `S1331 1 . 1 0 ]
-[v _LATAbits LATAbits `VES1340  1 e 1 @268 ]
+[u S1296 . 1 `S1287 1 . 1 0 ]
+[v _LATAbits LATAbits `VES1296  1 e 1 @268 ]
 "2080
 [v _LATB LATB `VEuc  1 e 1 @269 ]
 "2142
@@ -612,24 +612,12 @@ CONTROLE_ANDARES_IGUAIS 3
 ]
 [u S216 . 1 `S205 1 . 1 0 `S214 1 . 1 0 ]
 [v _IOCBFbits IOCBFbits `VES216  1 e 1 @918 ]
-"5 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
-[v _s1_teste s1_teste `VEuc  1 e 1 0 ]
-"6
-[v _s2_teste s2_teste `VEuc  1 e 1 0 ]
-"8
-[v _cmp1_teste cmp1_teste `VEuc  1 e 1 0 ]
-"9
-[v _cmp2_teste cmp2_teste `VEuc  1 e 1 0 ]
-"11
+"6 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
 [v _encoder_teste encoder_teste `VEuc  1 e 1 0 ]
-"12
-[v _dir_teste dir_teste `VEuc  1 e 1 0 ]
-"14
-[v _andar_teste andar_teste `VEuc  1 e 1 0 ]
-"16
-[v _posicao_teste posicao_teste `VEus  1 e 2 0 ]
-"17
+"7
 [v _velocidade_teste velocidade_teste `VEus  1 e 2 0 ]
+"8
+[v _tempo_teste tempo_teste `VEul  1 e 4 0 ]
 "63 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
 [v _eusartRxHead eusartRxHead `VEuc  1 e 1 0 ]
 "64
@@ -689,10 +677,12 @@ CONTROLE_ANDARES_IGUAIS 3
 [v _primeiroPulso primeiroPulso `uc  1 s 1 primeiroPulso ]
 "6 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\tempo.c
 [v _contadorMillis contadorMillis `VEul  1 s 4 contadorMillis ]
-"19 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
+"10 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
 [v _main main `(v  1 e 1 0 ]
 {
-"53
+"24
+[v main@contador_teste contador_teste `VEul  1 a 4 17 ]
+"33
 } 0
 "15 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\tempo.c
 [v _Tempo_Initialize Tempo_Initialize `(v  1 e 1 0 ]
@@ -703,16 +693,6 @@ CONTROLE_ANDARES_IGUAIS 3
 [v _Sensores_ObterVelocidade Sensores_ObterVelocidade `(us  1 e 2 0 ]
 {
 "207
-} 0
-"199
-[v _Sensores_ObterPosicao Sensores_ObterPosicao `(us  1 e 2 0 ]
-{
-"202
-} 0
-"194
-[v _Sensores_ObterAndar Sensores_ObterAndar `(uc  1 e 1 0 ]
-{
-"197
 } 0
 "51
 [v _Sensores_Initialize Sensores_Initialize `(v  1 e 1 0 ]

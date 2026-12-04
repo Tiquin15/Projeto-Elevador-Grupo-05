@@ -25,34 +25,6 @@ Version 4.0 HI-TECH Software Intermediate Code
 "358
 [; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 358: extern volatile INTCONbits_t INTCONbits __attribute__((address(0x00B)));
 [v _INTCONbits `VS30 ~T0 @X0 0 e@11 ]
-"481
-[; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 481:     struct {
-[s S36 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S36 . RB0 RB1 RB2 RB3 RB4 RB5 RB6 RB7 ]
-"480
-[; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 480: typedef union {
-[u S35 `S36 1 ]
-[n S35 . . ]
-"492
-[; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 492: extern volatile PORTBbits_t PORTBbits __attribute__((address(0x00D)));
-[v _PORTBbits `VS35 ~T0 @X0 0 e@13 ]
-"132 ./mcc_generated_files/cmp1.h
-[; ;./mcc_generated_files/cmp1.h: 132: _Bool CMP1_GetOutputStatus(void);
-[v _CMP1_GetOutputStatus `(a ~T0 @X0 0 ef ]
-"132 ./mcc_generated_files/cmp2.h
-[; ;./mcc_generated_files/cmp2.h: 132: _Bool CMP2_GetOutputStatus(void);
-[v _CMP2_GetOutputStatus `(a ~T0 @X0 0 ef ]
-"419 D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h
-[; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 419:     struct {
-[s S34 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S34 . RA0 RA1 RA2 RA3 RA4 RA5 RA6 RA7 ]
-"418
-[; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 418: typedef union {
-[u S33 `S34 1 ]
-[n S33 . . ]
-"430
-[; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 430: extern volatile PORTAbits_t PORTAbits __attribute__((address(0x00C)));
-[v _PORTAbits `VS33 ~T0 @X0 0 e@12 ]
 "2029
 [; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 2029:     struct {
 [s S110 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
@@ -67,15 +39,23 @@ Version 4.0 HI-TECH Software Intermediate Code
 "10 ./sensores.h
 [; ;./sensores.h: 10: void Sensores_Processar(void);
 [v _Sensores_Processar `(v ~T0 @X0 0 ef ]
-"13
-[; ;./sensores.h: 13: uint8_t Sensores_ObterAndar(void);
-[v _Sensores_ObterAndar `(uc ~T0 @X0 0 ef ]
-"16
-[; ;./sensores.h: 16: uint16_t Sensores_ObterPosicao(void);
-[v _Sensores_ObterPosicao `(us ~T0 @X0 0 ef ]
-"19
+"419 D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h
+[; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 419:     struct {
+[s S34 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S34 . RA0 RA1 RA2 RA3 RA4 RA5 RA6 RA7 ]
+"418
+[; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 418: typedef union {
+[u S33 `S34 1 ]
+[n S33 . . ]
+"430
+[; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 430: extern volatile PORTAbits_t PORTAbits __attribute__((address(0x00C)));
+[v _PORTAbits `VS33 ~T0 @X0 0 e@12 ]
+"19 ./sensores.h
 [; ;./sensores.h: 19: uint16_t Sensores_ObterVelocidade(void);
 [v _Sensores_ObterVelocidade `(us ~T0 @X0 0 ef ]
+"8 ./tempo.h
+[; ;./tempo.h: 8: uint32_t Tempo_Millis(void);
+[v _Tempo_Millis `(ul ~T0 @X0 0 ef ]
 "38 D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h
 [; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 38: __asm("INDF0 equ 00h");
 [; <" INDF0 equ 00h ;# ">
@@ -553,134 +533,84 @@ Version 4.0 HI-TECH Software Intermediate Code
 "65 ./mcc_generated_files/spi1.h
 [; ;./mcc_generated_files/spi1.h: 65: void (*MSSP1_InterruptHandler)(void);
 [v _MSSP1_InterruptHandler `*F2835 ~T0 @X0 1 e ]
-"5 main.c
-[; ;main.c: 5: volatile uint8_t s1_teste = 0;
-[v _s1_teste `Vuc ~T0 @X0 1 e ]
-[i _s1_teste
--> -> 0 `i `uc
-]
-"6
-[; ;main.c: 6: volatile uint8_t s2_teste = 0;
-[v _s2_teste `Vuc ~T0 @X0 1 e ]
-[i _s2_teste
--> -> 0 `i `uc
-]
-"8
-[; ;main.c: 8: volatile uint8_t cmp1_teste = 0;
-[v _cmp1_teste `Vuc ~T0 @X0 1 e ]
-[i _cmp1_teste
--> -> 0 `i `uc
-]
-"9
-[; ;main.c: 9: volatile uint8_t cmp2_teste = 0;
-[v _cmp2_teste `Vuc ~T0 @X0 1 e ]
-[i _cmp2_teste
--> -> 0 `i `uc
-]
-"11
-[; ;main.c: 11: volatile uint8_t encoder_teste = 0;
+"6 main.c
+[; ;main.c: 6: volatile uint8_t encoder_teste = 0;
 [v _encoder_teste `Vuc ~T0 @X0 1 e ]
 [i _encoder_teste
 -> -> 0 `i `uc
 ]
-"12
-[; ;main.c: 12: volatile uint8_t dir_teste = 0;
-[v _dir_teste `Vuc ~T0 @X0 1 e ]
-[i _dir_teste
--> -> 0 `i `uc
-]
-"14
-[; ;main.c: 14: volatile uint8_t andar_teste = 255;
-[v _andar_teste `Vuc ~T0 @X0 1 e ]
-[i _andar_teste
--> -> 255 `i `uc
-]
-"16
-[; ;main.c: 16: volatile uint16_t posicao_teste = 0;
-[v _posicao_teste `Vus ~T0 @X0 1 e ]
-[i _posicao_teste
--> -> 0 `i `us
-]
-"17
-[; ;main.c: 17: volatile uint16_t velocidade_teste = 0;
+"7
+[; ;main.c: 7: volatile uint16_t velocidade_teste = 0;
 [v _velocidade_teste `Vus ~T0 @X0 1 e ]
 [i _velocidade_teste
 -> -> 0 `i `us
 ]
+"8
+[; ;main.c: 8: volatile uint32_t tempo_teste = 0;
+[v _tempo_teste `Vul ~T0 @X0 1 e ]
+[i _tempo_teste
+-> -> -> 0 `i `l `ul
+]
 [v $root$_main `(v ~T0 @X0 0 e ]
-"19
-[; ;main.c: 19: void main(void)
+"10
+[; ;main.c: 10: void main(void)
 [v _main `(v ~T0 @X0 1 ef ]
-"20
-[; ;main.c: 20: {
+"11
+[; ;main.c: 11: {
 {
 [e :U _main ]
 [f ]
-"21
-[; ;main.c: 21:     SYSTEM_Initialize();
+"12
+[; ;main.c: 12:     SYSTEM_Initialize();
 [e ( _SYSTEM_Initialize ..  ]
-"23
-[; ;main.c: 23:     Tempo_Initialize();
+"14
+[; ;main.c: 14:     Tempo_Initialize();
 [e ( _Tempo_Initialize ..  ]
-"24
-[; ;main.c: 24:     Sensores_Initialize();
+"15
+[; ;main.c: 15:     Sensores_Initialize();
 [e ( _Sensores_Initialize ..  ]
-"26
-[; ;main.c: 26:     (INTCONbits.GIE = 1);
+"17
+[; ;main.c: 17:     (INTCONbits.GIE = 1);
 [e = . . _INTCONbits 0 7 -> -> 1 `i `uc ]
-"27
-[; ;main.c: 27:     (INTCONbits.PEIE = 1);
+"18
+[; ;main.c: 18:     (INTCONbits.PEIE = 1);
 [e = . . _INTCONbits 0 6 -> -> 1 `i `uc ]
-"29
-[; ;main.c: 29:     while (1)
-[e :U 361 ]
-"30
-[; ;main.c: 30:     {
-{
-"32
-[; ;main.c: 32:         s1_teste = (PORTBbits.RB0 == 0);
-[e = _s1_teste -> -> == -> . . _PORTBbits 0 0 `i -> 0 `i `i `uc ]
-"33
-[; ;main.c: 33:         s2_teste = (PORTBbits.RB3 == 0);
-[e = _s2_teste -> -> == -> . . _PORTBbits 0 3 `i -> 0 `i `i `uc ]
-"36
-[; ;main.c: 36:         cmp1_teste = CMP1_GetOutputStatus();
-[e = _cmp1_teste -> ( _CMP1_GetOutputStatus ..  `uc ]
-"37
-[; ;main.c: 37:         cmp2_teste = CMP2_GetOutputStatus();
-[e = _cmp2_teste -> ( _CMP2_GetOutputStatus ..  `uc ]
-"40
-[; ;main.c: 40:         encoder_teste = PORTAbits.RA4;
-[e = _encoder_teste . . _PORTAbits 0 4 ]
-"43
-[; ;main.c: 43:         do { LATAbits.LATA7 = 1; } while(0);
-[e :U 365 ]
+"20
+[; ;main.c: 20:     do { LATAbits.LATA7 = 1; } while(0);
+[e :U 362 ]
 {
 [e = . . _LATAbits 0 7 -> -> 1 `i `uc ]
 }
+[e :U 361 ]
+"22
+[; ;main.c: 22:     while (1)
 [e :U 364 ]
-"44
-[; ;main.c: 44:         dir_teste = LATAbits.LATA7;
-[e = _dir_teste . . _LATAbits 0 7 ]
-"46
-[; ;main.c: 46:         Sensores_Processar();
+"23
+[; ;main.c: 23:     {
+{
+"24
+[; ;main.c: 24:         volatile uint32_t contador_teste = 0;
+[v _contador_teste `Vul ~T0 @X0 1 a ]
+[e = _contador_teste -> -> -> 0 `i `l `ul ]
+"25
+[; ;main.c: 25:         Sensores_Processar();
 [e ( _Sensores_Processar ..  ]
-"49
-[; ;main.c: 49:         andar_teste = Sensores_ObterAndar();
-[e = _andar_teste ( _Sensores_ObterAndar ..  ]
-"50
-[; ;main.c: 50:         posicao_teste = Sensores_ObterPosicao();
-[e = _posicao_teste ( _Sensores_ObterPosicao ..  ]
-"51
-[; ;main.c: 51:         velocidade_teste = Sensores_ObterVelocidade();
+"27
+[; ;main.c: 27:         encoder_teste = PORTAbits.RA4;
+[e = _encoder_teste . . _PORTAbits 0 4 ]
+"29
+[; ;main.c: 29:         velocidade_teste = Sensores_ObterVelocidade();
 [e = _velocidade_teste ( _Sensores_ObterVelocidade ..  ]
-"52
-[; ;main.c: 52:     }
+"31
+[; ;main.c: 31:         tempo_teste = Tempo_Millis();
+[e = _tempo_teste ( _Tempo_Millis ..  ]
+"32
+[; ;main.c: 32:     }
 }
-[e :U 360 ]
-[e $U 361  ]
-[e :U 362 ]
-"53
-[; ;main.c: 53: }
+[e :U 363 ]
+[e $U 364  ]
+[e :U 365 ]
+"33
+[; ;main.c: 33: }
 [e :UE 359 ]
 }
