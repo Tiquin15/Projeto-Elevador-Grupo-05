@@ -14,5 +14,4 @@ mcc_generated_files/fvr.h  \
 mcc_generated_files/pwm3.h  \
 mcc_generated_files/adc.h  \
 mcc_generated_files/eusart.h  \
-sensores.h  \
-tempo.h 
+motor.h 

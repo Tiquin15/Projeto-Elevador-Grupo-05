@@ -1,33 +1,58 @@
 
+#include <xc.h>
 #include "mcc_generated_files/mcc.h"
-#include "sensores.h"
-#include "tempo.h"
+#include "motor.h"
 
-volatile uint8_t encoder_teste = 0;
-volatile uint16_t velocidade_teste = 0;
-volatile uint32_t tempo_teste = 0;
+volatile uint8_t cmp1_teste = 0;
+volatile uint8_t cmp2_teste = 0;
+
+volatile uint8_t s1_teste = 0;
+volatile uint8_t s2_teste = 0;
+
+volatile uint8_t andar_teste = 255;
 
 void main(void)
 {
-    SYSTEM_Initialize();
-
-    Tempo_Initialize();
-    Sensores_Initialize();
+SYSTEM_Initialize();
+    Motor_SetDirecao(MOTOR_SUBIR);
+    Motor_SetDuty(512);
+    Motor_Parar();
+    
 
     INTERRUPT_GlobalInterruptEnable();
     INTERRUPT_PeripheralInterruptEnable();
 
-    DIR_SetHigh();
+while (1)
+{
+         
+        // Leitura direta das saídas dos comparadores
+        cmp1_teste = CMP1_GetOutputStatus();
+        cmp2_teste = CMP2_GetOutputStatus();
 
-    while (1)
-    {
-        volatile uint32_t contador_teste = 0;
-        Sensores_Processar();
+        // Leitura dos sensores digitais
+        s1_teste = (S1_GetValue() == 0);
+        s2_teste = (S2_GetValue() == 0);
 
-        encoder_teste = ENC_GetValue();
-
-        velocidade_teste = Sensores_ObterVelocidade();
-
-        tempo_teste = Tempo_Millis();
-    }
+        // Identificação do andar
+        if (s1_teste)
+        {
+            andar_teste = 0;
+        }
+        else if (s2_teste)
+        {
+            andar_teste = 1;
+        }
+        else if (cmp1_teste)
+        {
+            andar_teste = 2;
+        }
+        else if (cmp2_teste)
+        {
+            andar_teste = 3;
+        }
+        else
+        {
+            andar_teste = 255;
+        }
+}
 }

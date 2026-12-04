@@ -1,7 +1,7 @@
 
 16F1827 Memory Summary:
-    Program space        used   55Eh (  1374) of  1000h words   ( 33.5%)
-    Data space           used    89h (   137) of   180h bytes   ( 35.7%)
+    Program space        used   2FCh (   764) of  1000h words   ( 18.7%)
+    Data space           used    6Ah (   106) of   180h bytes   ( 27.6%)
     EEPROM space         used     0h (     0) of   100h bytes   (  0.0%)
     Configuration bits   used     2h (     2) of     2h words   (100.0%)
     ID Location space    used     0h (     0) of     4h bytes   (  0.0%)
