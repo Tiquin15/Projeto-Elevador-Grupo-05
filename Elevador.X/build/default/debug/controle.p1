@@ -1,1 +1,1347 @@
 Version 4.0 HI-TECH Software Intermediate Code
+"34 controle.c
+[; ;controle.c: 34: static Solicitacao_t fila[5u];
+[c E71 0 1 2 .. ]
+[n E71 . SOLICITACAO_LIVRE SOLICITACAO_AGUARDANDO SOLICITACAO_A_BORDO  ]
+"28
+[; ;controle.c: 28: {
+[s S2 `uc 1 `uc 1 `E71 1 ]
+[n S2 . origem destino estado ]
+"47
+[; ;controle.c: 47: static Controle_Estado_t estadoControle = ESTADO_REPOUSO;
+[c E76 0 1 2 3 .. ]
+[n E76 . ESTADO_REPOUSO ESTADO_MOVIMENTO ESTADO_ESPERA_PARADA ESTADO_ESPERA_INVERSAO  ]
+"12 ./motor.h
+[; ;./motor.h: 12: void Motor_SetDirecao(uint8_t sentido);
+[v _Motor_SetDirecao `(v ~T0 @X0 0 ef1`uc ]
+"14
+[; ;./motor.h: 14: void Motor_Parar(void);
+[v _Motor_Parar `(v ~T0 @X0 0 ef ]
+"13
+[; ;./motor.h: 13: void Motor_SetDuty(uint16_t duty);
+[v _Motor_SetDuty `(v ~T0 @X0 0 ef1`us ]
+"8 ./tempo.h
+[; ;./tempo.h: 8: uint32_t Tempo_Millis(void);
+[v _Tempo_Millis `(ul ~T0 @X0 0 ef ]
+"13 ./sensores.h
+[; ;./sensores.h: 13: uint8_t Sensores_ObterAndar(void);
+[v _Sensores_ObterAndar `(uc ~T0 @X0 0 ef ]
+"16
+[; ;./sensores.h: 16: uint16_t Sensores_ObterPosicao(void);
+[v _Sensores_ObterPosicao `(us ~T0 @X0 0 ef ]
+"413 controle.c
+[; ;controle.c: 413: Controle_Resultado_t Controle_AdicionarSolicitacao(
+[c E36 0 1 2 3 .. ]
+[n E36 . CONTROLE_OK CONTROLE_FILA_CHEIA CONTROLE_ANDAR_INVALIDO CONTROLE_ANDARES_IGUAIS  ]
+"9 ./tempo.h
+[; ;./tempo.h: 9: uint32_t Tempo_Decorrido(uint32_t instanteInicial);
+[v _Tempo_Decorrido `(ul ~T0 @X0 0 ef1`ul ]
+"34 controle.c
+[; ;controle.c: 34: static Solicitacao_t fila[5u];
+[v _fila `S2 ~T0 @X0 -> 5 `i s ]
+"36
+[; ;controle.c: 36: static uint8_t quantidadeSolicitacoes = 0;
+[v _quantidadeSolicitacoes `uc ~T0 @X0 1 s ]
+[i _quantidadeSolicitacoes
+-> -> 0 `i `uc
+]
+"37
+[; ;controle.c: 37: static uint8_t andarAlvo = 0;
+[v _andarAlvo `uc ~T0 @X0 1 s ]
+[i _andarAlvo
+-> -> 0 `i `uc
+]
+"38
+[; ;controle.c: 38: static uint8_t andarProcessado = 255u;
+[v _andarProcessado `uc ~T0 @X0 1 s ]
+[i _andarProcessado
+-> -> 255 `ui `uc
+]
+"40
+[; ;controle.c: 40: static uint8_t indiceColetaInicial = 255u;
+[v _indiceColetaInicial `uc ~T0 @X0 1 s ]
+[i _indiceColetaInicial
+-> -> 255 `ui `uc
+]
+"42
+[; ;controle.c: 42: static uint8_t sentidoAtual = 0u;
+[v _sentidoAtual `uc ~T0 @X0 1 s ]
+[i _sentidoAtual
+-> -> 0 `ui `uc
+]
+"43
+[; ;controle.c: 43: static uint8_t sentidoPendente = 0u;
+[v _sentidoPendente `uc ~T0 @X0 1 s ]
+[i _sentidoPendente
+-> -> 0 `ui `uc
+]
+"45
+[; ;controle.c: 45: static uint8_t inverterAposParada = 0;
+[v _inverterAposParada `uc ~T0 @X0 1 s ]
+[i _inverterAposParada
+-> -> 0 `i `uc
+]
+"47
+[; ;controle.c: 47: static Controle_Estado_t estadoControle = ESTADO_REPOUSO;
+[v _estadoControle `E76 ~T0 @X0 1 s ]
+[i _estadoControle
+. `E76 0
+]
+"49
+[; ;controle.c: 49: static uint32_t instanteChegada = 0;
+[v _instanteChegada `ul ~T0 @X0 1 s ]
+[i _instanteChegada
+-> -> -> 0 `i `l `ul
+]
+"50
+[; ;controle.c: 50: static uint32_t instanteInversao = 0;
+[v _instanteInversao `ul ~T0 @X0 1 s ]
+[i _instanteInversao
+-> -> -> 0 `i `l `ul
+]
+"54
+[; ;controle.c: 54: static uint8_t Controle_ObterSentidoSolicitacao(uint8_t indice)
+[v _Controle_ObterSentidoSolicitacao `(uc ~T0 @X0 1 sf1`uc ]
+"55
+[; ;controle.c: 55: {
+{
+[e :U _Controle_ObterSentidoSolicitacao ]
+"54
+[; ;controle.c: 54: static uint8_t Controle_ObterSentidoSolicitacao(uint8_t indice)
+[v _indice `uc ~T0 @X0 1 r1 ]
+"55
+[; ;controle.c: 55: {
+[f ]
+"56
+[; ;controle.c: 56:     if (fila[indice].destino > fila[indice].origem)
+[e $ ! > -> . *U + &U _fila * -> _indice `ux -> -> # *U &U _fila `ui `ux 1 `i -> . *U + &U _fila * -> _indice `ux -> -> # *U &U _fila `ui `ux 0 `i 4  ]
+"57
+[; ;controle.c: 57:         return 1u;
+[e ) -> -> 1 `ui `uc ]
+[e $UE 3  ]
+[e :U 4 ]
+"59
+[; ;controle.c: 59:     if (fila[indice].destino < fila[indice].origem)
+[e $ ! < -> . *U + &U _fila * -> _indice `ux -> -> # *U &U _fila `ui `ux 1 `i -> . *U + &U _fila * -> _indice `ux -> -> # *U &U _fila `ui `ux 0 `i 5  ]
+"60
+[; ;controle.c: 60:         return 2u;
+[e ) -> -> 2 `ui `uc ]
+[e $UE 3  ]
+[e :U 5 ]
+"62
+[; ;controle.c: 62:     return 0u;
+[e ) -> -> 0 `ui `uc ]
+[e $UE 3  ]
+"63
+[; ;controle.c: 63: }
+[e :UE 3 ]
+}
+"67
+[; ;controle.c: 67: static uint8_t Controle_LocalizarSolicitacaoAguardando(void)
+[v _Controle_LocalizarSolicitacaoAguardando `(uc ~T0 @X0 1 sf ]
+"68
+[; ;controle.c: 68: {
+{
+[e :U _Controle_LocalizarSolicitacaoAguardando ]
+[f ]
+"69
+[; ;controle.c: 69:     uint8_t i;
+[v _i `uc ~T0 @X0 1 a ]
+"71
+[; ;controle.c: 71:     for (i = 0; i < 5u; i++)
+{
+[e = _i -> -> 0 `i `uc ]
+[e $ < -> _i `ui -> 5 `ui 7  ]
+[e $U 8  ]
+[e :U 7 ]
+"72
+[; ;controle.c: 72:     {
+{
+"73
+[; ;controle.c: 73:         if (fila[i].estado == SOLICITACAO_AGUARDANDO)
+[e $ ! == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E71 1 `ui 10  ]
+"74
+[; ;controle.c: 74:             return i;
+[e ) _i ]
+[e $UE 6  ]
+[e :U 10 ]
+"75
+[; ;controle.c: 75:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e $ < -> _i `ui -> 5 `ui 7  ]
+[e :U 8 ]
+}
+"77
+[; ;controle.c: 77:     return 255u;
+[e ) -> -> 255 `ui `uc ]
+[e $UE 6  ]
+"78
+[; ;controle.c: 78: }
+[e :UE 6 ]
+}
+"88
+[; ;controle.c: 88: static uint8_t Controle_ExisteDestinoA_Bordo(uint8_t andar)
+[v _Controle_ExisteDestinoA_Bordo `(uc ~T0 @X0 1 sf1`uc ]
+"89
+[; ;controle.c: 89: {
+{
+[e :U _Controle_ExisteDestinoA_Bordo ]
+"88
+[; ;controle.c: 88: static uint8_t Controle_ExisteDestinoA_Bordo(uint8_t andar)
+[v _andar `uc ~T0 @X0 1 r1 ]
+"89
+[; ;controle.c: 89: {
+[f ]
+"90
+[; ;controle.c: 90:     uint8_t i;
+[v _i `uc ~T0 @X0 1 a ]
+"92
+[; ;controle.c: 92:     for (i = 0; i < 5u; i++)
+{
+[e = _i -> -> 0 `i `uc ]
+[e $ < -> _i `ui -> 5 `ui 12  ]
+[e $U 13  ]
+[e :U 12 ]
+"93
+[; ;controle.c: 93:     {
+{
+"94
+[; ;controle.c: 94:         if ((fila[i].estado == SOLICITACAO_A_BORDO) &&
+[e $ ! && == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E71 2 `ui == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 1 `i -> _andar `i 15  ]
+"96
+[; ;controle.c: 96:         {
+{
+"97
+[; ;controle.c: 97:             return 1;
+[e ) -> -> 1 `i `uc ]
+[e $UE 11  ]
+"98
+[; ;controle.c: 98:         }
+}
+[e :U 15 ]
+"99
+[; ;controle.c: 99:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e $ < -> _i `ui -> 5 `ui 12  ]
+[e :U 13 ]
+}
+"101
+[; ;controle.c: 101:     return 0;
+[e ) -> -> 0 `i `uc ]
+[e $UE 11  ]
+"102
+[; ;controle.c: 102: }
+[e :UE 11 ]
+}
+"106
+[; ;controle.c: 106: static void Controle_IniciarMovimento(uint8_t sentido)
+[v _Controle_IniciarMovimento `(v ~T0 @X0 1 sf1`uc ]
+"107
+[; ;controle.c: 107: {
+{
+[e :U _Controle_IniciarMovimento ]
+"106
+[; ;controle.c: 106: static void Controle_IniciarMovimento(uint8_t sentido)
+[v _sentido `uc ~T0 @X0 1 r1 ]
+"107
+[; ;controle.c: 107: {
+[f ]
+"108
+[; ;controle.c: 108:     if (sentido == 1u)
+[e $ ! == -> _sentido `ui -> 1 `ui 17  ]
+"109
+[; ;controle.c: 109:         Motor_SetDirecao(1u);
+[e ( _Motor_SetDirecao (1 -> -> 1 `ui `uc ]
+[e $U 18  ]
+"111
+[; ;controle.c: 111:     else if (sentido == 2u)
+[e :U 17 ]
+[e $ ! == -> _sentido `ui -> 2 `ui 19  ]
+"112
+[; ;controle.c: 112:         Motor_SetDirecao(0u);
+[e ( _Motor_SetDirecao (1 -> -> 0 `ui `uc ]
+[e $U 20  ]
+"114
+[; ;controle.c: 114:     else
+[e :U 19 ]
+"115
+[; ;controle.c: 115:     {
+{
+"116
+[; ;controle.c: 116:         Motor_Parar();
+[e ( _Motor_Parar ..  ]
+"117
+[; ;controle.c: 117:         sentidoAtual = 0u;
+[e = _sentidoAtual -> -> 0 `ui `uc ]
+"118
+[; ;controle.c: 118:         return;
+[e $UE 16  ]
+"119
+[; ;controle.c: 119:     }
+}
+[e :U 20 ]
+[e :U 18 ]
+"121
+[; ;controle.c: 121:     sentidoAtual = sentido;
+[e = _sentidoAtual _sentido ]
+"122
+[; ;controle.c: 122:     Motor_SetDuty(410u);
+[e ( _Motor_SetDuty (1 -> -> 410 `ui `us ]
+"123
+[; ;controle.c: 123: }
+[e :UE 16 ]
+}
+"127
+[; ;controle.c: 127: static void Controle_ProgramarInversao(uint8_t novoSentido)
+[v _Controle_ProgramarInversao `(v ~T0 @X0 1 sf1`uc ]
+"128
+[; ;controle.c: 128: {
+{
+[e :U _Controle_ProgramarInversao ]
+"127
+[; ;controle.c: 127: static void Controle_ProgramarInversao(uint8_t novoSentido)
+[v _novoSentido `uc ~T0 @X0 1 r1 ]
+"128
+[; ;controle.c: 128: {
+[f ]
+"129
+[; ;controle.c: 129:     Motor_Parar();
+[e ( _Motor_Parar ..  ]
+"131
+[; ;controle.c: 131:     sentidoAtual = 0u;
+[e = _sentidoAtual -> -> 0 `ui `uc ]
+"132
+[; ;controle.c: 132:     sentidoPendente = novoSentido;
+[e = _sentidoPendente _novoSentido ]
+"134
+[; ;controle.c: 134:     instanteInversao = Tempo_Millis();
+[e = _instanteInversao ( _Tempo_Millis ..  ]
+"136
+[; ;controle.c: 136:     estadoControle = ESTADO_ESPERA_INVERSAO;
+[e = _estadoControle . `E76 3 ]
+"137
+[; ;controle.c: 137: }
+[e :UE 21 ]
+}
+"144
+[; ;controle.c: 144: static uint8_t Controle_ObterProximaParada(uint8_t andarReferencia)
+[v _Controle_ObterProximaParada `(uc ~T0 @X0 1 sf1`uc ]
+"145
+[; ;controle.c: 145: {
+{
+[e :U _Controle_ObterProximaParada ]
+"144
+[; ;controle.c: 144: static uint8_t Controle_ObterProximaParada(uint8_t andarReferencia)
+[v _andarReferencia `uc ~T0 @X0 1 r1 ]
+"145
+[; ;controle.c: 145: {
+[f ]
+"146
+[; ;controle.c: 146:     uint8_t i;
+[v _i `uc ~T0 @X0 1 a ]
+"147
+[; ;controle.c: 147:     uint8_t proximaParada = 255u;
+[v _proximaParada `uc ~T0 @X0 1 a ]
+[e = _proximaParada -> -> 255 `ui `uc ]
+"148
+[; ;controle.c: 148:     uint8_t sentidoSolicitacao;
+[v _sentidoSolicitacao `uc ~T0 @X0 1 a ]
+"150
+[; ;controle.c: 150:     for (i = 0; i < 5u; i++)
+{
+[e = _i -> -> 0 `i `uc ]
+[e $ < -> _i `ui -> 5 `ui 23  ]
+[e $U 24  ]
+[e :U 23 ]
+"151
+[; ;controle.c: 151:     {
+{
+"152
+[; ;controle.c: 152:         if (fila[i].estado == SOLICITACAO_A_BORDO)
+[e $ ! == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E71 2 `ui 26  ]
+"153
+[; ;controle.c: 153:         {
+{
+"154
+[; ;controle.c: 154:             if (sentidoAtual == 1u)
+[e $ ! == -> _sentidoAtual `ui -> 1 `ui 27  ]
+"155
+[; ;controle.c: 155:             {
+{
+"156
+[; ;controle.c: 156:                 if ((fila[i].destino > andarReferencia) &&
+[e $ ! && > -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 1 `i -> _andarReferencia `i || == -> _proximaParada `ui -> 255 `ui < -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 1 `i -> _proximaParada `i 28  ]
+"159
+[; ;controle.c: 159:                 {
+{
+"160
+[; ;controle.c: 160:                     proximaParada = fila[i].destino;
+[e = _proximaParada . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 1 ]
+"161
+[; ;controle.c: 161:                 }
+}
+[e :U 28 ]
+"162
+[; ;controle.c: 162:             }
+}
+[e $U 29  ]
+"163
+[; ;controle.c: 163:             else if (sentidoAtual == 2u)
+[e :U 27 ]
+[e $ ! == -> _sentidoAtual `ui -> 2 `ui 30  ]
+"164
+[; ;controle.c: 164:             {
+{
+"165
+[; ;controle.c: 165:                 if ((fila[i].destino < andarReferencia) &&
+[e $ ! && < -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 1 `i -> _andarReferencia `i || == -> _proximaParada `ui -> 255 `ui > -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 1 `i -> _proximaParada `i 31  ]
+"168
+[; ;controle.c: 168:                 {
+{
+"169
+[; ;controle.c: 169:                     proximaParada = fila[i].destino;
+[e = _proximaParada . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 1 ]
+"170
+[; ;controle.c: 170:                 }
+}
+[e :U 31 ]
+"171
+[; ;controle.c: 171:             }
+}
+[e :U 30 ]
+[e :U 29 ]
+"172
+[; ;controle.c: 172:         }
+}
+[e $U 32  ]
+"173
+[; ;controle.c: 173:         else if (fila[i].estado == SOLICITACAO_AGUARDANDO)
+[e :U 26 ]
+[e $ ! == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E71 1 `ui 33  ]
+"174
+[; ;controle.c: 174:         {
+{
+"175
+[; ;controle.c: 175:             sentidoSolicitacao =
+[e = _sentidoSolicitacao ( _Controle_ObterSentidoSolicitacao (1 _i ]
+"178
+[; ;controle.c: 178:             if (sentidoSolicitacao == sentidoAtual)
+[e $ ! == -> _sentidoSolicitacao `i -> _sentidoAtual `i 34  ]
+"179
+[; ;controle.c: 179:             {
+{
+"180
+[; ;controle.c: 180:                 if (sentidoAtual == 1u)
+[e $ ! == -> _sentidoAtual `ui -> 1 `ui 35  ]
+"181
+[; ;controle.c: 181:                 {
+{
+"182
+[; ;controle.c: 182:                     if ((fila[i].origem > andarReferencia) &&
+[e $ ! && > -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 0 `i -> _andarReferencia `i || == -> _proximaParada `ui -> 255 `ui < -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 0 `i -> _proximaParada `i 36  ]
+"185
+[; ;controle.c: 185:                     {
+{
+"186
+[; ;controle.c: 186:                         proximaParada = fila[i].origem;
+[e = _proximaParada . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 0 ]
+"187
+[; ;controle.c: 187:                     }
+}
+[e :U 36 ]
+"188
+[; ;controle.c: 188:                 }
+}
+[e $U 37  ]
+"189
+[; ;controle.c: 189:                 else if (sentidoAtual == 2u)
+[e :U 35 ]
+[e $ ! == -> _sentidoAtual `ui -> 2 `ui 38  ]
+"190
+[; ;controle.c: 190:                 {
+{
+"191
+[; ;controle.c: 191:                     if ((fila[i].origem < andarReferencia) &&
+[e $ ! && < -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 0 `i -> _andarReferencia `i || == -> _proximaParada `ui -> 255 `ui > -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 0 `i -> _proximaParada `i 39  ]
+"194
+[; ;controle.c: 194:                     {
+{
+"195
+[; ;controle.c: 195:                         proximaParada = fila[i].origem;
+[e = _proximaParada . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 0 ]
+"196
+[; ;controle.c: 196:                     }
+}
+[e :U 39 ]
+"197
+[; ;controle.c: 197:                 }
+}
+[e :U 38 ]
+[e :U 37 ]
+"198
+[; ;controle.c: 198:             }
+}
+[e :U 34 ]
+"199
+[; ;controle.c: 199:         }
+}
+[e :U 33 ]
+[e :U 32 ]
+"200
+[; ;controle.c: 200:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e $ < -> _i `ui -> 5 `ui 23  ]
+[e :U 24 ]
+}
+"202
+[; ;controle.c: 202:     if (proximaParada == 255u)
+[e $ ! == -> _proximaParada `ui -> 255 `ui 40  ]
+"203
+[; ;controle.c: 203:     {
+{
+"204
+[; ;controle.c: 204:         if (sentidoAtual == 1u)
+[e $ ! == -> _sentidoAtual `ui -> 1 `ui 41  ]
+"205
+[; ;controle.c: 205:             proximaParada = 4u - 1u;
+[e = _proximaParada -> - -> 4 `ui -> 1 `ui `uc ]
+[e $U 42  ]
+"207
+[; ;controle.c: 207:         else if (sentidoAtual == 2u)
+[e :U 41 ]
+[e $ ! == -> _sentidoAtual `ui -> 2 `ui 43  ]
+"208
+[; ;controle.c: 208:             proximaParada = 0u;
+[e = _proximaParada -> -> 0 `ui `uc ]
+[e :U 43 ]
+[e :U 42 ]
+"209
+[; ;controle.c: 209:     }
+}
+[e :U 40 ]
+"211
+[; ;controle.c: 211:     return proximaParada;
+[e ) _proximaParada ]
+[e $UE 22  ]
+"212
+[; ;controle.c: 212: }
+[e :UE 22 ]
+}
+"216
+[; ;controle.c: 216: static void Controle_ProcessarAndar(uint8_t andar)
+[v _Controle_ProcessarAndar `(v ~T0 @X0 1 sf1`uc ]
+"217
+[; ;controle.c: 217: {
+{
+[e :U _Controle_ProcessarAndar ]
+"216
+[; ;controle.c: 216: static void Controle_ProcessarAndar(uint8_t andar)
+[v _andar `uc ~T0 @X0 1 r1 ]
+"217
+[; ;controle.c: 217: {
+[f ]
+"218
+[; ;controle.c: 218:     uint8_t i;
+[v _i `uc ~T0 @X0 1 a ]
+"219
+[; ;controle.c: 219:     uint8_t sentidoSolicitacao;
+[v _sentidoSolicitacao `uc ~T0 @X0 1 a ]
+"222
+[; ;controle.c: 222:     for (i = 0; i < 5u; i++)
+{
+[e = _i -> -> 0 `i `uc ]
+[e $ < -> _i `ui -> 5 `ui 45  ]
+[e $U 46  ]
+[e :U 45 ]
+"223
+[; ;controle.c: 223:     {
+{
+"224
+[; ;controle.c: 224:         if ((fila[i].estado == SOLICITACAO_A_BORDO) &&
+[e $ ! && == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E71 2 `ui == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 1 `i -> _andar `i 48  ]
+"226
+[; ;controle.c: 226:         {
+{
+"227
+[; ;controle.c: 227:             fila[i].estado = SOLICITACAO_LIVRE;
+[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 . `E71 0 ]
+"229
+[; ;controle.c: 229:             fila[i].origem = 255u;
+[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 0 -> -> 255 `ui `uc ]
+"230
+[; ;controle.c: 230:             fila[i].destino = 255u;
+[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 1 -> -> 255 `ui `uc ]
+"232
+[; ;controle.c: 232:             if (quantidadeSolicitacoes > 0)
+[e $ ! > -> _quantidadeSolicitacoes `i -> 0 `i 49  ]
+"233
+[; ;controle.c: 233:                 quantidadeSolicitacoes--;
+[e -- _quantidadeSolicitacoes -> -> 1 `i `uc ]
+[e :U 49 ]
+"234
+[; ;controle.c: 234:         }
+}
+[e :U 48 ]
+"235
+[; ;controle.c: 235:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e $ < -> _i `ui -> 5 `ui 45  ]
+[e :U 46 ]
+}
+"238
+[; ;controle.c: 238:     if (indiceColetaInicial < 5u)
+[e $ ! < -> _indiceColetaInicial `ui -> 5 `ui 50  ]
+"239
+[; ;controle.c: 239:     {
+{
+"240
+[; ;controle.c: 240:         i = indiceColetaInicial;
+[e = _i _indiceColetaInicial ]
+"242
+[; ;controle.c: 242:         if ((fila[i].estado == SOLICITACAO_AGUARDANDO) &&
+[e $ ! && == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E71 1 `ui == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 0 `i -> _andar `i 51  ]
+"244
+[; ;controle.c: 244:         {
+{
+"245
+[; ;controle.c: 245:             sentidoSolicitacao =
+[e = _sentidoSolicitacao ( _Controle_ObterSentidoSolicitacao (1 _i ]
+"248
+[; ;controle.c: 248:             fila[i].estado = SOLICITACAO_A_BORDO;
+[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 . `E71 2 ]
+"250
+[; ;controle.c: 250:             if (sentidoSolicitacao != sentidoAtual)
+[e $ ! != -> _sentidoSolicitacao `i -> _sentidoAtual `i 52  ]
+"251
+[; ;controle.c: 251:             {
+{
+"252
+[; ;controle.c: 252:                 inverterAposParada = 1;
+[e = _inverterAposParada -> -> 1 `i `uc ]
+"253
+[; ;controle.c: 253:                 sentidoPendente = sentidoSolicitacao;
+[e = _sentidoPendente _sentidoSolicitacao ]
+"254
+[; ;controle.c: 254:             }
+}
+[e :U 52 ]
+"256
+[; ;controle.c: 256:             indiceColetaInicial = 255u;
+[e = _indiceColetaInicial -> -> 255 `ui `uc ]
+"257
+[; ;controle.c: 257:         }
+}
+[e :U 51 ]
+"258
+[; ;controle.c: 258:     }
+}
+[e :U 50 ]
+"261
+[; ;controle.c: 261:     if (inverterAposParada == 0)
+[e $ ! == -> _inverterAposParada `i -> 0 `i 53  ]
+"262
+[; ;controle.c: 262:     {
+{
+"263
+[; ;controle.c: 263:         for (i = 0; i < 5u; i++)
+{
+[e = _i -> -> 0 `i `uc ]
+[e $ < -> _i `ui -> 5 `ui 54  ]
+[e $U 55  ]
+[e :U 54 ]
+"264
+[; ;controle.c: 264:         {
+{
+"265
+[; ;controle.c: 265:             if ((fila[i].estado == SOLICITACAO_AGUARDANDO) &&
+[e $ ! && && == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E71 1 `ui == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 0 `i -> _andar `i == -> ( _Controle_ObterSentidoSolicitacao (1 _i `i -> _sentidoAtual `i 57  ]
+"268
+[; ;controle.c: 268:             {
+{
+"269
+[; ;controle.c: 269:                 fila[i].estado = SOLICITACAO_A_BORDO;
+[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 . `E71 2 ]
+"270
+[; ;controle.c: 270:             }
+}
+[e :U 57 ]
+"271
+[; ;controle.c: 271:         }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e $ < -> _i `ui -> 5 `ui 54  ]
+[e :U 55 ]
+}
+"272
+[; ;controle.c: 272:     }
+}
+[e :U 53 ]
+"273
+[; ;controle.c: 273: }
+[e :UE 44 ]
+}
+"277
+[; ;controle.c: 277: static void Controle_PlanejarContinuidade(uint8_t andar)
+[v _Controle_PlanejarContinuidade `(v ~T0 @X0 1 sf1`uc ]
+"278
+[; ;controle.c: 278: {
+{
+[e :U _Controle_PlanejarContinuidade ]
+"277
+[; ;controle.c: 277: static void Controle_PlanejarContinuidade(uint8_t andar)
+[v _andar `uc ~T0 @X0 1 r1 ]
+"278
+[; ;controle.c: 278: {
+[f ]
+"279
+[; ;controle.c: 279:     uint8_t novoSentido;
+[v _novoSentido `uc ~T0 @X0 1 a ]
+"282
+[; ;controle.c: 282:     if (quantidadeSolicitacoes == 0)
+[e $ ! == -> _quantidadeSolicitacoes `i -> 0 `i 59  ]
+"283
+[; ;controle.c: 283:     {
+{
+"284
+[; ;controle.c: 284:         indiceColetaInicial = 255u;
+[e = _indiceColetaInicial -> -> 255 `ui `uc ]
+"286
+[; ;controle.c: 286:         if (andar == 0u)
+[e $ ! == -> _andar `ui -> 0 `ui 60  ]
+"287
+[; ;controle.c: 287:         {
+{
+"288
+[; ;controle.c: 288:             Motor_Parar();
+[e ( _Motor_Parar ..  ]
+"290
+[; ;controle.c: 290:             sentidoAtual = 0u;
+[e = _sentidoAtual -> -> 0 `ui `uc ]
+"291
+[; ;controle.c: 291:             estadoControle = ESTADO_REPOUSO;
+[e = _estadoControle . `E76 0 ]
+"293
+[; ;controle.c: 293:             return;
+[e $UE 58  ]
+"294
+[; ;controle.c: 294:         }
+}
+[e :U 60 ]
+"296
+[; ;controle.c: 296:         if (sentidoAtual == 2u)
+[e $ ! == -> _sentidoAtual `ui -> 2 `ui 61  ]
+"297
+[; ;controle.c: 297:         {
+{
+"298
+[; ;controle.c: 298:             Controle_IniciarMovimento(2u);
+[e ( _Controle_IniciarMovimento (1 -> -> 2 `ui `uc ]
+"299
+[; ;controle.c: 299:             estadoControle = ESTADO_MOVIMENTO;
+[e = _estadoControle . `E76 1 ]
+"300
+[; ;controle.c: 300:         }
+}
+[e $U 62  ]
+"301
+[; ;controle.c: 301:         else
+[e :U 61 ]
+"302
+[; ;controle.c: 302:         {
+{
+"303
+[; ;controle.c: 303:             Controle_ProgramarInversao(2u);
+[e ( _Controle_ProgramarInversao (1 -> -> 2 `ui `uc ]
+"304
+[; ;controle.c: 304:         }
+}
+[e :U 62 ]
+"306
+[; ;controle.c: 306:         return;
+[e $UE 58  ]
+"307
+[; ;controle.c: 307:     }
+}
+[e :U 59 ]
+"309
+[; ;controle.c: 309:     andarAlvo = Controle_ObterProximaParada(andar);
+[e = _andarAlvo ( _Controle_ObterProximaParada (1 _andar ]
+"312
+[; ;controle.c: 312:     if ((sentidoAtual == 1u) &&
+[e $ ! && == -> _sentidoAtual `ui -> 1 `ui == -> _andar `ui - -> 4 `ui -> 1 `ui 63  ]
+"314
+[; ;controle.c: 314:     {
+{
+"315
+[; ;controle.c: 315:         novoSentido = 2u;
+[e = _novoSentido -> -> 2 `ui `uc ]
+"316
+[; ;controle.c: 316:         Controle_ProgramarInversao(novoSentido);
+[e ( _Controle_ProgramarInversao (1 _novoSentido ]
+"317
+[; ;controle.c: 317:         return;
+[e $UE 58  ]
+"318
+[; ;controle.c: 318:     }
+}
+[e :U 63 ]
+"321
+[; ;controle.c: 321:     if ((sentidoAtual == 2u) &&
+[e $ ! && == -> _sentidoAtual `ui -> 2 `ui == -> _andar `ui -> 0 `ui 64  ]
+"323
+[; ;controle.c: 323:     {
+{
+"324
+[; ;controle.c: 324:         novoSentido = 1u;
+[e = _novoSentido -> -> 1 `ui `uc ]
+"325
+[; ;controle.c: 325:         Controle_ProgramarInversao(novoSentido);
+[e ( _Controle_ProgramarInversao (1 _novoSentido ]
+"326
+[; ;controle.c: 326:         return;
+[e $UE 58  ]
+"327
+[; ;controle.c: 327:     }
+}
+[e :U 64 ]
+"329
+[; ;controle.c: 329:     Controle_IniciarMovimento(sentidoAtual);
+[e ( _Controle_IniciarMovimento (1 _sentidoAtual ]
+"330
+[; ;controle.c: 330:     estadoControle = ESTADO_MOVIMENTO;
+[e = _estadoControle . `E76 1 ]
+"331
+[; ;controle.c: 331: }
+[e :UE 58 ]
+}
+"335
+[; ;controle.c: 335: static void Controle_IniciarAtendimento(void)
+[v _Controle_IniciarAtendimento `(v ~T0 @X0 1 sf ]
+"336
+[; ;controle.c: 336: {
+{
+[e :U _Controle_IniciarAtendimento ]
+[f ]
+"337
+[; ;controle.c: 337:     uint8_t indice;
+[v _indice `uc ~T0 @X0 1 a ]
+"338
+[; ;controle.c: 338:     uint8_t andarAtual;
+[v _andarAtual `uc ~T0 @X0 1 a ]
+"339
+[; ;controle.c: 339:     uint16_t posicaoAtual;
+[v _posicaoAtual `us ~T0 @X0 1 a ]
+"340
+[; ;controle.c: 340:     uint16_t posicaoOrigem;
+[v _posicaoOrigem `us ~T0 @X0 1 a ]
+"342
+[; ;controle.c: 342:     indice = Controle_LocalizarSolicitacaoAguardando();
+[e = _indice ( _Controle_LocalizarSolicitacaoAguardando ..  ]
+"344
+[; ;controle.c: 344:     if (indice == 255u)
+[e $ ! == -> _indice `ui -> 255 `ui 66  ]
+"345
+[; ;controle.c: 345:         return;
+[e $UE 65  ]
+[e :U 66 ]
+"347
+[; ;controle.c: 347:     andarAtual = Sensores_ObterAndar();
+[e = _andarAtual ( _Sensores_ObterAndar ..  ]
+"349
+[; ;controle.c: 349:     posicaoAtual = Sensores_ObterPosicao();
+[e = _posicaoAtual ( _Sensores_ObterPosicao ..  ]
+"350
+[; ;controle.c: 350:     posicaoOrigem = (uint16_t)(fila[indice].origem * 60u);
+[e = _posicaoOrigem -> * -> . *U + &U _fila * -> _indice `ux -> -> # *U &U _fila `ui `ux 0 `ui -> 60 `ui `us ]
+"352
+[; ;controle.c: 352:     indiceColetaInicial = indice;
+[e = _indiceColetaInicial _indice ]
+"353
+[; ;controle.c: 353:     inverterAposParada = 0;
+[e = _inverterAposParada -> -> 0 `i `uc ]
+"355
+[; ;controle.c: 355:     if (posicaoOrigem > posicaoAtual)
+[e $ ! > -> _posicaoOrigem `ui -> _posicaoAtual `ui 67  ]
+"356
+[; ;controle.c: 356:         Controle_IniciarMovimento(1u);
+[e ( _Controle_IniciarMovimento (1 -> -> 1 `ui `uc ]
+[e $U 68  ]
+"358
+[; ;controle.c: 358:     else if (posicaoOrigem < posicaoAtual)
+[e :U 67 ]
+[e $ ! < -> _posicaoOrigem `ui -> _posicaoAtual `ui 69  ]
+"359
+[; ;controle.c: 359:         Controle_IniciarMovimento(2u);
+[e ( _Controle_IniciarMovimento (1 -> -> 2 `ui `uc ]
+[e $U 70  ]
+"361
+[; ;controle.c: 361:     else
+[e :U 69 ]
+"362
+[; ;controle.c: 362:         Controle_IniciarMovimento(
+[e ( _Controle_IniciarMovimento (1 ( _Controle_ObterSentidoSolicitacao (1 _indice ]
+[e :U 70 ]
+[e :U 68 ]
+"365
+[; ;controle.c: 365:     if ((andarAtual < 4u) &&
+[e $ ! && < -> _andarAtual `ui -> 4 `ui == -> _andarAtual `i -> . *U + &U _fila * -> _indice `ux -> -> # *U &U _fila `ui `ux 0 `i 71  ]
+"367
+[; ;controle.c: 367:     {
+{
+"368
+[; ;controle.c: 368:         andarProcessado = 255u;
+[e = _andarProcessado -> -> 255 `ui `uc ]
+"369
+[; ;controle.c: 369:     }
+}
+[e $U 72  ]
+"370
+[; ;controle.c: 370:     else
+[e :U 71 ]
+"371
+[; ;controle.c: 371:     {
+{
+"372
+[; ;controle.c: 372:         andarProcessado = andarAtual;
+[e = _andarProcessado _andarAtual ]
+"373
+[; ;controle.c: 373:     }
+}
+[e :U 72 ]
+"375
+[; ;controle.c: 375:     estadoControle = ESTADO_MOVIMENTO;
+[e = _estadoControle . `E76 1 ]
+"376
+[; ;controle.c: 376: }
+[e :UE 65 ]
+}
+"380
+[; ;controle.c: 380: void Controle_Initialize(void)
+[v _Controle_Initialize `(v ~T0 @X0 1 ef ]
+"381
+[; ;controle.c: 381: {
+{
+[e :U _Controle_Initialize ]
+[f ]
+"382
+[; ;controle.c: 382:     uint8_t i;
+[v _i `uc ~T0 @X0 1 a ]
+"384
+[; ;controle.c: 384:     for (i = 0; i < 5u; i++)
+{
+[e = _i -> -> 0 `i `uc ]
+[e $ < -> _i `ui -> 5 `ui 74  ]
+[e $U 75  ]
+[e :U 74 ]
+"385
+[; ;controle.c: 385:     {
+{
+"386
+[; ;controle.c: 386:         fila[i].origem = 255u;
+[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 0 -> -> 255 `ui `uc ]
+"387
+[; ;controle.c: 387:         fila[i].destino = 255u;
+[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 1 -> -> 255 `ui `uc ]
+"388
+[; ;controle.c: 388:         fila[i].estado = SOLICITACAO_LIVRE;
+[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 . `E71 0 ]
+"389
+[; ;controle.c: 389:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e $ < -> _i `ui -> 5 `ui 74  ]
+[e :U 75 ]
+}
+"391
+[; ;controle.c: 391:     quantidadeSolicitacoes = 0;
+[e = _quantidadeSolicitacoes -> -> 0 `i `uc ]
+"393
+[; ;controle.c: 393:     andarAlvo = 0;
+[e = _andarAlvo -> -> 0 `i `uc ]
+"394
+[; ;controle.c: 394:     andarProcessado = 255u;
+[e = _andarProcessado -> -> 255 `ui `uc ]
+"396
+[; ;controle.c: 396:     indiceColetaInicial = 255u;
+[e = _indiceColetaInicial -> -> 255 `ui `uc ]
+"398
+[; ;controle.c: 398:     sentidoAtual = 0u;
+[e = _sentidoAtual -> -> 0 `ui `uc ]
+"399
+[; ;controle.c: 399:     sentidoPendente = 0u;
+[e = _sentidoPendente -> -> 0 `ui `uc ]
+"401
+[; ;controle.c: 401:     inverterAposParada = 0;
+[e = _inverterAposParada -> -> 0 `i `uc ]
+"403
+[; ;controle.c: 403:     instanteChegada = 0;
+[e = _instanteChegada -> -> -> 0 `i `l `ul ]
+"404
+[; ;controle.c: 404:     instanteInversao = 0;
+[e = _instanteInversao -> -> -> 0 `i `l `ul ]
+"406
+[; ;controle.c: 406:     estadoControle = ESTADO_REPOUSO;
+[e = _estadoControle . `E76 0 ]
+"408
+[; ;controle.c: 408:     Motor_Parar();
+[e ( _Motor_Parar ..  ]
+"409
+[; ;controle.c: 409: }
+[e :UE 73 ]
+}
+"413
+[; ;controle.c: 413: Controle_Resultado_t Controle_AdicionarSolicitacao(
+[v _Controle_AdicionarSolicitacao `(E36 ~T0 @X0 1 ef2`uc`uc ]
+"416
+[; ;controle.c: 416: {
+{
+[e :U _Controle_AdicionarSolicitacao ]
+"414
+[; ;controle.c: 414:     uint8_t origem,
+[v _origem `uc ~T0 @X0 1 r1 ]
+"415
+[; ;controle.c: 415:     uint8_t destino)
+[v _destino `uc ~T0 @X0 1 r2 ]
+"416
+[; ;controle.c: 416: {
+[f ]
+"417
+[; ;controle.c: 417:     uint8_t i;
+[v _i `uc ~T0 @X0 1 a ]
+"419
+[; ;controle.c: 419:     if ((origem >= 4u) ||
+[e $ ! || >= -> _origem `ui -> 4 `ui >= -> _destino `ui -> 4 `ui 78  ]
+"421
+[; ;controle.c: 421:         return CONTROLE_ANDAR_INVALIDO;
+[e ) . `E36 2 ]
+[e $UE 77  ]
+[e :U 78 ]
+"423
+[; ;controle.c: 423:     if (origem == destino)
+[e $ ! == -> _origem `i -> _destino `i 79  ]
+"424
+[; ;controle.c: 424:         return CONTROLE_ANDARES_IGUAIS;
+[e ) . `E36 3 ]
+[e $UE 77  ]
+[e :U 79 ]
+"426
+[; ;controle.c: 426:     if (quantidadeSolicitacoes >= 5u)
+[e $ ! >= -> _quantidadeSolicitacoes `ui -> 5 `ui 80  ]
+"427
+[; ;controle.c: 427:         return CONTROLE_FILA_CHEIA;
+[e ) . `E36 1 ]
+[e $UE 77  ]
+[e :U 80 ]
+"429
+[; ;controle.c: 429:     for (i = 0; i < 5u; i++)
+{
+[e = _i -> -> 0 `i `uc ]
+[e $ < -> _i `ui -> 5 `ui 81  ]
+[e $U 82  ]
+[e :U 81 ]
+"430
+[; ;controle.c: 430:     {
+{
+"431
+[; ;controle.c: 431:         if (fila[i].estado == SOLICITACAO_LIVRE)
+[e $ ! == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E71 0 `ui 84  ]
+"432
+[; ;controle.c: 432:         {
+{
+"433
+[; ;controle.c: 433:             fila[i].origem = origem;
+[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 0 _origem ]
+"434
+[; ;controle.c: 434:             fila[i].destino = destino;
+[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 1 _destino ]
+"435
+[; ;controle.c: 435:             fila[i].estado = SOLICITACAO_AGUARDANDO;
+[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 . `E71 1 ]
+"437
+[; ;controle.c: 437:             quantidadeSolicitacoes++;
+[e ++ _quantidadeSolicitacoes -> -> 1 `i `uc ]
+"439
+[; ;controle.c: 439:             return CONTROLE_OK;
+[e ) . `E36 0 ]
+[e $UE 77  ]
+"440
+[; ;controle.c: 440:         }
+}
+[e :U 84 ]
+"441
+[; ;controle.c: 441:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e $ < -> _i `ui -> 5 `ui 81  ]
+[e :U 82 ]
+}
+"443
+[; ;controle.c: 443:     return CONTROLE_FILA_CHEIA;
+[e ) . `E36 1 ]
+[e $UE 77  ]
+"444
+[; ;controle.c: 444: }
+[e :UE 77 ]
+}
+"448
+[; ;controle.c: 448: void Controle_Processar(void)
+[v _Controle_Processar `(v ~T0 @X0 1 ef ]
+"449
+[; ;controle.c: 449: {
+{
+[e :U _Controle_Processar ]
+[f ]
+"450
+[; ;controle.c: 450:     uint8_t andarAtual;
+[v _andarAtual `uc ~T0 @X0 1 a ]
+"451
+[; ;controle.c: 451:     uint8_t chegouAoDestino;
+[v _chegouAoDestino `uc ~T0 @X0 1 a ]
+"453
+[; ;controle.c: 453:     andarAtual = Sensores_ObterAndar();
+[e = _andarAtual ( _Sensores_ObterAndar ..  ]
+"455
+[; ;controle.c: 455:     switch (estadoControle)
+[e $U 87  ]
+"456
+[; ;controle.c: 456:     {
+{
+"457
+[; ;controle.c: 457:         case ESTADO_REPOUSO:
+[e :U 88 ]
+"459
+[; ;controle.c: 459:             if (quantidadeSolicitacoes > 0)
+[e $ ! > -> _quantidadeSolicitacoes `i -> 0 `i 89  ]
+"460
+[; ;controle.c: 460:                 Controle_IniciarAtendimento();
+[e ( _Controle_IniciarAtendimento ..  ]
+[e :U 89 ]
+"462
+[; ;controle.c: 462:             break;
+[e $U 86  ]
+"465
+[; ;controle.c: 465:         case ESTADO_MOVIMENTO:
+[e :U 90 ]
+"468
+[; ;controle.c: 468:             if (quantidadeSolicitacoes > 0)
+[e $ ! > -> _quantidadeSolicitacoes `i -> 0 `i 91  ]
+"469
+[; ;controle.c: 469:             {
+{
+"470
+[; ;controle.c: 470:                 if (andarAtual < 4u)
+[e $ ! < -> _andarAtual `ui -> 4 `ui 92  ]
+"471
+[; ;controle.c: 471:                 {
+{
+"472
+[; ;controle.c: 472:                     andarAlvo =
+[e = _andarAlvo ( _Controle_ObterProximaParada (1 _andarAtual ]
+"474
+[; ;controle.c: 474:                 }
+}
+[e $U 93  ]
+"475
+[; ;controle.c: 475:                 else if (andarProcessado < 4u)
+[e :U 92 ]
+[e $ ! < -> _andarProcessado `ui -> 4 `ui 94  ]
+"476
+[; ;controle.c: 476:                 {
+{
+"477
+[; ;controle.c: 477:                     andarAlvo =
+[e = _andarAlvo ( _Controle_ObterProximaParada (1 _andarProcessado ]
+"479
+[; ;controle.c: 479:                 }
+}
+[e :U 94 ]
+[e :U 93 ]
+"480
+[; ;controle.c: 480:             }
+}
+[e :U 91 ]
+"482
+[; ;controle.c: 482:             if ((andarAtual < 4u) &&
+[e $ ! && < -> _andarAtual `ui -> 4 `ui != -> _andarAtual `i -> _andarProcessado `i 95  ]
+"484
+[; ;controle.c: 484:             {
+{
+"485
+[; ;controle.c: 485:                 andarProcessado = andarAtual;
+[e = _andarProcessado _andarAtual ]
+"491
+[; ;controle.c: 491:                 chegouAoDestino =
+[e = _chegouAoDestino ( _Controle_ExisteDestinoA_Bordo (1 _andarAtual ]
+"494
+[; ;controle.c: 494:                 Controle_ProcessarAndar(andarAtual);
+[e ( _Controle_ProcessarAndar (1 _andarAtual ]
+"496
+[; ;controle.c: 496:                 if (chegouAoDestino)
+[e $ ! != -> _chegouAoDestino `i -> 0 `i 96  ]
+"497
+[; ;controle.c: 497:                 {
+{
+"499
+[; ;controle.c: 499:                     Motor_Parar();
+[e ( _Motor_Parar ..  ]
+"501
+[; ;controle.c: 501:                     andarAlvo = andarAtual;
+[e = _andarAlvo _andarAtual ]
+"502
+[; ;controle.c: 502:                     instanteChegada = Tempo_Millis();
+[e = _instanteChegada ( _Tempo_Millis ..  ]
+"504
+[; ;controle.c: 504:                     estadoControle = ESTADO_ESPERA_PARADA;
+[e = _estadoControle . `E76 2 ]
+"505
+[; ;controle.c: 505:                 }
+}
+[e $U 97  ]
+"506
+[; ;controle.c: 506:                 else if (inverterAposParada)
+[e :U 96 ]
+[e $ ! != -> _inverterAposParada `i -> 0 `i 98  ]
+"507
+[; ;controle.c: 507:                 {
+{
+"509
+[; ;controle.c: 509:                     Controle_ProgramarInversao(sentidoPendente);
+[e ( _Controle_ProgramarInversao (1 _sentidoPendente ]
+"510
+[; ;controle.c: 510:                 }
+}
+[e $U 99  ]
+"511
+[; ;controle.c: 511:                 else
+[e :U 98 ]
+"512
+[; ;controle.c: 512:                 {
+{
+"513
+[; ;controle.c: 513:                     Controle_PlanejarContinuidade(andarAtual);
+[e ( _Controle_PlanejarContinuidade (1 _andarAtual ]
+"514
+[; ;controle.c: 514:                 }
+}
+[e :U 99 ]
+[e :U 97 ]
+"515
+[; ;controle.c: 515:             }
+}
+[e :U 95 ]
+"517
+[; ;controle.c: 517:             break;
+[e $U 86  ]
+"520
+[; ;controle.c: 520:         case ESTADO_ESPERA_PARADA:
+[e :U 100 ]
+"526
+[; ;controle.c: 526:             if (Tempo_Decorrido(instanteChegada) >=
+[e $ ! >= ( _Tempo_Decorrido (1 _instanteChegada -> -> 2000 `ui `ul 101  ]
+"528
+[; ;controle.c: 528:             {
+{
+"534
+[; ;controle.c: 534:                 Controle_ProcessarAndar(andarAlvo);
+[e ( _Controle_ProcessarAndar (1 _andarAlvo ]
+"536
+[; ;controle.c: 536:                 if (inverterAposParada)
+[e $ ! != -> _inverterAposParada `i -> 0 `i 102  ]
+"537
+[; ;controle.c: 537:                 {
+{
+"542
+[; ;controle.c: 542:                     inverterAposParada = 0;
+[e = _inverterAposParada -> -> 0 `i `uc ]
+"544
+[; ;controle.c: 544:                     Controle_IniciarMovimento(sentidoPendente);
+[e ( _Controle_IniciarMovimento (1 _sentidoPendente ]
+"546
+[; ;controle.c: 546:                     andarProcessado = 255u;
+[e = _andarProcessado -> -> 255 `ui `uc ]
+"547
+[; ;controle.c: 547:                     estadoControle = ESTADO_MOVIMENTO;
+[e = _estadoControle . `E76 1 ]
+"548
+[; ;controle.c: 548:                 }
+}
+[e $U 103  ]
+"549
+[; ;controle.c: 549:                 else
+[e :U 102 ]
+"550
+[; ;controle.c: 550:                 {
+{
+"551
+[; ;controle.c: 551:                     Controle_PlanejarContinuidade(andarAlvo);
+[e ( _Controle_PlanejarContinuidade (1 _andarAlvo ]
+"552
+[; ;controle.c: 552:                 }
+}
+[e :U 103 ]
+"553
+[; ;controle.c: 553:             }
+}
+[e :U 101 ]
+"555
+[; ;controle.c: 555:             break;
+[e $U 86  ]
+"558
+[; ;controle.c: 558:         case ESTADO_ESPERA_INVERSAO:
+[e :U 104 ]
+"560
+[; ;controle.c: 560:             if (Tempo_Decorrido(instanteInversao) >=
+[e $ ! >= ( _Tempo_Decorrido (1 _instanteInversao -> -> 500 `ui `ul 105  ]
+"562
+[; ;controle.c: 562:             {
+{
+"563
+[; ;controle.c: 563:                 Controle_IniciarMovimento(sentidoPendente);
+[e ( _Controle_IniciarMovimento (1 _sentidoPendente ]
+"565
+[; ;controle.c: 565:                 andarProcessado = 255u;
+[e = _andarProcessado -> -> 255 `ui `uc ]
+"566
+[; ;controle.c: 566:                 estadoControle = ESTADO_MOVIMENTO;
+[e = _estadoControle . `E76 1 ]
+"567
+[; ;controle.c: 567:             }
+}
+[e :U 105 ]
+"569
+[; ;controle.c: 569:             break;
+[e $U 86  ]
+"572
+[; ;controle.c: 572:         default:
+[e :U 106 ]
+"574
+[; ;controle.c: 574:             Motor_Parar();
+[e ( _Motor_Parar ..  ]
+"576
+[; ;controle.c: 576:             sentidoAtual = 0u;
+[e = _sentidoAtual -> -> 0 `ui `uc ]
+"577
+[; ;controle.c: 577:             estadoControle = ESTADO_REPOUSO;
+[e = _estadoControle . `E76 0 ]
+"579
+[; ;controle.c: 579:             break;
+[e $U 86  ]
+"580
+[; ;controle.c: 580:     }
+}
+[e $U 86  ]
+[e :U 87 ]
+[e [\ -> _estadoControle `ui , $ -> . `E76 0 `ui 88
+ , $ -> . `E76 1 `ui 90
+ , $ -> . `E76 2 `ui 100
+ , $ -> . `E76 3 `ui 104
+ 106 ]
+[e :U 86 ]
+"581
+[; ;controle.c: 581: }
+[e :UE 85 ]
+}

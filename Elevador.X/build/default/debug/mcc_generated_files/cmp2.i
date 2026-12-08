@@ -4351,7 +4351,7 @@ void CMP2_Initialize(void)
     CM2CON0 = 0x86;
 
 
-    CM2CON1 = 0x21;
+    CM2CON1 = 0xE1;
 
 
     PIR2bits.C2IF = 0;

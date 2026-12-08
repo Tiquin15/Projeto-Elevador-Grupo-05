@@ -8,14 +8,6 @@
 # 2 "<built-in>" 2
 # 1 "main.c" 2
 
-
-
-
-
-
-
-# 1 "./mcc_generated_files/mcc.h" 1
-# 49 "./mcc_generated_files/mcc.h"
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/xc.h" 1 3
 # 18 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/xc.h" 3
 extern const char __xc8_OPTIM_SPEED;
@@ -4330,29 +4322,31 @@ extern __bank0 unsigned char __resetbits;
 extern __bank0 __bit __powerdown;
 extern __bank0 __bit __timeout;
 # 29 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/xc.h" 2 3
-# 50 "./mcc_generated_files/mcc.h" 2
+# 3 "main.c" 2
+# 1 "./mcc_generated_files/mcc.h" 1
+# 50 "./mcc_generated_files/mcc.h"
 # 1 "./mcc_generated_files/device_config.h" 1
 # 51 "./mcc_generated_files/mcc.h" 2
 # 1 "./mcc_generated_files/pin_manager.h" 1
-# 234 "./mcc_generated_files/pin_manager.h"
+# 224 "./mcc_generated_files/pin_manager.h"
 void PIN_MANAGER_Initialize (void);
-# 246 "./mcc_generated_files/pin_manager.h"
+# 236 "./mcc_generated_files/pin_manager.h"
 void PIN_MANAGER_IOC(void);
-# 259 "./mcc_generated_files/pin_manager.h"
+# 249 "./mcc_generated_files/pin_manager.h"
 void IOCBF0_ISR(void);
-# 282 "./mcc_generated_files/pin_manager.h"
+# 272 "./mcc_generated_files/pin_manager.h"
 void IOCBF0_SetInterruptHandler(void (* InterruptHandler)(void));
-# 306 "./mcc_generated_files/pin_manager.h"
+# 296 "./mcc_generated_files/pin_manager.h"
 extern void (*IOCBF0_InterruptHandler)(void);
-# 330 "./mcc_generated_files/pin_manager.h"
+# 320 "./mcc_generated_files/pin_manager.h"
 void IOCBF0_DefaultInterruptHandler(void);
-# 343 "./mcc_generated_files/pin_manager.h"
+# 333 "./mcc_generated_files/pin_manager.h"
 void IOCBF3_ISR(void);
-# 366 "./mcc_generated_files/pin_manager.h"
+# 356 "./mcc_generated_files/pin_manager.h"
 void IOCBF3_SetInterruptHandler(void (* InterruptHandler)(void));
-# 390 "./mcc_generated_files/pin_manager.h"
+# 380 "./mcc_generated_files/pin_manager.h"
 extern void (*IOCBF3_InterruptHandler)(void);
-# 414 "./mcc_generated_files/pin_manager.h"
+# 404 "./mcc_generated_files/pin_manager.h"
 void IOCBF3_DefaultInterruptHandler(void);
 # 52 "./mcc_generated_files/mcc.h" 2
 
@@ -4715,25 +4709,64 @@ void SYSTEM_Initialize(void);
 void OSCILLATOR_Initialize(void);
 # 105 "./mcc_generated_files/mcc.h"
 void WDT_Initialize(void);
-# 9 "main.c" 2
+# 4 "main.c" 2
 # 1 "./motor.h" 1
 # 12 "./motor.h"
 void Motor_SetDirecao(uint8_t sentido);
 void Motor_SetDuty(uint16_t duty);
 void Motor_Parar(void);
-# 10 "main.c" 2
+# 5 "main.c" 2
 
+volatile uint8_t cmp1_teste = 0;
+volatile uint8_t cmp2_teste = 0;
+
+volatile uint8_t s1_teste = 0;
+volatile uint8_t s2_teste = 0;
+
+volatile uint8_t andar_teste = 255;
 
 void main(void)
 {
-
-    SYSTEM_Initialize();
-
-
+SYSTEM_Initialize();
+    Motor_SetDirecao(1u);
+    Motor_SetDuty(512);
     Motor_Parar();
 
-    while (1)
-    {
 
-    }
+    (INTCONbits.GIE = 1);
+    (INTCONbits.PEIE = 1);
+
+while (1)
+{
+
+
+        cmp1_teste = CMP1_GetOutputStatus();
+        cmp2_teste = CMP2_GetOutputStatus();
+
+
+        s1_teste = (PORTBbits.RB0 == 0);
+        s2_teste = (PORTBbits.RB3 == 0);
+
+
+        if (s1_teste)
+        {
+            andar_teste = 0;
+        }
+        else if (s2_teste)
+        {
+            andar_teste = 1;
+        }
+        else if (cmp1_teste)
+        {
+            andar_teste = 2;
+        }
+        else if (cmp2_teste)
+        {
+            andar_teste = 3;
+        }
+        else
+        {
+            andar_teste = 255;
+        }
+}
 }

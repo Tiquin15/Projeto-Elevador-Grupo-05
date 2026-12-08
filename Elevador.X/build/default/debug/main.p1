@@ -4,9 +4,47 @@ Version 4.0 HI-TECH Software Intermediate Code
 "80 ./mcc_generated_files/mcc.h
 [; ;./mcc_generated_files/mcc.h: 80: void SYSTEM_Initialize(void);
 [v _SYSTEM_Initialize `(v ~T0 @X0 0 ef ]
-"14 ./motor.h
+"12 ./motor.h
+[; ;./motor.h: 12: void Motor_SetDirecao(uint8_t sentido);
+[v _Motor_SetDirecao `(v ~T0 @X0 0 ef1`uc ]
+"13
+[; ;./motor.h: 13: void Motor_SetDuty(uint16_t duty);
+[v _Motor_SetDuty `(v ~T0 @X0 0 ef1`us ]
+"14
 [; ;./motor.h: 14: void Motor_Parar(void);
 [v _Motor_Parar `(v ~T0 @X0 0 ef ]
+"341 D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h
+[; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 341:     struct {
+[s S31 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S31 . IOCIF INTF TMR0IF IOCIE INTE TMR0IE PEIE GIE ]
+"351
+[; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 351:     struct {
+[s S32 :2 `uc 1 :1 `uc 1 :2 `uc 1 :1 `uc 1 ]
+[n S32 . . T0IF . T0IE ]
+"340
+[; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 340: typedef union {
+[u S30 `S31 1 `S32 1 ]
+[n S30 . . . ]
+"358
+[; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 358: extern volatile INTCONbits_t INTCONbits __attribute__((address(0x00B)));
+[v _INTCONbits `VS30 ~T0 @X0 0 e@11 ]
+"132 ./mcc_generated_files/cmp1.h
+[; ;./mcc_generated_files/cmp1.h: 132: _Bool CMP1_GetOutputStatus(void);
+[v _CMP1_GetOutputStatus `(a ~T0 @X0 0 ef ]
+"132 ./mcc_generated_files/cmp2.h
+[; ;./mcc_generated_files/cmp2.h: 132: _Bool CMP2_GetOutputStatus(void);
+[v _CMP2_GetOutputStatus `(a ~T0 @X0 0 ef ]
+"481 D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h
+[; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 481:     struct {
+[s S36 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S36 . RB0 RB1 RB2 RB3 RB4 RB5 RB6 RB7 ]
+"480
+[; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 480: typedef union {
+[u S35 `S36 1 ]
+[n S35 . . ]
+"492
+[; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 492: extern volatile PORTBbits_t PORTBbits __attribute__((address(0x00D)));
+[v _PORTBbits `VS35 ~T0 @X0 0 e@13 ]
 "38 D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h
 [; ;D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h: 38: __asm("INDF0 equ 00h");
 [; <" INDF0 equ 00h ;# ">
@@ -484,34 +522,159 @@ Version 4.0 HI-TECH Software Intermediate Code
 "65 ./mcc_generated_files/spi1.h
 [; ;./mcc_generated_files/spi1.h: 65: void (*MSSP1_InterruptHandler)(void);
 [v _MSSP1_InterruptHandler `*F2835 ~T0 @X0 1 e ]
+"6 main.c
+[; ;main.c: 6: volatile uint8_t cmp1_teste = 0;
+[v _cmp1_teste `Vuc ~T0 @X0 1 e ]
+[i _cmp1_teste
+-> -> 0 `i `uc
+]
+"7
+[; ;main.c: 7: volatile uint8_t cmp2_teste = 0;
+[v _cmp2_teste `Vuc ~T0 @X0 1 e ]
+[i _cmp2_teste
+-> -> 0 `i `uc
+]
+"9
+[; ;main.c: 9: volatile uint8_t s1_teste = 0;
+[v _s1_teste `Vuc ~T0 @X0 1 e ]
+[i _s1_teste
+-> -> 0 `i `uc
+]
+"10
+[; ;main.c: 10: volatile uint8_t s2_teste = 0;
+[v _s2_teste `Vuc ~T0 @X0 1 e ]
+[i _s2_teste
+-> -> 0 `i `uc
+]
+"12
+[; ;main.c: 12: volatile uint8_t andar_teste = 255;
+[v _andar_teste `Vuc ~T0 @X0 1 e ]
+[i _andar_teste
+-> -> 255 `i `uc
+]
 [v $root$_main `(v ~T0 @X0 0 e ]
-"12 main.c
-[; ;main.c: 12: void main(void)
+"14
+[; ;main.c: 14: void main(void)
 [v _main `(v ~T0 @X0 1 ef ]
-"13
-[; ;main.c: 13: {
+"15
+[; ;main.c: 15: {
 {
 [e :U _main ]
 [f ]
-"15
-[; ;main.c: 15:     SYSTEM_Initialize();
+"16
+[; ;main.c: 16: SYSTEM_Initialize();
 [e ( _SYSTEM_Initialize ..  ]
+"17
+[; ;main.c: 17:     Motor_SetDirecao(1u);
+[e ( _Motor_SetDirecao (1 -> -> 1 `ui `uc ]
 "18
-[; ;main.c: 18:     Motor_Parar();
+[; ;main.c: 18:     Motor_SetDuty(512);
+[e ( _Motor_SetDuty (1 -> -> 512 `i `us ]
+"19
+[; ;main.c: 19:     Motor_Parar();
 [e ( _Motor_Parar ..  ]
-"20
-[; ;main.c: 20:     while (1)
-[e :U 361 ]
-"21
-[; ;main.c: 21:     {
-{
+"22
+[; ;main.c: 22:     (INTCONbits.GIE = 1);
+[e = . . _INTCONbits 0 7 -> -> 1 `i `uc ]
 "23
-[; ;main.c: 23:     }
+[; ;main.c: 23:     (INTCONbits.PEIE = 1);
+[e = . . _INTCONbits 0 6 -> -> 1 `i `uc ]
+"25
+[; ;main.c: 25: while (1)
+[e :U 361 ]
+"26
+[; ;main.c: 26: {
+{
+"29
+[; ;main.c: 29:         cmp1_teste = CMP1_GetOutputStatus();
+[e = _cmp1_teste -> ( _CMP1_GetOutputStatus ..  `uc ]
+"30
+[; ;main.c: 30:         cmp2_teste = CMP2_GetOutputStatus();
+[e = _cmp2_teste -> ( _CMP2_GetOutputStatus ..  `uc ]
+"33
+[; ;main.c: 33:         s1_teste = (PORTBbits.RB0 == 0);
+[e = _s1_teste -> -> == -> . . _PORTBbits 0 0 `i -> 0 `i `i `uc ]
+"34
+[; ;main.c: 34:         s2_teste = (PORTBbits.RB3 == 0);
+[e = _s2_teste -> -> == -> . . _PORTBbits 0 3 `i -> 0 `i `i `uc ]
+"37
+[; ;main.c: 37:         if (s1_teste)
+[e $ ! != -> _s1_teste `i -> 0 `i 363  ]
+"38
+[; ;main.c: 38:         {
+{
+"39
+[; ;main.c: 39:             andar_teste = 0;
+[e = _andar_teste -> -> 0 `i `uc ]
+"40
+[; ;main.c: 40:         }
+}
+[e $U 364  ]
+"41
+[; ;main.c: 41:         else if (s2_teste)
+[e :U 363 ]
+[e $ ! != -> _s2_teste `i -> 0 `i 365  ]
+"42
+[; ;main.c: 42:         {
+{
+"43
+[; ;main.c: 43:             andar_teste = 1;
+[e = _andar_teste -> -> 1 `i `uc ]
+"44
+[; ;main.c: 44:         }
+}
+[e $U 366  ]
+"45
+[; ;main.c: 45:         else if (cmp1_teste)
+[e :U 365 ]
+[e $ ! != -> _cmp1_teste `i -> 0 `i 367  ]
+"46
+[; ;main.c: 46:         {
+{
+"47
+[; ;main.c: 47:             andar_teste = 2;
+[e = _andar_teste -> -> 2 `i `uc ]
+"48
+[; ;main.c: 48:         }
+}
+[e $U 368  ]
+"49
+[; ;main.c: 49:         else if (cmp2_teste)
+[e :U 367 ]
+[e $ ! != -> _cmp2_teste `i -> 0 `i 369  ]
+"50
+[; ;main.c: 50:         {
+{
+"51
+[; ;main.c: 51:             andar_teste = 3;
+[e = _andar_teste -> -> 3 `i `uc ]
+"52
+[; ;main.c: 52:         }
+}
+[e $U 370  ]
+"53
+[; ;main.c: 53:         else
+[e :U 369 ]
+"54
+[; ;main.c: 54:         {
+{
+"55
+[; ;main.c: 55:             andar_teste = 255;
+[e = _andar_teste -> -> 255 `i `uc ]
+"56
+[; ;main.c: 56:         }
+}
+[e :U 370 ]
+[e :U 368 ]
+[e :U 366 ]
+[e :U 364 ]
+"57
+[; ;main.c: 57: }
 }
 [e :U 360 ]
 [e $U 361  ]
 [e :U 362 ]
-"24
-[; ;main.c: 24: }
+"58
+[; ;main.c: 58: }
 [e :UE 359 ]
 }

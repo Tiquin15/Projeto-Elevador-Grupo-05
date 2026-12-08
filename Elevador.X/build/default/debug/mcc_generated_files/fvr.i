@@ -4340,7 +4340,7 @@ _Bool FVR_IsOutputReady(void);
 void FVR_Initialize(void)
 {
 
-    FVRCON = 0x81;
+    FVRCON = 0x85;
 }
 
 _Bool FVR_IsOutputReady(void)

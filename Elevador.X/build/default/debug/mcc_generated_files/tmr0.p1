@@ -520,8 +520,8 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e :U _TMR0_Initialize ]
 [f ]
 "69
-[; ;mcc_generated_files/tmr0.c: 69:     OPTION_REG = (uint8_t)((OPTION_REG & 0xC0) | (0xD5 & 0x3F));
-[e = _OPTION_REG -> | & -> _OPTION_REG `i -> 192 `i & -> 213 `i -> 63 `i `uc ]
+[; ;mcc_generated_files/tmr0.c: 69:     OPTION_REG = (uint8_t)((OPTION_REG & 0xC0) | (0xC5 & 0x3F));
+[e = _OPTION_REG -> | & -> _OPTION_REG `i -> 192 `i & -> 197 `i -> 63 `i `uc ]
 "72
 [; ;mcc_generated_files/tmr0.c: 72:     TMR0 = 0xC2;
 [e = _TMR0 -> -> 194 `i `uc ]

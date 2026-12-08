@@ -4325,25 +4325,25 @@ extern __bank0 __bit __powerdown;
 extern __bank0 __bit __timeout;
 # 29 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/xc.h" 2 3
 # 55 "mcc_generated_files/pin_manager.h" 2
-# 234 "mcc_generated_files/pin_manager.h"
+# 224 "mcc_generated_files/pin_manager.h"
 void PIN_MANAGER_Initialize (void);
-# 246 "mcc_generated_files/pin_manager.h"
+# 236 "mcc_generated_files/pin_manager.h"
 void PIN_MANAGER_IOC(void);
-# 259 "mcc_generated_files/pin_manager.h"
+# 249 "mcc_generated_files/pin_manager.h"
 void IOCBF0_ISR(void);
-# 282 "mcc_generated_files/pin_manager.h"
+# 272 "mcc_generated_files/pin_manager.h"
 void IOCBF0_SetInterruptHandler(void (* InterruptHandler)(void));
-# 306 "mcc_generated_files/pin_manager.h"
+# 296 "mcc_generated_files/pin_manager.h"
 extern void (*IOCBF0_InterruptHandler)(void);
-# 330 "mcc_generated_files/pin_manager.h"
+# 320 "mcc_generated_files/pin_manager.h"
 void IOCBF0_DefaultInterruptHandler(void);
-# 343 "mcc_generated_files/pin_manager.h"
+# 333 "mcc_generated_files/pin_manager.h"
 void IOCBF3_ISR(void);
-# 366 "mcc_generated_files/pin_manager.h"
+# 356 "mcc_generated_files/pin_manager.h"
 void IOCBF3_SetInterruptHandler(void (* InterruptHandler)(void));
-# 390 "mcc_generated_files/pin_manager.h"
+# 380 "mcc_generated_files/pin_manager.h"
 extern void (*IOCBF3_InterruptHandler)(void);
-# 414 "mcc_generated_files/pin_manager.h"
+# 404 "mcc_generated_files/pin_manager.h"
 void IOCBF3_DefaultInterruptHandler(void);
 # 50 "mcc_generated_files/pin_manager.c" 2
 
@@ -4365,7 +4365,7 @@ void PIN_MANAGER_Initialize(void)
 
 
 
-    TRISA = 0x37;
+    TRISA = 0x3F;
     TRISB = 0xCD;
 
 

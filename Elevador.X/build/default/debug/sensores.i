@@ -7,6 +7,7 @@
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/language_support.h" 1 3
 # 2 "<built-in>" 2
 # 1 "sensores.c" 2
+
 # 1 "./sensores.h" 1
 
 
@@ -132,7 +133,7 @@ uint16_t Sensores_ObterPosicao(void);
 
 
 uint16_t Sensores_ObterVelocidade(void);
-# 2 "sensores.c" 2
+# 3 "sensores.c" 2
 # 1 "./elevador.h" 1
 # 20 "./elevador.h"
 typedef struct
@@ -148,7 +149,18 @@ typedef struct
     uint16_t temperatura;
 
 } EstadoElevador_t;
-# 3 "sensores.c" 2
+# 4 "sensores.c" 2
+# 1 "./tempo.h" 1
+
+
+
+
+
+
+void Tempo_Initialize(void);
+uint32_t Tempo_Millis(void);
+uint32_t Tempo_Decorrido(uint32_t instanteInicial);
+# 5 "sensores.c" 2
 # 1 "./mcc_generated_files/mcc.h" 1
 # 49 "./mcc_generated_files/mcc.h"
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/xc.h" 1 3
@@ -4372,25 +4384,25 @@ extern __bank0 __bit __timeout;
 # 1 "./mcc_generated_files/device_config.h" 1
 # 51 "./mcc_generated_files/mcc.h" 2
 # 1 "./mcc_generated_files/pin_manager.h" 1
-# 234 "./mcc_generated_files/pin_manager.h"
+# 224 "./mcc_generated_files/pin_manager.h"
 void PIN_MANAGER_Initialize (void);
-# 246 "./mcc_generated_files/pin_manager.h"
+# 236 "./mcc_generated_files/pin_manager.h"
 void PIN_MANAGER_IOC(void);
-# 259 "./mcc_generated_files/pin_manager.h"
+# 249 "./mcc_generated_files/pin_manager.h"
 void IOCBF0_ISR(void);
-# 282 "./mcc_generated_files/pin_manager.h"
+# 272 "./mcc_generated_files/pin_manager.h"
 void IOCBF0_SetInterruptHandler(void (* InterruptHandler)(void));
-# 306 "./mcc_generated_files/pin_manager.h"
+# 296 "./mcc_generated_files/pin_manager.h"
 extern void (*IOCBF0_InterruptHandler)(void);
-# 330 "./mcc_generated_files/pin_manager.h"
+# 320 "./mcc_generated_files/pin_manager.h"
 void IOCBF0_DefaultInterruptHandler(void);
-# 343 "./mcc_generated_files/pin_manager.h"
+# 333 "./mcc_generated_files/pin_manager.h"
 void IOCBF3_ISR(void);
-# 366 "./mcc_generated_files/pin_manager.h"
+# 356 "./mcc_generated_files/pin_manager.h"
 void IOCBF3_SetInterruptHandler(void (* InterruptHandler)(void));
-# 390 "./mcc_generated_files/pin_manager.h"
+# 380 "./mcc_generated_files/pin_manager.h"
 extern void (*IOCBF3_InterruptHandler)(void);
-# 414 "./mcc_generated_files/pin_manager.h"
+# 404 "./mcc_generated_files/pin_manager.h"
 void IOCBF3_DefaultInterruptHandler(void);
 # 52 "./mcc_generated_files/mcc.h" 2
 
@@ -4753,5 +4765,190 @@ void SYSTEM_Initialize(void);
 void OSCILLATOR_Initialize(void);
 # 105 "./mcc_generated_files/mcc.h"
 void WDT_Initialize(void);
-# 4 "sensores.c" 2
+# 6 "sensores.c" 2
 
+
+static volatile uint8_t eventoS1 = 0;
+static volatile uint8_t eventoS2 = 0;
+
+
+static volatile uint8_t andarAtual = 255u;
+static volatile uint16_t posicaoAtual = 0;
+# 31 "sensores.c"
+static int32_t posicaoNumerador = 0;
+static uint8_t encoderAnterior = 0;
+
+
+static uint32_t instantePulsoAnterior = 0;
+static uint16_t velocidadeAtual = 0;
+static uint8_t primeiroPulso = 1;
+
+
+static void Sensores_S1_Interrupcao(void)
+{
+    eventoS1 = 1;
+}
+
+
+static void Sensores_S2_Interrupcao(void)
+{
+    eventoS2 = 1;
+}
+
+void Sensores_Initialize(void)
+{
+    eventoS1 = 0;
+    eventoS2 = 0;
+
+    andarAtual = 255u;
+    posicaoAtual = 0;
+
+    posicaoNumerador = 0;
+
+    velocidadeAtual = 0;
+    instantePulsoAnterior = Tempo_Millis();
+    primeiroPulso = 1;
+
+    IOCBF0_SetInterruptHandler(Sensores_S1_Interrupcao);
+    IOCBF3_SetInterruptHandler(Sensores_S2_Interrupcao);
+
+    encoderAnterior = PORTAbits.RA4;
+
+    Sensores_Processar();
+}
+
+void Sensores_Processar(void)
+{
+    uint8_t s1, s2, s3, s4;
+    uint8_t encoderAtual;
+
+    uint32_t instanteAtual;
+    uint32_t intervaloPulso;
+
+    s1 = (PORTBbits.RB0 == 0);
+    s2 = (PORTBbits.RB3 == 0);
+    s3 = CMP1_GetOutputStatus();
+    s4 = CMP2_GetOutputStatus();
+
+    eventoS1 = 0;
+    eventoS2 = 0;
+
+    encoderAtual = PORTAbits.RA4;
+    instanteAtual = Tempo_Millis();
+
+
+
+
+    if ((encoderAtual != 0) && (encoderAnterior == 0))
+    {
+
+
+
+        if (PORTAbits.RA7 != 0)
+        {
+            posicaoNumerador += 1800L;
+        }
+        else
+        {
+            posicaoNumerador -= 1800L;
+        }
+
+
+
+
+        if (primeiroPulso == 0)
+        {
+            intervaloPulso = instanteAtual - instantePulsoAnterior;
+
+            if ((intervaloPulso > 0) &&
+                (intervaloPulso <= 250UL))
+            {
+                velocidadeAtual =
+                    (uint16_t)((8372UL +
+                    (intervaloPulso / 2UL)) / intervaloPulso);
+
+                if (velocidadeAtual > 511)
+                {
+                    velocidadeAtual = 511;
+                }
+            }
+            else
+            {
+                velocidadeAtual = 0;
+            }
+        }
+
+        instantePulsoAnterior = instanteAtual;
+        primeiroPulso = 0;
+    }
+
+    encoderAnterior = encoderAtual;
+
+
+
+
+    if ((instanteAtual - instantePulsoAnterior) >
+        250UL)
+    {
+        velocidadeAtual = 0;
+        primeiroPulso = 1;
+    }
+
+
+
+
+    if (posicaoNumerador < 0)
+    {
+        posicaoNumerador = 0;
+    }
+
+    if (posicaoNumerador > (180L * 2150L))
+    {
+        posicaoNumerador = 180L * 2150L;
+    }
+
+
+
+
+    if (s1)
+    {
+        andarAtual = 0;
+        posicaoNumerador = 0;
+    }
+    else if (s2)
+    {
+        andarAtual = 1;
+        posicaoNumerador = 60L * 2150L;
+    }
+    else if (s3)
+    {
+        andarAtual = 2;
+        posicaoNumerador = 120L * 2150L;
+    }
+    else if (s4)
+    {
+        andarAtual = 3;
+        posicaoNumerador = 180L * 2150L;
+    }
+    else
+    {
+        andarAtual = 255u;
+    }
+
+    posicaoAtual = (uint16_t)(posicaoNumerador / 2150L);
+}
+
+uint8_t Sensores_ObterAndar(void)
+{
+    return andarAtual;
+}
+
+uint16_t Sensores_ObterPosicao(void)
+{
+    return posicaoAtual;
+}
+
+uint16_t Sensores_ObterVelocidade(void)
+{
+    return velocidadeAtual;
+}
