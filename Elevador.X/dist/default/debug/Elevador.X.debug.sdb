@@ -1,0 +1,738 @@
+[p GLOBOPT AUTOSTATIC IEEE_DBL IEEE_FLT PIC14 PIC14E ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 16F1827 ]
+[d frameptr 6 ]
+"74 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+[e E358 . `uc
+SPI1_DEFAULT 0
+]
+"85 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
+[e E2495 . `uc
+TEMP 2
+channel_Temp 29
+channel_DAC 30
+channel_FVR 31
+]
+"10 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"4 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul8_16.c
+[v __Umul8_16 _Umul8_16 `(ui  1 e 2 0 ]
+"6 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\pic\__eeprom.c
+[v ___eecpymem __eecpymem `(v  1 e 1 0 ]
+"39
+[v ___memcpyee __memcpyee `(v  1 e 1 0 ]
+"12 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
+[v _main main `(v  1 e 1 0 ]
+"67 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
+[v _ADC_Initialize ADC_Initialize `(v  1 e 1 0 ]
+"58 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
+[v _CMP1_Initialize CMP1_Initialize `(v  1 e 1 0 ]
+"85
+[v _CMP1_ISR CMP1_ISR `(v  1 e 1 0 ]
+"58 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
+[v _CMP2_Initialize CMP2_Initialize `(v  1 e 1 0 ]
+"85
+[v _CMP2_ISR CMP2_ISR `(v  1 e 1 0 ]
+"83 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+[v _EUSART_Initialize EUSART_Initialize `(v  1 e 1 0 ]
+"173
+[v _EUSART_Receive_ISR EUSART_Receive_ISR `(v  1 e 1 0 ]
+"197
+[v _EUSART_RxDataHandler EUSART_RxDataHandler `(v  1 e 1 0 ]
+"207
+[v _EUSART_DefaultFramingErrorHandler EUSART_DefaultFramingErrorHandler `(v  1 e 1 0 ]
+"209
+[v _EUSART_DefaultOverrunErrorHandler EUSART_DefaultOverrunErrorHandler `(v  1 e 1 0 ]
+"217
+[v _EUSART_DefaultErrorHandler EUSART_DefaultErrorHandler `(v  1 e 1 0 ]
+"221
+[v _EUSART_SetFramingErrorHandler EUSART_SetFramingErrorHandler `(v  1 e 1 0 ]
+"225
+[v _EUSART_SetOverrunErrorHandler EUSART_SetOverrunErrorHandler `(v  1 e 1 0 ]
+"229
+[v _EUSART_SetErrorHandler EUSART_SetErrorHandler `(v  1 e 1 0 ]
+"234
+[v _EUSART_SetRxInterruptHandler EUSART_SetRxInterruptHandler `(v  1 e 1 0 ]
+"58 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/fvr.c
+[v _FVR_Initialize FVR_Initialize `(v  1 e 1 0 ]
+"52 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/interrupt_manager.c
+[v _INTERRUPT_InterruptManager INTERRUPT_InterruptManager `II(v  1 e 1 0 ]
+"50 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+[v _SYSTEM_Initialize SYSTEM_Initialize `(v  1 e 1 0 ]
+"68
+[v _OSCILLATOR_Initialize OSCILLATOR_Initialize `(v  1 e 1 0 ]
+"78
+[v _WDT_Initialize WDT_Initialize `(v  1 e 1 0 ]
+"58 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+[v _PIN_MANAGER_Initialize PIN_MANAGER_Initialize `(v  1 e 1 0 ]
+"119
+[v _PIN_MANAGER_IOC PIN_MANAGER_IOC `(v  1 e 1 0 ]
+"136
+[v _IOCBF0_ISR IOCBF0_ISR `(v  1 e 1 0 ]
+"151
+[v _IOCBF0_SetInterruptHandler IOCBF0_SetInterruptHandler `(v  1 e 1 0 ]
+"158
+[v _IOCBF0_DefaultInterruptHandler IOCBF0_DefaultInterruptHandler `(v  1 e 1 0 ]
+"166
+[v _IOCBF3_ISR IOCBF3_ISR `(v  1 e 1 0 ]
+"181
+[v _IOCBF3_SetInterruptHandler IOCBF3_SetInterruptHandler `(v  1 e 1 0 ]
+"188
+[v _IOCBF3_DefaultInterruptHandler IOCBF3_DefaultInterruptHandler `(v  1 e 1 0 ]
+"64 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
+[v _PWM3_Initialize PWM3_Initialize `(v  1 e 1 0 ]
+"82
+[v _PWM3_LoadDutyValue PWM3_LoadDutyValue `(v  1 e 1 0 ]
+"62 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+[v _SPI1_Initialize SPI1_Initialize `(v  1 e 1 0 ]
+"94
+[v _SPI1_ExchangeByte SPI1_ExchangeByte `(uc  1 e 1 0 ]
+"143
+[v _SPI1_Isr SPI1_Isr `(v  1 e 1 0 ]
+"153
+[v _SPI1_SetInterruptHandler SPI1_SetInterruptHandler `(v  1 e 1 0 ]
+"64 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+[v _TMR0_Initialize TMR0_Initialize `(v  1 e 1 0 ]
+"108
+[v _TMR0_ISR TMR0_ISR `(v  1 e 1 0 ]
+"125
+[v _TMR0_SetInterruptHandler TMR0_SetInterruptHandler `(v  1 e 1 0 ]
+"129
+[v _TMR0_DefaultInterruptHandler TMR0_DefaultInterruptHandler `(v  1 e 1 0 ]
+"63 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
+[v _TMR1_Initialize TMR1_Initialize `(v  1 e 1 0 ]
+"113
+[v _TMR1_WriteTimer TMR1_WriteTimer `(v  1 e 1 0 ]
+"62 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr2.c
+[v _TMR2_Initialize TMR2_Initialize `(v  1 e 1 0 ]
+"36 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
+[v _Motor_Parar Motor_Parar `(v  1 e 1 0 ]
+"65 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X/mcc_generated_files/spi1.h
+[v _MSSP1_InterruptHandler MSSP1_InterruptHandler `*.37(v  1 e 2 0 ]
+[s S303 . 1 `uc 1 IOCIF 1 0 :1:0 
+`uc 1 INTF 1 0 :1:1 
+`uc 1 TMR0IF 1 0 :1:2 
+`uc 1 IOCIE 1 0 :1:3 
+`uc 1 INTE 1 0 :1:4 
+`uc 1 TMR0IE 1 0 :1:5 
+`uc 1 PEIE 1 0 :1:6 
+`uc 1 GIE 1 0 :1:7 
+]
+"358 D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h
+[s S312 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 T0IF 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 T0IE 1 0 :1:5 
+]
+[u S317 . 1 `S303 1 . 1 0 `S312 1 . 1 0 ]
+[v _INTCONbits INTCONbits `VES317  1 e 1 @11 ]
+[s S85 . 1 `uc 1 TMR1IF 1 0 :1:0 
+`uc 1 TMR2IF 1 0 :1:1 
+`uc 1 CCP1IF 1 0 :1:2 
+`uc 1 SSP1IF 1 0 :1:3 
+`uc 1 TXIF 1 0 :1:4 
+`uc 1 RCIF 1 0 :1:5 
+`uc 1 ADIF 1 0 :1:6 
+`uc 1 TMR1GIF 1 0 :1:7 
+]
+"554
+[u S94 . 1 `S85 1 . 1 0 ]
+[v _PIR1bits PIR1bits `VES94  1 e 1 @17 ]
+[s S638 . 1 `uc 1 CCP2IF 1 0 :1:0 
+`uc 1 . 1 0 :2:1 
+`uc 1 BCL1IF 1 0 :1:3 
+`uc 1 EEIF 1 0 :1:4 
+`uc 1 C1IF 1 0 :1:5 
+`uc 1 C2IF 1 0 :1:6 
+`uc 1 OSFIF 1 0 :1:7 
+]
+"615
+[u S646 . 1 `S638 1 . 1 0 ]
+[v _PIR2bits PIR2bits `VES646  1 e 1 @18 ]
+"716
+[v _TMR0 TMR0 `VEuc  1 e 1 @21 ]
+"743
+[v _TMR1L TMR1L `VEuc  1 e 1 @22 ]
+"763
+[v _TMR1H TMR1H `VEuc  1 e 1 @23 ]
+"783
+[v _T1CON T1CON `VEuc  1 e 1 @24 ]
+[s S774 . 1 `uc 1 TMR1ON 1 0 :1:0 
+`uc 1 . 1 0 :1:1 
+`uc 1 nT1SYNC 1 0 :1:2 
+`uc 1 T1OSCEN 1 0 :1:3 
+`uc 1 T1CKPS0 1 0 :1:4 
+`uc 1 T1CKPS1 1 0 :1:5 
+`uc 1 TMR1CS0 1 0 :1:6 
+`uc 1 TMR1CS1 1 0 :1:7 
+]
+"805
+[s S783 . 1 `uc 1 . 1 0 :4:0 
+`uc 1 T1CKPS 1 0 :2:4 
+`uc 1 TMR1CS 1 0 :2:6 
+]
+[u S787 . 1 `S774 1 . 1 0 `S783 1 . 1 0 ]
+[v _T1CONbits T1CONbits `VES787  1 e 1 @24 ]
+"855
+[v _T1GCON T1GCON `VEuc  1 e 1 @25 ]
+[s S804 . 1 `uc 1 T1GSS0 1 0 :1:0 
+`uc 1 T1GSS1 1 0 :1:1 
+`uc 1 T1GVAL 1 0 :1:2 
+`uc 1 T1GGO 1 0 :1:3 
+`uc 1 T1GSPM 1 0 :1:4 
+`uc 1 T1GTM 1 0 :1:5 
+`uc 1 T1GPOL 1 0 :1:6 
+`uc 1 TMR1GE 1 0 :1:7 
+]
+"875
+[s S813 . 1 `uc 1 T1GSS 1 0 :2:0 
+]
+[u S815 . 1 `S804 1 . 1 0 `S813 1 . 1 0 ]
+[v _T1GCONbits T1GCONbits `VES815  1 e 1 @25 ]
+"925
+[v _TMR2 TMR2 `VEuc  1 e 1 @26 ]
+"945
+[v _PR2 PR2 `VEuc  1 e 1 @27 ]
+"965
+[v _T2CON T2CON `VEuc  1 e 1 @28 ]
+[s S107 . 1 `uc 1 T2CKPS0 1 0 :1:0 
+`uc 1 T2CKPS1 1 0 :1:1 
+`uc 1 TMR2ON 1 0 :1:2 
+`uc 1 T2OUTPS0 1 0 :1:3 
+`uc 1 T2OUTPS1 1 0 :1:4 
+`uc 1 T2OUTPS2 1 0 :1:5 
+`uc 1 T2OUTPS3 1 0 :1:6 
+]
+"986
+[s S115 . 1 `uc 1 T2CKPS 1 0 :2:0 
+`uc 1 . 1 0 :1:2 
+`uc 1 T2OUTPS 1 0 :4:3 
+]
+[u S119 . 1 `S107 1 . 1 0 `S115 1 . 1 0 ]
+[v _T2CONbits T2CONbits `VES119  1 e 1 @28 ]
+"1136
+[v _TRISA TRISA `VEuc  1 e 1 @140 ]
+"1198
+[v _TRISB TRISB `VEuc  1 e 1 @141 ]
+[s S447 . 1 `uc 1 TRISB0 1 0 :1:0 
+`uc 1 TRISB1 1 0 :1:1 
+`uc 1 TRISB2 1 0 :1:2 
+`uc 1 TRISB3 1 0 :1:3 
+`uc 1 TRISB4 1 0 :1:4 
+`uc 1 TRISB5 1 0 :1:5 
+`uc 1 TRISB6 1 0 :1:6 
+`uc 1 TRISB7 1 0 :1:7 
+]
+"1215
+[u S456 . 1 `S447 1 . 1 0 ]
+[v _TRISBbits TRISBbits `VES456  1 e 1 @141 ]
+[s S416 . 1 `uc 1 TMR1IE 1 0 :1:0 
+`uc 1 TMR2IE 1 0 :1:1 
+`uc 1 CCP1IE 1 0 :1:2 
+`uc 1 SSP1IE 1 0 :1:3 
+`uc 1 TXIE 1 0 :1:4 
+`uc 1 RCIE 1 0 :1:5 
+`uc 1 ADIE 1 0 :1:6 
+`uc 1 TMR1GIE 1 0 :1:7 
+]
+"1277
+[u S425 . 1 `S416 1 . 1 0 ]
+[v _PIE1bits PIE1bits `VES425  1 e 1 @145 ]
+[s S619 . 1 `uc 1 CCP2IE 1 0 :1:0 
+`uc 1 . 1 0 :2:1 
+`uc 1 BCL1IE 1 0 :1:3 
+`uc 1 EEIE 1 0 :1:4 
+`uc 1 C1IE 1 0 :1:5 
+`uc 1 C2IE 1 0 :1:6 
+`uc 1 OSFIE 1 0 :1:7 
+]
+"1338
+[u S627 . 1 `S619 1 . 1 0 ]
+[v _PIE2bits PIE2bits `VES627  1 e 1 @146 ]
+"1439
+[v _OPTION_REG OPTION_REG `VEuc  1 e 1 @149 ]
+[s S171 . 1 `uc 1 PS0 1 0 :1:0 
+`uc 1 PS1 1 0 :1:1 
+`uc 1 PS2 1 0 :1:2 
+`uc 1 PSA 1 0 :1:3 
+`uc 1 TMR0SE 1 0 :1:4 
+`uc 1 TMR0CS 1 0 :1:5 
+`uc 1 INTEDG 1 0 :1:6 
+`uc 1 nWPUEN 1 0 :1:7 
+]
+"1462
+[s S180 . 1 `uc 1 PS 1 0 :3:0 
+`uc 1 . 1 0 :1:3 
+`uc 1 T0SE 1 0 :1:4 
+`uc 1 T0CS 1 0 :1:5 
+]
+[u S185 . 1 `S171 1 . 1 0 `S180 1 . 1 0 ]
+[v _OPTION_REGbits OPTION_REGbits `VES185  1 e 1 @149 ]
+"1573
+[v _WDTCON WDTCON `VEuc  1 e 1 @151 ]
+"1632
+[v _OSCTUNE OSCTUNE `VEuc  1 e 1 @152 ]
+"1690
+[v _OSCCON OSCCON `VEuc  1 e 1 @153 ]
+"1831
+[v _ADRESL ADRESL `VEuc  1 e 1 @155 ]
+"1851
+[v _ADRESH ADRESH `VEuc  1 e 1 @156 ]
+"1871
+[v _ADCON0 ADCON0 `VEuc  1 e 1 @157 ]
+[s S697 . 1 `uc 1 ADON 1 0 :1:0 
+`uc 1 GO_nDONE 1 0 :1:1 
+`uc 1 CHS0 1 0 :1:2 
+`uc 1 CHS1 1 0 :1:3 
+`uc 1 CHS2 1 0 :1:4 
+`uc 1 CHS3 1 0 :1:5 
+`uc 1 CHS4 1 0 :1:6 
+]
+"1896
+[s S705 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 ADGO 1 0 :1:1 
+`uc 1 CHS 1 0 :5:2 
+]
+[s S709 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 GO 1 0 :1:1 
+]
+[u S712 . 1 `S697 1 . 1 0 `S705 1 . 1 0 `S709 1 . 1 0 ]
+[v _ADCON0bits ADCON0bits `VES712  1 e 1 @157 ]
+"1951
+[v _ADCON1 ADCON1 `VEuc  1 e 1 @158 ]
+"2023
+[v _LATA LATA `VEuc  1 e 1 @268 ]
+[s S1273 . 1 `uc 1 LATA0 1 0 :1:0 
+`uc 1 LATA1 1 0 :1:1 
+`uc 1 LATA2 1 0 :1:2 
+`uc 1 LATA3 1 0 :1:3 
+`uc 1 LATA4 1 0 :1:4 
+`uc 1 . 1 0 :1:5 
+`uc 1 LATA6 1 0 :1:6 
+`uc 1 LATA7 1 0 :1:7 
+]
+"2040
+[u S1282 . 1 `S1273 1 . 1 0 ]
+[v _LATAbits LATAbits `VES1282  1 e 1 @268 ]
+"2080
+[v _LATB LATB `VEuc  1 e 1 @269 ]
+"2142
+[v _CM1CON0 CM1CON0 `VEuc  1 e 1 @273 ]
+"2199
+[v _CM1CON1 CM1CON1 `VEuc  1 e 1 @274 ]
+"2265
+[v _CM2CON0 CM2CON0 `VEuc  1 e 1 @275 ]
+"2322
+[v _CM2CON1 CM2CON1 `VEuc  1 e 1 @276 ]
+[s S1212 . 1 `uc 1 MC1OUT 1 0 :1:0 
+`uc 1 MC2OUT 1 0 :1:1 
+]
+"2399
+[u S1215 . 1 `S1212 1 . 1 0 ]
+[v _CMOUTbits CMOUTbits `VES1215  1 e 1 @277 ]
+"2414
+[v _BORCON BORCON `VEuc  1 e 1 @278 ]
+"2441
+[v _FVRCON FVRCON `VEuc  1 e 1 @279 ]
+[s S1150 . 1 `uc 1 ADFVR0 1 0 :1:0 
+`uc 1 ADFVR1 1 0 :1:1 
+`uc 1 CDAFVR0 1 0 :1:2 
+`uc 1 CDAFVR1 1 0 :1:3 
+`uc 1 TSRNG 1 0 :1:4 
+`uc 1 TSEN 1 0 :1:5 
+`uc 1 FVRRDY 1 0 :1:6 
+`uc 1 FVREN 1 0 :1:7 
+]
+"2462
+[s S1159 . 1 `uc 1 ADFVR 1 0 :2:0 
+`uc 1 CDAFVR 1 0 :2:2 
+]
+[u S1162 . 1 `S1150 1 . 1 0 `S1159 1 . 1 0 ]
+[v _FVRCONbits FVRCONbits `VES1162  1 e 1 @279 ]
+"2763
+[v _APFCON0 APFCON0 `VEuc  1 e 1 @285 ]
+"2825
+[v _APFCON1 APFCON1 `VEuc  1 e 1 @286 ]
+"2845
+[v _ANSELA ANSELA `VEuc  1 e 1 @396 ]
+"2897
+[v _ANSELB ANSELB `VEuc  1 e 1 @397 ]
+"3156
+[v _RCREG RCREG `VEuc  1 e 1 @409 ]
+"3176
+[v _TXREG TXREG `VEuc  1 e 1 @410 ]
+"3212
+[v _SPBRGL SPBRGL `VEuc  1 e 1 @411 ]
+"3262
+[v _SPBRGH SPBRGH `VEuc  1 e 1 @412 ]
+"3295
+[v _RCSTA RCSTA `VEuc  1 e 1 @413 ]
+[s S964 . 1 `uc 1 RX9D 1 0 :1:0 
+`uc 1 OERR 1 0 :1:1 
+`uc 1 FERR 1 0 :1:2 
+`uc 1 ADDEN 1 0 :1:3 
+`uc 1 CREN 1 0 :1:4 
+`uc 1 SREN 1 0 :1:5 
+`uc 1 RX9 1 0 :1:6 
+`uc 1 SPEN 1 0 :1:7 
+]
+"3312
+[u S973 . 1 `S964 1 . 1 0 ]
+[v _RCSTAbits RCSTAbits `VES973  1 e 1 @413 ]
+"3357
+[v _TXSTA TXSTA `VEuc  1 e 1 @414 ]
+[s S942 . 1 `uc 1 TX9D 1 0 :1:0 
+`uc 1 TRMT 1 0 :1:1 
+`uc 1 BRGH 1 0 :1:2 
+`uc 1 SENDB 1 0 :1:3 
+`uc 1 SYNC 1 0 :1:4 
+`uc 1 TXEN 1 0 :1:5 
+`uc 1 TX9 1 0 :1:6 
+`uc 1 CSRC 1 0 :1:7 
+]
+"3374
+[u S951 . 1 `S942 1 . 1 0 ]
+[v _TXSTAbits TXSTAbits `VES951  1 e 1 @414 ]
+"3419
+[v _BAUDCON BAUDCON `VEuc  1 e 1 @415 ]
+"3471
+[v _WPUA WPUA `VEuc  1 e 1 @524 ]
+"3500
+[v _WPUB WPUB `VEuc  1 e 1 @525 ]
+"3570
+[v _SSP1BUF SSP1BUF `VEuc  1 e 1 @529 ]
+"3608
+[v _SSP1ADD SSP1ADD `VEuc  1 e 1 @530 ]
+"3684
+[v _SSP1STAT SSP1STAT `VEuc  1 e 1 @532 ]
+"3806
+[v _SSP1CON1 SSP1CON1 `VEuc  1 e 1 @533 ]
+[s S468 . 1 `uc 1 SSPM0 1 0 :1:0 
+`uc 1 SSPM1 1 0 :1:1 
+`uc 1 SSPM2 1 0 :1:2 
+`uc 1 SSPM3 1 0 :1:3 
+`uc 1 CKP 1 0 :1:4 
+`uc 1 SSPEN 1 0 :1:5 
+`uc 1 SSPOV 1 0 :1:6 
+`uc 1 WCOL 1 0 :1:7 
+]
+"3835
+[s S477 . 1 `uc 1 SSPM 1 0 :4:0 
+]
+[u S479 . 1 `S468 1 . 1 0 `S477 1 . 1 0 ]
+[v _SSP1CON1bits SSP1CON1bits `VES479  1 e 1 @533 ]
+"4010
+[v _SSP1CON2 SSP1CON2 `VEuc  1 e 1 @534 ]
+[s S1110 . 1 `uc 1 C1TSEL0 1 0 :1:0 
+`uc 1 C1TSEL1 1 0 :1:1 
+`uc 1 C2TSEL0 1 0 :1:2 
+`uc 1 C2TSEL1 1 0 :1:3 
+`uc 1 C3TSEL0 1 0 :1:4 
+`uc 1 C3TSEL1 1 0 :1:5 
+`uc 1 C4TSEL0 1 0 :1:6 
+`uc 1 C4TSEL1 1 0 :1:7 
+]
+"5489
+[s S1119 . 1 `uc 1 C1TSEL 1 0 :2:0 
+`uc 1 C2TSEL 1 0 :2:2 
+`uc 1 C3TSEL 1 0 :2:4 
+`uc 1 C4TSEL 1 0 :2:6 
+]
+[u S1124 . 1 `S1110 1 . 1 0 `S1119 1 . 1 0 ]
+[v _CCPTMRS0bits CCPTMRS0bits `VES1124  1 e 1 @670 ]
+"5561
+[v _CCPR3L CCPR3L `VEuc  1 e 1 @785 ]
+"5581
+[v _CCPR3H CCPR3H `VEuc  1 e 1 @786 ]
+"5601
+[v _CCP3CON CCP3CON `VEuc  1 e 1 @787 ]
+[s S257 . 1 `uc 1 IOCBP0 1 0 :1:0 
+`uc 1 IOCBP1 1 0 :1:1 
+`uc 1 IOCBP2 1 0 :1:2 
+`uc 1 IOCBP3 1 0 :1:3 
+`uc 1 IOCBP4 1 0 :1:4 
+`uc 1 IOCBP5 1 0 :1:5 
+`uc 1 IOCBP6 1 0 :1:6 
+`uc 1 IOCBP7 1 0 :1:7 
+]
+"5796
+[s S266 . 1 `uc 1 IOCBP 1 0 :8:0 
+]
+[u S268 . 1 `S257 1 . 1 0 `S266 1 . 1 0 ]
+[v _IOCBPbits IOCBPbits `VES268  1 e 1 @916 ]
+[s S231 . 1 `uc 1 IOCBN0 1 0 :1:0 
+`uc 1 IOCBN1 1 0 :1:1 
+`uc 1 IOCBN2 1 0 :1:2 
+`uc 1 IOCBN3 1 0 :1:3 
+`uc 1 IOCBN4 1 0 :1:4 
+`uc 1 IOCBN5 1 0 :1:5 
+`uc 1 IOCBN6 1 0 :1:6 
+`uc 1 IOCBN7 1 0 :1:7 
+]
+"5866
+[s S240 . 1 `uc 1 IOCBN 1 0 :8:0 
+]
+[u S242 . 1 `S231 1 . 1 0 `S240 1 . 1 0 ]
+[v _IOCBNbits IOCBNbits `VES242  1 e 1 @917 ]
+[s S205 . 1 `uc 1 IOCBF0 1 0 :1:0 
+`uc 1 IOCBF1 1 0 :1:1 
+`uc 1 IOCBF2 1 0 :1:2 
+`uc 1 IOCBF3 1 0 :1:3 
+`uc 1 IOCBF4 1 0 :1:4 
+`uc 1 IOCBF5 1 0 :1:5 
+`uc 1 IOCBF6 1 0 :1:6 
+`uc 1 IOCBF7 1 0 :1:7 
+]
+"5936
+[s S214 . 1 `uc 1 IOCBF 1 0 :8:0 
+]
+[u S216 . 1 `S205 1 . 1 0 `S214 1 . 1 0 ]
+[v _IOCBFbits IOCBFbits `VES216  1 e 1 @918 ]
+"63 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+[v _eusartRxHead eusartRxHead `VEuc  1 e 1 0 ]
+"64
+[v _eusartRxTail eusartRxTail `VEuc  1 e 1 0 ]
+"65
+[v _eusartRxBuffer eusartRxBuffer `VE[8]uc  1 e 8 0 ]
+[s S861 . 1 `uc 1 perr 1 0 :1:0 
+`uc 1 ferr 1 0 :1:1 
+`uc 1 oerr 1 0 :1:2 
+`uc 1 reserved 1 0 :5:3 
+]
+"66
+[u S866 . 1 `S861 1 . 1 0 `uc 1 status 1 0 ]
+[v _eusartRxStatusBuffer eusartRxStatusBuffer `VE[8]S866  1 e 8 0 ]
+"67
+[v _eusartRxCount eusartRxCount `VEuc  1 e 1 0 ]
+"68
+[v _eusartRxLastError eusartRxLastError `VES866  1 e 1 0 ]
+"73
+[v _EUSART_RxDefaultInterruptHandler EUSART_RxDefaultInterruptHandler `*.37(v  1 e 2 0 ]
+"75
+[v _EUSART_FramingErrorHandler EUSART_FramingErrorHandler `*.37(v  1 e 2 0 ]
+"76
+[v _EUSART_OverrunErrorHandler EUSART_OverrunErrorHandler `*.37(v  1 e 2 0 ]
+"77
+[v _EUSART_ErrorHandler EUSART_ErrorHandler `*.37(v  1 e 2 0 ]
+"54 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+[v _IOCBF0_InterruptHandler IOCBF0_InterruptHandler `*.37(v  1 e 2 0 ]
+"55
+[v _IOCBF3_InterruptHandler IOCBF3_InterruptHandler `*.37(v  1 e 2 0 ]
+[s S408 . 4 `uc 1 con1 1 0 `uc 1 stat 1 1 `uc 1 add 1 2 `uc 1 operation 1 3 ]
+"58 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+[v _spi1_configuration spi1_configuration `DC[1]S408  1 s 4 spi1_configuration ]
+"58 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+[v _timer0ReloadVal timer0ReloadVal `VEuc  1 e 1 0 ]
+"59
+[v _TMR0_InterruptHandler TMR0_InterruptHandler `*.37(v  1 e 2 0 ]
+"57 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
+[v _timer1ReloadVal timer1ReloadVal `VEus  1 e 2 0 ]
+"12 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
+[v _main main `(v  1 e 1 0 ]
+{
+"24
+} 0
+"50 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+[v _SYSTEM_Initialize SYSTEM_Initialize `(v  1 e 1 0 ]
+{
+"66
+} 0
+"78
+[v _WDT_Initialize WDT_Initialize `(v  1 e 1 0 ]
+{
+"82
+} 0
+"62 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr2.c
+[v _TMR2_Initialize TMR2_Initialize `(v  1 e 1 0 ]
+{
+"77
+} 0
+"63 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
+[v _TMR1_Initialize TMR1_Initialize `(v  1 e 1 0 ]
+{
+"84
+} 0
+"64 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+[v _TMR0_Initialize TMR0_Initialize `(v  1 e 1 0 ]
+{
+"85
+} 0
+"125
+[v _TMR0_SetInterruptHandler TMR0_SetInterruptHandler `(v  1 e 1 0 ]
+{
+[v TMR0_SetInterruptHandler@InterruptHandler InterruptHandler `*.37(v  1 p 2 0 ]
+"127
+} 0
+"62 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+[v _SPI1_Initialize SPI1_Initialize `(v  1 e 1 0 ]
+{
+"72
+} 0
+"153
+[v _SPI1_SetInterruptHandler SPI1_SetInterruptHandler `(v  1 e 1 0 ]
+{
+[v SPI1_SetInterruptHandler@handler handler `*.37(v  1 p 2 0 ]
+"156
+} 0
+"64 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
+[v _PWM3_Initialize PWM3_Initialize `(v  1 e 1 0 ]
+{
+"80
+} 0
+"58 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+[v _PIN_MANAGER_Initialize PIN_MANAGER_Initialize `(v  1 e 1 0 ]
+{
+"117
+} 0
+"181
+[v _IOCBF3_SetInterruptHandler IOCBF3_SetInterruptHandler `(v  1 e 1 0 ]
+{
+[v IOCBF3_SetInterruptHandler@InterruptHandler InterruptHandler `*.37(v  1 p 2 0 ]
+"183
+} 0
+"151
+[v _IOCBF0_SetInterruptHandler IOCBF0_SetInterruptHandler `(v  1 e 1 0 ]
+{
+[v IOCBF0_SetInterruptHandler@InterruptHandler InterruptHandler `*.37(v  1 p 2 0 ]
+"153
+} 0
+"68 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+[v _OSCILLATOR_Initialize OSCILLATOR_Initialize `(v  1 e 1 0 ]
+{
+"76
+} 0
+"58 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/fvr.c
+[v _FVR_Initialize FVR_Initialize `(v  1 e 1 0 ]
+{
+"62
+} 0
+"83 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+[v _EUSART_Initialize EUSART_Initialize `(v  1 e 1 0 ]
+{
+"119
+} 0
+"234
+[v _EUSART_SetRxInterruptHandler EUSART_SetRxInterruptHandler `(v  1 e 1 0 ]
+{
+[v EUSART_SetRxInterruptHandler@interruptHandler interruptHandler `*.37(v  1 p 2 0 ]
+"236
+} 0
+"225
+[v _EUSART_SetOverrunErrorHandler EUSART_SetOverrunErrorHandler `(v  1 e 1 0 ]
+{
+[v EUSART_SetOverrunErrorHandler@interruptHandler interruptHandler `*.37(v  1 p 2 0 ]
+"227
+} 0
+"221
+[v _EUSART_SetFramingErrorHandler EUSART_SetFramingErrorHandler `(v  1 e 1 0 ]
+{
+[v EUSART_SetFramingErrorHandler@interruptHandler interruptHandler `*.37(v  1 p 2 0 ]
+"223
+} 0
+"229
+[v _EUSART_SetErrorHandler EUSART_SetErrorHandler `(v  1 e 1 0 ]
+{
+[v EUSART_SetErrorHandler@interruptHandler interruptHandler `*.37(v  1 p 2 0 ]
+"231
+} 0
+"58 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
+[v _CMP2_Initialize CMP2_Initialize `(v  1 e 1 0 ]
+{
+"78
+} 0
+"58 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
+[v _CMP1_Initialize CMP1_Initialize `(v  1 e 1 0 ]
+{
+"78
+} 0
+"67 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
+[v _ADC_Initialize ADC_Initialize `(v  1 e 1 0 ]
+{
+"83
+} 0
+"36 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
+[v _Motor_Parar Motor_Parar `(v  1 e 1 0 ]
+{
+"39
+} 0
+"82 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
+[v _PWM3_LoadDutyValue PWM3_LoadDutyValue `(v  1 e 1 0 ]
+{
+[v PWM3_LoadDutyValue@dutyValue dutyValue `us  1 p 2 0 ]
+"89
+} 0
+"52 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/interrupt_manager.c
+[v _INTERRUPT_InterruptManager INTERRUPT_InterruptManager `II(v  1 e 1 0 ]
+{
+"78
+} 0
+"108 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+[v _TMR0_ISR TMR0_ISR `(v  1 e 1 0 ]
+{
+"122
+} 0
+"129
+[v _TMR0_DefaultInterruptHandler TMR0_DefaultInterruptHandler `(v  1 e 1 0 ]
+{
+"132
+} 0
+"119 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+[v _PIN_MANAGER_IOC PIN_MANAGER_IOC `(v  1 e 1 0 ]
+{
+"131
+} 0
+"166
+[v _IOCBF3_ISR IOCBF3_ISR `(v  1 e 1 0 ]
+{
+"176
+} 0
+"188
+[v _IOCBF3_DefaultInterruptHandler IOCBF3_DefaultInterruptHandler `(v  1 e 1 0 ]
+{
+"191
+} 0
+"136
+[v _IOCBF0_ISR IOCBF0_ISR `(v  1 e 1 0 ]
+{
+"146
+} 0
+"158
+[v _IOCBF0_DefaultInterruptHandler IOCBF0_DefaultInterruptHandler `(v  1 e 1 0 ]
+{
+"161
+} 0
+"173 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+[v _EUSART_Receive_ISR EUSART_Receive_ISR `(v  1 e 1 0 ]
+{
+"195
+} 0
+"209
+[v _EUSART_DefaultOverrunErrorHandler EUSART_DefaultOverrunErrorHandler `(v  1 e 1 0 ]
+{
+"215
+} 0
+"207
+[v _EUSART_DefaultFramingErrorHandler EUSART_DefaultFramingErrorHandler `(v  1 e 1 0 ]
+{
+} 0
+"217
+[v _EUSART_DefaultErrorHandler EUSART_DefaultErrorHandler `(v  1 e 1 0 ]
+{
+"219
+} 0
+"197
+[v _EUSART_RxDataHandler EUSART_RxDataHandler `(v  1 e 1 0 ]
+{
+"205
+} 0
+"85 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
+[v _CMP2_ISR CMP2_ISR `(v  1 e 1 0 ]
+{
+"89
+} 0
+"85 D:\UNB\Semestre 2026.2\Eletrônica Embarcada\Projeto Final Elevador\Repositorio GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
+[v _CMP1_ISR CMP1_ISR `(v  1 e 1 0 ]
+{
+"89
+} 0
