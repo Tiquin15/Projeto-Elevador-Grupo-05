@@ -579,3 +579,25 @@ void Controle_Processar(void)
             break;
     }
 }
+        
+void Controle_ObterEstado(EstadoElevador_t *estado)
+{
+    uint8_t i, mascara = 0;
+
+    estado->origem = ELEVADOR_SEM_VALOR_8;
+    estado->destino = andarAlvo;
+    estado->estado_motor = sentidoAtual;
+
+    for (i = 0; i < ELEVADOR_MAX_SOLICITACOES; i++)
+    {
+        if (fila[i].estado == SOLICITACAO_A_BORDO)
+        {
+            estado->origem = fila[i].origem;    
+            mascara |= (uint8_t)(1u << fila[i].origem);
+            mascara |= (uint8_t)(1u << fila[i].destino);
+        }
+        else if (fila[i].estado == SOLICITACAO_AGUARDANDO)
+            mascara |= (uint8_t)(1u << fila[i].destino);
+    }
+    estado->andares_pendentes = mascara;
+}

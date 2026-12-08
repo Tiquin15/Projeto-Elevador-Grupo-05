@@ -7,7 +7,8 @@
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/language_support.h" 1 3
 # 2 "<built-in>" 2
 # 1 "main.c" 2
-
+# 1 "./mcc_generated_files/mcc.h" 1
+# 49 "./mcc_generated_files/mcc.h"
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/xc.h" 1 3
 # 18 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/xc.h" 3
 extern const char __xc8_OPTIM_SPEED;
@@ -230,22 +231,22 @@ extern __attribute__((nonreentrant)) void _delay3(uint8_t);
 
 
 
-# 1 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include/pic.h" 1 3
+# 1 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include/pic.h" 1 3
 
 
 
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/xc.h" 1 3
-# 5 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include/pic.h" 2 3
+# 5 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include/pic.h" 2 3
 
 
 
 
 
 
-# 1 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include/pic_chip_select.h" 1 3
-# 375 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include/pic_chip_select.h" 3
-# 1 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 1 3
-# 36 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 1 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include/pic_chip_select.h" 1 3
+# 375 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include/pic_chip_select.h" 3
+# 1 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 1 3
+# 36 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char INDF0 __attribute__((address(0x000)));
 
 __asm("INDF0 equ 00h");
@@ -257,7 +258,7 @@ typedef union {
     };
 } INDF0bits_t;
 extern volatile INDF0bits_t INDF0bits __attribute__((address(0x000)));
-# 56 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 56 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char INDF1 __attribute__((address(0x001)));
 
 __asm("INDF1 equ 01h");
@@ -269,7 +270,7 @@ typedef union {
     };
 } INDF1bits_t;
 extern volatile INDF1bits_t INDF1bits __attribute__((address(0x001)));
-# 76 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 76 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char PCL __attribute__((address(0x002)));
 
 __asm("PCL equ 02h");
@@ -281,7 +282,7 @@ typedef union {
     };
 } PCLbits_t;
 extern volatile PCLbits_t PCLbits __attribute__((address(0x002)));
-# 96 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 96 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char STATUS __attribute__((address(0x003)));
 
 __asm("STATUS equ 03h");
@@ -302,7 +303,7 @@ typedef union {
     };
 } STATUSbits_t;
 extern volatile STATUSbits_t STATUSbits __attribute__((address(0x003)));
-# 155 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 155 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned short FSR0 __attribute__((address(0x004)));
 
 
@@ -318,7 +319,7 @@ typedef union {
     };
 } FSR0Lbits_t;
 extern volatile FSR0Lbits_t FSR0Lbits __attribute__((address(0x004)));
-# 179 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 179 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char FSR0H __attribute__((address(0x005)));
 
 __asm("FSR0H equ 05h");
@@ -330,7 +331,7 @@ typedef union {
     };
 } FSR0Hbits_t;
 extern volatile FSR0Hbits_t FSR0Hbits __attribute__((address(0x005)));
-# 199 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 199 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned short FSR1 __attribute__((address(0x006)));
 
 
@@ -346,7 +347,7 @@ typedef union {
     };
 } FSR1Lbits_t;
 extern volatile FSR1Lbits_t FSR1Lbits __attribute__((address(0x006)));
-# 223 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 223 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char FSR1H __attribute__((address(0x007)));
 
 __asm("FSR1H equ 07h");
@@ -358,7 +359,7 @@ typedef union {
     };
 } FSR1Hbits_t;
 extern volatile FSR1Hbits_t FSR1Hbits __attribute__((address(0x007)));
-# 243 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 243 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char BSR __attribute__((address(0x008)));
 
 __asm("BSR equ 08h");
@@ -377,7 +378,7 @@ typedef union {
     };
 } BSRbits_t;
 extern volatile BSRbits_t BSRbits __attribute__((address(0x008)));
-# 295 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 295 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char WREG __attribute__((address(0x009)));
 
 __asm("WREG equ 09h");
@@ -389,7 +390,7 @@ typedef union {
     };
 } WREGbits_t;
 extern volatile WREGbits_t WREGbits __attribute__((address(0x009)));
-# 315 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 315 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char PCLATH __attribute__((address(0x00A)));
 
 __asm("PCLATH equ 0Ah");
@@ -401,7 +402,7 @@ typedef union {
     };
 } PCLATHbits_t;
 extern volatile PCLATHbits_t PCLATHbits __attribute__((address(0x00A)));
-# 335 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 335 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char INTCON __attribute__((address(0x00B)));
 
 __asm("INTCON equ 0Bh");
@@ -426,7 +427,7 @@ typedef union {
     };
 } INTCONbits_t;
 extern volatile INTCONbits_t INTCONbits __attribute__((address(0x00B)));
-# 413 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 413 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char PORTA __attribute__((address(0x00C)));
 
 __asm("PORTA equ 0Ch");
@@ -445,7 +446,7 @@ typedef union {
     };
 } PORTAbits_t;
 extern volatile PORTAbits_t PORTAbits __attribute__((address(0x00C)));
-# 475 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 475 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char PORTB __attribute__((address(0x00D)));
 
 __asm("PORTB equ 0Dh");
@@ -464,7 +465,7 @@ typedef union {
     };
 } PORTBbits_t;
 extern volatile PORTBbits_t PORTBbits __attribute__((address(0x00D)));
-# 537 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 537 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char PIR1 __attribute__((address(0x011)));
 
 __asm("PIR1 equ 011h");
@@ -483,7 +484,7 @@ typedef union {
     };
 } PIR1bits_t;
 extern volatile PIR1bits_t PIR1bits __attribute__((address(0x011)));
-# 599 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 599 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char PIR2 __attribute__((address(0x012)));
 
 __asm("PIR2 equ 012h");
@@ -501,7 +502,7 @@ typedef union {
     };
 } PIR2bits_t;
 extern volatile PIR2bits_t PIR2bits __attribute__((address(0x012)));
-# 650 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 650 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char PIR3 __attribute__((address(0x013)));
 
 __asm("PIR3 equ 013h");
@@ -518,7 +519,7 @@ typedef union {
     };
 } PIR3bits_t;
 extern volatile PIR3bits_t PIR3bits __attribute__((address(0x013)));
-# 690 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 690 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char PIR4 __attribute__((address(0x014)));
 
 __asm("PIR4 equ 014h");
@@ -531,7 +532,7 @@ typedef union {
     };
 } PIR4bits_t;
 extern volatile PIR4bits_t PIR4bits __attribute__((address(0x014)));
-# 716 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 716 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char TMR0 __attribute__((address(0x015)));
 
 __asm("TMR0 equ 015h");
@@ -543,7 +544,7 @@ typedef union {
     };
 } TMR0bits_t;
 extern volatile TMR0bits_t TMR0bits __attribute__((address(0x015)));
-# 736 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 736 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned short TMR1 __attribute__((address(0x016)));
 
 __asm("TMR1 equ 016h");
@@ -562,7 +563,7 @@ typedef union {
     };
 } TMR1Lbits_t;
 extern volatile TMR1Lbits_t TMR1Lbits __attribute__((address(0x016)));
-# 763 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 763 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char TMR1H __attribute__((address(0x017)));
 
 __asm("TMR1H equ 017h");
@@ -574,7 +575,7 @@ typedef union {
     };
 } TMR1Hbits_t;
 extern volatile TMR1Hbits_t TMR1Hbits __attribute__((address(0x017)));
-# 783 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 783 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char T1CON __attribute__((address(0x018)));
 
 __asm("T1CON equ 018h");
@@ -598,7 +599,7 @@ typedef union {
     };
 } T1CONbits_t;
 extern volatile T1CONbits_t T1CONbits __attribute__((address(0x018)));
-# 855 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 855 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char T1GCON __attribute__((address(0x019)));
 
 __asm("T1GCON equ 019h");
@@ -620,7 +621,7 @@ typedef union {
     };
 } T1GCONbits_t;
 extern volatile T1GCONbits_t T1GCONbits __attribute__((address(0x019)));
-# 925 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 925 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char TMR2 __attribute__((address(0x01A)));
 
 __asm("TMR2 equ 01Ah");
@@ -632,7 +633,7 @@ typedef union {
     };
 } TMR2bits_t;
 extern volatile TMR2bits_t TMR2bits __attribute__((address(0x01A)));
-# 945 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 945 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char PR2 __attribute__((address(0x01B)));
 
 __asm("PR2 equ 01Bh");
@@ -644,7 +645,7 @@ typedef union {
     };
 } PR2bits_t;
 extern volatile PR2bits_t PR2bits __attribute__((address(0x01B)));
-# 965 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 965 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char T2CON __attribute__((address(0x01C)));
 
 __asm("T2CON equ 01Ch");
@@ -667,7 +668,7 @@ typedef union {
     };
 } T2CONbits_t;
 extern volatile T2CONbits_t T2CONbits __attribute__((address(0x01C)));
-# 1036 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 1036 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char CPSCON0 __attribute__((address(0x01E)));
 
 __asm("CPSCON0 equ 01Eh");
@@ -688,7 +689,7 @@ typedef union {
     };
 } CPSCON0bits_t;
 extern volatile CPSCON0bits_t CPSCON0bits __attribute__((address(0x01E)));
-# 1090 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 1090 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char CPSCON1 __attribute__((address(0x01F)));
 
 __asm("CPSCON1 equ 01Fh");
@@ -706,7 +707,7 @@ typedef union {
     };
 } CPSCON1bits_t;
 extern volatile CPSCON1bits_t CPSCON1bits __attribute__((address(0x01F)));
-# 1136 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 1136 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char TRISA __attribute__((address(0x08C)));
 
 __asm("TRISA equ 08Ch");
@@ -725,7 +726,7 @@ typedef union {
     };
 } TRISAbits_t;
 extern volatile TRISAbits_t TRISAbits __attribute__((address(0x08C)));
-# 1198 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 1198 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char TRISB __attribute__((address(0x08D)));
 
 __asm("TRISB equ 08Dh");
@@ -744,7 +745,7 @@ typedef union {
     };
 } TRISBbits_t;
 extern volatile TRISBbits_t TRISBbits __attribute__((address(0x08D)));
-# 1260 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 1260 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char PIE1 __attribute__((address(0x091)));
 
 __asm("PIE1 equ 091h");
@@ -763,7 +764,7 @@ typedef union {
     };
 } PIE1bits_t;
 extern volatile PIE1bits_t PIE1bits __attribute__((address(0x091)));
-# 1322 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 1322 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char PIE2 __attribute__((address(0x092)));
 
 __asm("PIE2 equ 092h");
@@ -781,7 +782,7 @@ typedef union {
     };
 } PIE2bits_t;
 extern volatile PIE2bits_t PIE2bits __attribute__((address(0x092)));
-# 1373 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 1373 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char PIE3 __attribute__((address(0x093)));
 
 __asm("PIE3 equ 093h");
@@ -798,7 +799,7 @@ typedef union {
     };
 } PIE3bits_t;
 extern volatile PIE3bits_t PIE3bits __attribute__((address(0x093)));
-# 1413 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 1413 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char PIE4 __attribute__((address(0x094)));
 
 __asm("PIE4 equ 094h");
@@ -811,7 +812,7 @@ typedef union {
     };
 } PIE4bits_t;
 extern volatile PIE4bits_t PIE4bits __attribute__((address(0x094)));
-# 1439 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 1439 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char OPTION_REG __attribute__((address(0x095)));
 
 __asm("OPTION_REG equ 095h");
@@ -836,7 +837,7 @@ typedef union {
     };
 } OPTION_REGbits_t;
 extern volatile OPTION_REGbits_t OPTION_REGbits __attribute__((address(0x095)));
-# 1522 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 1522 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char PCON __attribute__((address(0x096)));
 
 __asm("PCON equ 096h");
@@ -854,7 +855,7 @@ typedef union {
     };
 } PCONbits_t;
 extern volatile PCONbits_t PCONbits __attribute__((address(0x096)));
-# 1573 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 1573 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char WDTCON __attribute__((address(0x097)));
 
 __asm("WDTCON equ 097h");
@@ -875,7 +876,7 @@ typedef union {
     };
 } WDTCONbits_t;
 extern volatile WDTCONbits_t WDTCONbits __attribute__((address(0x097)));
-# 1632 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 1632 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char OSCTUNE __attribute__((address(0x098)));
 
 __asm("OSCTUNE equ 098h");
@@ -895,7 +896,7 @@ typedef union {
     };
 } OSCTUNEbits_t;
 extern volatile OSCTUNEbits_t OSCTUNEbits __attribute__((address(0x098)));
-# 1690 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 1690 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char OSCCON __attribute__((address(0x099)));
 
 __asm("OSCCON equ 099h");
@@ -919,7 +920,7 @@ typedef union {
     };
 } OSCCONbits_t;
 extern volatile OSCCONbits_t OSCCONbits __attribute__((address(0x099)));
-# 1762 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 1762 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char OSCSTAT __attribute__((address(0x09A)));
 
 __asm("OSCSTAT equ 09Ah");
@@ -938,7 +939,7 @@ typedef union {
     };
 } OSCSTATbits_t;
 extern volatile OSCSTATbits_t OSCSTATbits __attribute__((address(0x09A)));
-# 1824 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 1824 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned short ADRES __attribute__((address(0x09B)));
 
 __asm("ADRES equ 09Bh");
@@ -957,7 +958,7 @@ typedef union {
     };
 } ADRESLbits_t;
 extern volatile ADRESLbits_t ADRESLbits __attribute__((address(0x09B)));
-# 1851 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 1851 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char ADRESH __attribute__((address(0x09C)));
 
 __asm("ADRESH equ 09Ch");
@@ -969,7 +970,7 @@ typedef union {
     };
 } ADRESHbits_t;
 extern volatile ADRESHbits_t ADRESHbits __attribute__((address(0x09C)));
-# 1871 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 1871 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char ADCON0 __attribute__((address(0x09D)));
 
 __asm("ADCON0 equ 09Dh");
@@ -996,7 +997,7 @@ typedef union {
     };
 } ADCON0bits_t;
 extern volatile ADCON0bits_t ADCON0bits __attribute__((address(0x09D)));
-# 1951 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 1951 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char ADCON1 __attribute__((address(0x09E)));
 
 __asm("ADCON1 equ 09Eh");
@@ -1020,7 +1021,7 @@ typedef union {
     };
 } ADCON1bits_t;
 extern volatile ADCON1bits_t ADCON1bits __attribute__((address(0x09E)));
-# 2023 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 2023 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char LATA __attribute__((address(0x10C)));
 
 __asm("LATA equ 010Ch");
@@ -1039,7 +1040,7 @@ typedef union {
     };
 } LATAbits_t;
 extern volatile LATAbits_t LATAbits __attribute__((address(0x10C)));
-# 2080 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 2080 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char LATB __attribute__((address(0x10D)));
 
 __asm("LATB equ 010Dh");
@@ -1058,7 +1059,7 @@ typedef union {
     };
 } LATBbits_t;
 extern volatile LATBbits_t LATBbits __attribute__((address(0x10D)));
-# 2142 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 2142 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char CM1CON0 __attribute__((address(0x111)));
 
 __asm("CM1CON0 equ 0111h");
@@ -1077,7 +1078,7 @@ typedef union {
     };
 } CM1CON0bits_t;
 extern volatile CM1CON0bits_t CM1CON0bits __attribute__((address(0x111)));
-# 2199 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 2199 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char CM1CON1 __attribute__((address(0x112)));
 
 __asm("CM1CON1 equ 0112h");
@@ -1100,7 +1101,7 @@ typedef union {
     };
 } CM1CON1bits_t;
 extern volatile CM1CON1bits_t CM1CON1bits __attribute__((address(0x112)));
-# 2265 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 2265 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char CM2CON0 __attribute__((address(0x113)));
 
 __asm("CM2CON0 equ 0113h");
@@ -1119,7 +1120,7 @@ typedef union {
     };
 } CM2CON0bits_t;
 extern volatile CM2CON0bits_t CM2CON0bits __attribute__((address(0x113)));
-# 2322 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 2322 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char CM2CON1 __attribute__((address(0x114)));
 
 __asm("CM2CON1 equ 0114h");
@@ -1142,7 +1143,7 @@ typedef union {
     };
 } CM2CON1bits_t;
 extern volatile CM2CON1bits_t CM2CON1bits __attribute__((address(0x114)));
-# 2388 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 2388 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char CMOUT __attribute__((address(0x115)));
 
 __asm("CMOUT equ 0115h");
@@ -1155,7 +1156,7 @@ typedef union {
     };
 } CMOUTbits_t;
 extern volatile CMOUTbits_t CMOUTbits __attribute__((address(0x115)));
-# 2414 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 2414 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char BORCON __attribute__((address(0x116)));
 
 __asm("BORCON equ 0116h");
@@ -1169,7 +1170,7 @@ typedef union {
     };
 } BORCONbits_t;
 extern volatile BORCONbits_t BORCONbits __attribute__((address(0x116)));
-# 2441 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 2441 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char FVRCON __attribute__((address(0x117)));
 
 __asm("FVRCON equ 0117h");
@@ -1192,7 +1193,7 @@ typedef union {
     };
 } FVRCONbits_t;
 extern volatile FVRCONbits_t FVRCONbits __attribute__((address(0x117)));
-# 2517 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 2517 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char DACCON0 __attribute__((address(0x118)));
 
 __asm("DACCON0 equ 0118h");
@@ -1215,7 +1216,7 @@ typedef union {
     };
 } DACCON0bits_t;
 extern volatile DACCON0bits_t DACCON0bits __attribute__((address(0x118)));
-# 2578 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 2578 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char DACCON1 __attribute__((address(0x119)));
 
 __asm("DACCON1 equ 0119h");
@@ -1234,7 +1235,7 @@ typedef union {
     };
 } DACCON1bits_t;
 extern volatile DACCON1bits_t DACCON1bits __attribute__((address(0x119)));
-# 2630 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 2630 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char SRCON0 __attribute__((address(0x11A)));
 
 __asm("SRCON0 equ 011Ah");
@@ -1257,7 +1258,7 @@ typedef union {
     };
 } SRCON0bits_t;
 extern volatile SRCON0bits_t SRCON0bits __attribute__((address(0x11A)));
-# 2701 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 2701 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char SRCON1 __attribute__((address(0x11B)));
 
 __asm("SRCON1 equ 011Bh");
@@ -1276,7 +1277,7 @@ typedef union {
     };
 } SRCON1bits_t;
 extern volatile SRCON1bits_t SRCON1bits __attribute__((address(0x11B)));
-# 2763 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 2763 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char APFCON0 __attribute__((address(0x11D)));
 
 __asm("APFCON0 equ 011Dh");
@@ -1295,7 +1296,7 @@ typedef union {
     };
 } APFCON0bits_t;
 extern volatile APFCON0bits_t APFCON0bits __attribute__((address(0x11D)));
-# 2825 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 2825 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char APFCON1 __attribute__((address(0x11E)));
 
 __asm("APFCON1 equ 011Eh");
@@ -1307,7 +1308,7 @@ typedef union {
     };
 } APFCON1bits_t;
 extern volatile APFCON1bits_t APFCON1bits __attribute__((address(0x11E)));
-# 2845 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 2845 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char ANSELA __attribute__((address(0x18C)));
 
 __asm("ANSELA equ 018Ch");
@@ -1326,7 +1327,7 @@ typedef union {
     };
 } ANSELAbits_t;
 extern volatile ANSELAbits_t ANSELAbits __attribute__((address(0x18C)));
-# 2897 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 2897 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char ANSELB __attribute__((address(0x18D)));
 
 __asm("ANSELB equ 018Dh");
@@ -1348,7 +1349,7 @@ typedef union {
     };
 } ANSELBbits_t;
 extern volatile ANSELBbits_t ANSELBbits __attribute__((address(0x18D)));
-# 2962 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 2962 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned short EEADR __attribute__((address(0x191)));
 
 __asm("EEADR equ 0191h");
@@ -1367,7 +1368,7 @@ typedef union {
     };
 } EEADRLbits_t;
 extern volatile EEADRLbits_t EEADRLbits __attribute__((address(0x191)));
-# 2989 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 2989 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char EEADRH __attribute__((address(0x192)));
 
 __asm("EEADRH equ 0192h");
@@ -1379,7 +1380,7 @@ typedef union {
     };
 } EEADRHbits_t;
 extern volatile EEADRHbits_t EEADRHbits __attribute__((address(0x192)));
-# 3009 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 3009 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned short EEDAT __attribute__((address(0x193)));
 
 __asm("EEDAT equ 0193h");
@@ -1416,7 +1417,7 @@ typedef union {
     };
 } EEDATAbits_t;
 extern volatile EEDATAbits_t EEDATAbits __attribute__((address(0x193)));
-# 3054 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 3054 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char EEDATH __attribute__((address(0x194)));
 
 __asm("EEDATH equ 0194h");
@@ -1428,7 +1429,7 @@ typedef union {
     };
 } EEDATHbits_t;
 extern volatile EEDATHbits_t EEDATHbits __attribute__((address(0x194)));
-# 3074 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 3074 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char EECON1 __attribute__((address(0x195)));
 
 __asm("EECON1 equ 0195h");
@@ -1447,7 +1448,7 @@ typedef union {
     };
 } EECON1bits_t;
 extern volatile EECON1bits_t EECON1bits __attribute__((address(0x195)));
-# 3136 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 3136 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char EECON2 __attribute__((address(0x196)));
 
 __asm("EECON2 equ 0196h");
@@ -1459,7 +1460,7 @@ typedef union {
     };
 } EECON2bits_t;
 extern volatile EECON2bits_t EECON2bits __attribute__((address(0x196)));
-# 3156 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 3156 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char RCREG __attribute__((address(0x199)));
 
 __asm("RCREG equ 0199h");
@@ -1471,7 +1472,7 @@ typedef union {
     };
 } RCREGbits_t;
 extern volatile RCREGbits_t RCREGbits __attribute__((address(0x199)));
-# 3176 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 3176 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char TXREG __attribute__((address(0x19A)));
 
 __asm("TXREG equ 019Ah");
@@ -1483,7 +1484,7 @@ typedef union {
     };
 } TXREGbits_t;
 extern volatile TXREGbits_t TXREGbits __attribute__((address(0x19A)));
-# 3196 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 3196 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned short SP1BRG __attribute__((address(0x19B)));
 
 __asm("SP1BRG equ 019Bh");
@@ -1536,7 +1537,7 @@ typedef union {
     };
 } SPBRGLbits_t;
 extern volatile SPBRGLbits_t SPBRGLbits __attribute__((address(0x19B)));
-# 3257 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 3257 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char SP1BRGH __attribute__((address(0x19C)));
 
 __asm("SP1BRGH equ 019Ch");
@@ -1566,7 +1567,7 @@ typedef union {
     };
 } SPBRGHbits_t;
 extern volatile SPBRGHbits_t SPBRGHbits __attribute__((address(0x19C)));
-# 3295 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 3295 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char RCSTA __attribute__((address(0x19D)));
 
 __asm("RCSTA equ 019Dh");
@@ -1585,7 +1586,7 @@ typedef union {
     };
 } RCSTAbits_t;
 extern volatile RCSTAbits_t RCSTAbits __attribute__((address(0x19D)));
-# 3357 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 3357 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char TXSTA __attribute__((address(0x19E)));
 
 __asm("TXSTA equ 019Eh");
@@ -1604,7 +1605,7 @@ typedef union {
     };
 } TXSTAbits_t;
 extern volatile TXSTAbits_t TXSTAbits __attribute__((address(0x19E)));
-# 3419 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 3419 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char BAUDCON __attribute__((address(0x19F)));
 
 __asm("BAUDCON equ 019Fh");
@@ -1623,7 +1624,7 @@ typedef union {
     };
 } BAUDCONbits_t;
 extern volatile BAUDCONbits_t BAUDCONbits __attribute__((address(0x19F)));
-# 3471 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 3471 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char WPUA __attribute__((address(0x20C)));
 
 __asm("WPUA equ 020Ch");
@@ -1639,7 +1640,7 @@ typedef union {
     };
 } WPUAbits_t;
 extern volatile WPUAbits_t WPUAbits __attribute__((address(0x20C)));
-# 3500 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 3500 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char WPUB __attribute__((address(0x20D)));
 
 __asm("WPUB equ 020Dh");
@@ -1661,7 +1662,7 @@ typedef union {
     };
 } WPUBbits_t;
 extern volatile WPUBbits_t WPUBbits __attribute__((address(0x20D)));
-# 3570 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 3570 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char SSP1BUF __attribute__((address(0x211)));
 
 __asm("SSP1BUF equ 0211h");
@@ -1691,7 +1692,7 @@ typedef union {
     };
 } SSPBUFbits_t;
 extern volatile SSPBUFbits_t SSPBUFbits __attribute__((address(0x211)));
-# 3608 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 3608 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char SSP1ADD __attribute__((address(0x212)));
 
 __asm("SSP1ADD equ 0212h");
@@ -1721,7 +1722,7 @@ typedef union {
     };
 } SSPADDbits_t;
 extern volatile SSPADDbits_t SSPADDbits __attribute__((address(0x212)));
-# 3646 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 3646 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char SSP1MSK __attribute__((address(0x213)));
 
 __asm("SSP1MSK equ 0213h");
@@ -1751,7 +1752,7 @@ typedef union {
     };
 } SSPMSKbits_t;
 extern volatile SSPMSKbits_t SSPMSKbits __attribute__((address(0x213)));
-# 3684 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 3684 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char SSP1STAT __attribute__((address(0x214)));
 
 __asm("SSP1STAT equ 0214h");
@@ -1775,7 +1776,7 @@ typedef union {
     };
 } SSP1STATbits_t;
 extern volatile SSP1STATbits_t SSP1STATbits __attribute__((address(0x214)));
-# 3749 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 3749 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 typedef union {
     struct {
         unsigned BF :1;
@@ -1789,7 +1790,7 @@ typedef union {
     };
 } SSPSTATbits_t;
 extern volatile SSPSTATbits_t SSPSTATbits __attribute__((address(0x214)));
-# 3806 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 3806 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char SSP1CON1 __attribute__((address(0x215)));
 
 __asm("SSP1CON1 equ 0215h");
@@ -1820,7 +1821,7 @@ typedef union {
     };
 } SSP1CON1bits_t;
 extern volatile SSP1CON1bits_t SSP1CON1bits __attribute__((address(0x215)));
-# 3883 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 3883 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 typedef union {
     struct {
         unsigned SSPM0 :1;
@@ -1837,7 +1838,7 @@ typedef union {
     };
 } SSPCON1bits_t;
 extern volatile SSPCON1bits_t SSPCON1bits __attribute__((address(0x215)));
-# 3945 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 3945 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 typedef union {
     struct {
         unsigned SSPM0 :1;
@@ -1854,7 +1855,7 @@ typedef union {
     };
 } SSPCONbits_t;
 extern volatile SSPCONbits_t SSPCONbits __attribute__((address(0x215)));
-# 4010 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 4010 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char SSP1CON2 __attribute__((address(0x216)));
 
 __asm("SSP1CON2 equ 0216h");
@@ -1878,7 +1879,7 @@ typedef union {
     };
 } SSP1CON2bits_t;
 extern volatile SSP1CON2bits_t SSP1CON2bits __attribute__((address(0x216)));
-# 4075 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 4075 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 typedef union {
     struct {
         unsigned SEN :1;
@@ -1892,7 +1893,7 @@ typedef union {
     };
 } SSPCON2bits_t;
 extern volatile SSPCON2bits_t SSPCON2bits __attribute__((address(0x216)));
-# 4132 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 4132 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char SSP1CON3 __attribute__((address(0x217)));
 
 __asm("SSP1CON3 equ 0217h");
@@ -1916,7 +1917,7 @@ typedef union {
     };
 } SSP1CON3bits_t;
 extern volatile SSP1CON3bits_t SSP1CON3bits __attribute__((address(0x217)));
-# 4197 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 4197 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 typedef union {
     struct {
         unsigned DHEN :1;
@@ -1930,7 +1931,7 @@ typedef union {
     };
 } SSPCON3bits_t;
 extern volatile SSPCON3bits_t SSPCON3bits __attribute__((address(0x217)));
-# 4254 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 4254 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char SSP2BUF __attribute__((address(0x219)));
 
 __asm("SSP2BUF equ 0219h");
@@ -1942,7 +1943,7 @@ typedef union {
     };
 } SSP2BUFbits_t;
 extern volatile SSP2BUFbits_t SSP2BUFbits __attribute__((address(0x219)));
-# 4274 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 4274 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char SSP2ADD __attribute__((address(0x21A)));
 
 __asm("SSP2ADD equ 021Ah");
@@ -1954,7 +1955,7 @@ typedef union {
     };
 } SSP2ADDbits_t;
 extern volatile SSP2ADDbits_t SSP2ADDbits __attribute__((address(0x21A)));
-# 4294 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 4294 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char SSP2MSK __attribute__((address(0x21B)));
 
 __asm("SSP2MSK equ 021Bh");
@@ -1966,7 +1967,7 @@ typedef union {
     };
 } SSP2MSKbits_t;
 extern volatile SSP2MSKbits_t SSP2MSKbits __attribute__((address(0x21B)));
-# 4314 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 4314 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char SSP2STAT __attribute__((address(0x21C)));
 
 __asm("SSP2STAT equ 021Ch");
@@ -1985,7 +1986,7 @@ typedef union {
     };
 } SSP2STATbits_t;
 extern volatile SSP2STATbits_t SSP2STATbits __attribute__((address(0x21C)));
-# 4376 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 4376 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char SSP2CON1 __attribute__((address(0x21D)));
 
 __asm("SSP2CON1 equ 021Dh");
@@ -2007,7 +2008,7 @@ typedef union {
     };
 } SSP2CON1bits_t;
 extern volatile SSP2CON1bits_t SSP2CON1bits __attribute__((address(0x21D)));
-# 4446 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 4446 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char SSP2CON2 __attribute__((address(0x21E)));
 
 __asm("SSP2CON2 equ 021Eh");
@@ -2026,7 +2027,7 @@ typedef union {
     };
 } SSP2CON2bits_t;
 extern volatile SSP2CON2bits_t SSP2CON2bits __attribute__((address(0x21E)));
-# 4508 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 4508 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char SSP2CON3 __attribute__((address(0x21F)));
 
 __asm("SSP2CON3 equ 021Fh");
@@ -2045,7 +2046,7 @@ typedef union {
     };
 } SSP2CON3bits_t;
 extern volatile SSP2CON3bits_t SSP2CON3bits __attribute__((address(0x21F)));
-# 4570 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 4570 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned short CCPR1 __attribute__((address(0x291)));
 
 __asm("CCPR1 equ 0291h");
@@ -2064,7 +2065,7 @@ typedef union {
     };
 } CCPR1Lbits_t;
 extern volatile CCPR1Lbits_t CCPR1Lbits __attribute__((address(0x291)));
-# 4597 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 4597 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char CCPR1H __attribute__((address(0x292)));
 
 __asm("CCPR1H equ 0292h");
@@ -2076,7 +2077,7 @@ typedef union {
     };
 } CCPR1Hbits_t;
 extern volatile CCPR1Hbits_t CCPR1Hbits __attribute__((address(0x292)));
-# 4617 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 4617 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char CCP1CON __attribute__((address(0x293)));
 
 __asm("CCP1CON equ 0293h");
@@ -2100,7 +2101,7 @@ typedef union {
     };
 } CCP1CONbits_t;
 extern volatile CCP1CONbits_t CCP1CONbits __attribute__((address(0x293)));
-# 4699 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 4699 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char PWM1CON __attribute__((address(0x294)));
 
 __asm("PWM1CON equ 0294h");
@@ -2122,7 +2123,7 @@ typedef union {
     };
 } PWM1CONbits_t;
 extern volatile PWM1CONbits_t PWM1CONbits __attribute__((address(0x294)));
-# 4769 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 4769 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char CCP1AS __attribute__((address(0x295)));
 
 __asm("CCP1AS equ 0295h");
@@ -2151,7 +2152,7 @@ typedef union {
     };
 } CCP1ASbits_t;
 extern volatile CCP1ASbits_t CCP1ASbits __attribute__((address(0x295)));
-# 4854 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 4854 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 typedef union {
     struct {
         unsigned PSS1BD0 :1;
@@ -2170,7 +2171,7 @@ typedef union {
     };
 } ECCP1ASbits_t;
 extern volatile ECCP1ASbits_t ECCP1ASbits __attribute__((address(0x295)));
-# 4931 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 4931 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char PSTR1CON __attribute__((address(0x296)));
 
 __asm("PSTR1CON equ 0296h");
@@ -2186,7 +2187,7 @@ typedef union {
     };
 } PSTR1CONbits_t;
 extern volatile PSTR1CONbits_t PSTR1CONbits __attribute__((address(0x296)));
-# 4975 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 4975 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned short CCPR2 __attribute__((address(0x298)));
 
 __asm("CCPR2 equ 0298h");
@@ -2205,7 +2206,7 @@ typedef union {
     };
 } CCPR2Lbits_t;
 extern volatile CCPR2Lbits_t CCPR2Lbits __attribute__((address(0x298)));
-# 5002 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 5002 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char CCPR2H __attribute__((address(0x299)));
 
 __asm("CCPR2H equ 0299h");
@@ -2217,7 +2218,7 @@ typedef union {
     };
 } CCPR2Hbits_t;
 extern volatile CCPR2Hbits_t CCPR2Hbits __attribute__((address(0x299)));
-# 5022 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 5022 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char CCP2CON __attribute__((address(0x29A)));
 
 __asm("CCP2CON equ 029Ah");
@@ -2241,7 +2242,7 @@ typedef union {
     };
 } CCP2CONbits_t;
 extern volatile CCP2CONbits_t CCP2CONbits __attribute__((address(0x29A)));
-# 5104 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 5104 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char PWM2CON __attribute__((address(0x29B)));
 
 __asm("PWM2CON equ 029Bh");
@@ -2263,7 +2264,7 @@ typedef union {
     };
 } PWM2CONbits_t;
 extern volatile PWM2CONbits_t PWM2CONbits __attribute__((address(0x29B)));
-# 5174 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 5174 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char CCP2AS __attribute__((address(0x29C)));
 
 __asm("CCP2AS equ 029Ch");
@@ -2292,7 +2293,7 @@ typedef union {
     };
 } CCP2ASbits_t;
 extern volatile CCP2ASbits_t CCP2ASbits __attribute__((address(0x29C)));
-# 5259 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 5259 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 typedef union {
     struct {
         unsigned PSS2BD0 :1;
@@ -2311,7 +2312,7 @@ typedef union {
     };
 } ECCP2ASbits_t;
 extern volatile ECCP2ASbits_t ECCP2ASbits __attribute__((address(0x29C)));
-# 5336 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 5336 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char PSTR2CON __attribute__((address(0x29D)));
 
 __asm("PSTR2CON equ 029Dh");
@@ -2327,7 +2328,7 @@ typedef union {
     };
 } PSTR2CONbits_t;
 extern volatile PSTR2CONbits_t PSTR2CONbits __attribute__((address(0x29D)));
-# 5380 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 5380 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char CCPTMRS __attribute__((address(0x29E)));
 
 __asm("CCPTMRS equ 029Eh");
@@ -2357,7 +2358,7 @@ typedef union {
     };
 } CCPTMRSbits_t;
 extern volatile CCPTMRSbits_t CCPTMRSbits __attribute__((address(0x29E)));
-# 5471 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 5471 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 typedef union {
     struct {
         unsigned C1TSEL0 :1;
@@ -2377,7 +2378,7 @@ typedef union {
     };
 } CCPTMRS0bits_t;
 extern volatile CCPTMRS0bits_t CCPTMRS0bits __attribute__((address(0x29E)));
-# 5554 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 5554 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned short CCPR3 __attribute__((address(0x311)));
 
 __asm("CCPR3 equ 0311h");
@@ -2396,7 +2397,7 @@ typedef union {
     };
 } CCPR3Lbits_t;
 extern volatile CCPR3Lbits_t CCPR3Lbits __attribute__((address(0x311)));
-# 5581 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 5581 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char CCPR3H __attribute__((address(0x312)));
 
 __asm("CCPR3H equ 0312h");
@@ -2408,7 +2409,7 @@ typedef union {
     };
 } CCPR3Hbits_t;
 extern volatile CCPR3Hbits_t CCPR3Hbits __attribute__((address(0x312)));
-# 5601 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 5601 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char CCP3CON __attribute__((address(0x313)));
 
 __asm("CCP3CON equ 0313h");
@@ -2429,7 +2430,7 @@ typedef union {
     };
 } CCP3CONbits_t;
 extern volatile CCP3CONbits_t CCP3CONbits __attribute__((address(0x313)));
-# 5665 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 5665 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned short CCPR4 __attribute__((address(0x318)));
 
 __asm("CCPR4 equ 0318h");
@@ -2448,7 +2449,7 @@ typedef union {
     };
 } CCPR4Lbits_t;
 extern volatile CCPR4Lbits_t CCPR4Lbits __attribute__((address(0x318)));
-# 5692 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 5692 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char CCPR4H __attribute__((address(0x319)));
 
 __asm("CCPR4H equ 0319h");
@@ -2460,7 +2461,7 @@ typedef union {
     };
 } CCPR4Hbits_t;
 extern volatile CCPR4Hbits_t CCPR4Hbits __attribute__((address(0x319)));
-# 5712 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 5712 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char CCP4CON __attribute__((address(0x31A)));
 
 __asm("CCP4CON equ 031Ah");
@@ -2481,7 +2482,7 @@ typedef union {
     };
 } CCP4CONbits_t;
 extern volatile CCP4CONbits_t CCP4CONbits __attribute__((address(0x31A)));
-# 5776 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 5776 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char IOCBP __attribute__((address(0x394)));
 
 __asm("IOCBP equ 0394h");
@@ -2503,7 +2504,7 @@ typedef union {
     };
 } IOCBPbits_t;
 extern volatile IOCBPbits_t IOCBPbits __attribute__((address(0x394)));
-# 5846 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 5846 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char IOCBN __attribute__((address(0x395)));
 
 __asm("IOCBN equ 0395h");
@@ -2525,7 +2526,7 @@ typedef union {
     };
 } IOCBNbits_t;
 extern volatile IOCBNbits_t IOCBNbits __attribute__((address(0x395)));
-# 5916 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 5916 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char IOCBF __attribute__((address(0x396)));
 
 __asm("IOCBF equ 0396h");
@@ -2547,7 +2548,7 @@ typedef union {
     };
 } IOCBFbits_t;
 extern volatile IOCBFbits_t IOCBFbits __attribute__((address(0x396)));
-# 5986 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 5986 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char CLKRCON __attribute__((address(0x39A)));
 
 __asm("CLKRCON equ 039Ah");
@@ -2570,7 +2571,7 @@ typedef union {
     };
 } CLKRCONbits_t;
 extern volatile CLKRCONbits_t CLKRCONbits __attribute__((address(0x39A)));
-# 6062 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 6062 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char MDCON __attribute__((address(0x39C)));
 
 __asm("MDCON equ 039Ch");
@@ -2588,7 +2589,7 @@ typedef union {
     };
 } MDCONbits_t;
 extern volatile MDCONbits_t MDCONbits __attribute__((address(0x39C)));
-# 6113 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 6113 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char MDSRC __attribute__((address(0x39D)));
 
 __asm("MDSRC equ 039Dh");
@@ -2608,7 +2609,7 @@ typedef union {
     };
 } MDSRCbits_t;
 extern volatile MDSRCbits_t MDSRCbits __attribute__((address(0x39D)));
-# 6166 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 6166 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char MDCARL __attribute__((address(0x39E)));
 
 __asm("MDCARL equ 039Eh");
@@ -2630,7 +2631,7 @@ typedef union {
     };
 } MDCARLbits_t;
 extern volatile MDCARLbits_t MDCARLbits __attribute__((address(0x39E)));
-# 6231 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 6231 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char MDCARH __attribute__((address(0x39F)));
 
 __asm("MDCARH equ 039Fh");
@@ -2652,7 +2653,7 @@ typedef union {
     };
 } MDCARHbits_t;
 extern volatile MDCARHbits_t MDCARHbits __attribute__((address(0x39F)));
-# 6296 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 6296 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char TMR4 __attribute__((address(0x415)));
 
 __asm("TMR4 equ 0415h");
@@ -2664,7 +2665,7 @@ typedef union {
     };
 } TMR4bits_t;
 extern volatile TMR4bits_t TMR4bits __attribute__((address(0x415)));
-# 6316 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 6316 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char PR4 __attribute__((address(0x416)));
 
 __asm("PR4 equ 0416h");
@@ -2676,7 +2677,7 @@ typedef union {
     };
 } PR4bits_t;
 extern volatile PR4bits_t PR4bits __attribute__((address(0x416)));
-# 6336 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 6336 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char T4CON __attribute__((address(0x417)));
 
 __asm("T4CON equ 0417h");
@@ -2699,7 +2700,7 @@ typedef union {
     };
 } T4CONbits_t;
 extern volatile T4CONbits_t T4CONbits __attribute__((address(0x417)));
-# 6407 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 6407 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char TMR6 __attribute__((address(0x41C)));
 
 __asm("TMR6 equ 041Ch");
@@ -2711,7 +2712,7 @@ typedef union {
     };
 } TMR6bits_t;
 extern volatile TMR6bits_t TMR6bits __attribute__((address(0x41C)));
-# 6427 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 6427 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char PR6 __attribute__((address(0x41D)));
 
 __asm("PR6 equ 041Dh");
@@ -2723,7 +2724,7 @@ typedef union {
     };
 } PR6bits_t;
 extern volatile PR6bits_t PR6bits __attribute__((address(0x41D)));
-# 6447 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 6447 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char T6CON __attribute__((address(0x41E)));
 
 __asm("T6CON equ 041Eh");
@@ -2746,7 +2747,7 @@ typedef union {
     };
 } T6CONbits_t;
 extern volatile T6CONbits_t T6CONbits __attribute__((address(0x41E)));
-# 6518 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 6518 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char STATUS_SHAD __attribute__((address(0xFE4)));
 
 __asm("STATUS_SHAD equ 0FE4h");
@@ -2760,7 +2761,7 @@ typedef union {
     };
 } STATUS_SHADbits_t;
 extern volatile STATUS_SHADbits_t STATUS_SHADbits __attribute__((address(0xFE4)));
-# 6550 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 6550 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char WREG_SHAD __attribute__((address(0xFE5)));
 
 __asm("WREG_SHAD equ 0FE5h");
@@ -2772,7 +2773,7 @@ typedef union {
     };
 } WREG_SHADbits_t;
 extern volatile WREG_SHADbits_t WREG_SHADbits __attribute__((address(0xFE5)));
-# 6570 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 6570 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char BSR_SHAD __attribute__((address(0xFE6)));
 
 __asm("BSR_SHAD equ 0FE6h");
@@ -2784,7 +2785,7 @@ typedef union {
     };
 } BSR_SHADbits_t;
 extern volatile BSR_SHADbits_t BSR_SHADbits __attribute__((address(0xFE6)));
-# 6590 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 6590 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char PCLATH_SHAD __attribute__((address(0xFE7)));
 
 __asm("PCLATH_SHAD equ 0FE7h");
@@ -2796,7 +2797,7 @@ typedef union {
     };
 } PCLATH_SHADbits_t;
 extern volatile PCLATH_SHADbits_t PCLATH_SHADbits __attribute__((address(0xFE7)));
-# 6610 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 6610 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char FSR0L_SHAD __attribute__((address(0xFE8)));
 
 __asm("FSR0L_SHAD equ 0FE8h");
@@ -2808,7 +2809,7 @@ typedef union {
     };
 } FSR0L_SHADbits_t;
 extern volatile FSR0L_SHADbits_t FSR0L_SHADbits __attribute__((address(0xFE8)));
-# 6630 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 6630 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char FSR0H_SHAD __attribute__((address(0xFE9)));
 
 __asm("FSR0H_SHAD equ 0FE9h");
@@ -2820,7 +2821,7 @@ typedef union {
     };
 } FSR0H_SHADbits_t;
 extern volatile FSR0H_SHADbits_t FSR0H_SHADbits __attribute__((address(0xFE9)));
-# 6650 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 6650 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char FSR1L_SHAD __attribute__((address(0xFEA)));
 
 __asm("FSR1L_SHAD equ 0FEAh");
@@ -2832,7 +2833,7 @@ typedef union {
     };
 } FSR1L_SHADbits_t;
 extern volatile FSR1L_SHADbits_t FSR1L_SHADbits __attribute__((address(0xFEA)));
-# 6670 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 6670 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char FSR1H_SHAD __attribute__((address(0xFEB)));
 
 __asm("FSR1H_SHAD equ 0FEBh");
@@ -2844,7 +2845,7 @@ typedef union {
     };
 } FSR1H_SHADbits_t;
 extern volatile FSR1H_SHADbits_t FSR1H_SHADbits __attribute__((address(0xFEB)));
-# 6690 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 6690 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char STKPTR __attribute__((address(0xFED)));
 
 __asm("STKPTR equ 0FEDh");
@@ -2856,7 +2857,7 @@ typedef union {
     };
 } STKPTRbits_t;
 extern volatile STKPTRbits_t STKPTRbits __attribute__((address(0xFED)));
-# 6710 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 6710 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char TOSL __attribute__((address(0xFEE)));
 
 __asm("TOSL equ 0FEEh");
@@ -2868,7 +2869,7 @@ typedef union {
     };
 } TOSLbits_t;
 extern volatile TOSLbits_t TOSLbits __attribute__((address(0xFEE)));
-# 6730 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 6730 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile unsigned char TOSH __attribute__((address(0xFEF)));
 
 __asm("TOSH equ 0FEFh");
@@ -2880,7 +2881,7 @@ typedef union {
     };
 } TOSHbits_t;
 extern volatile TOSHbits_t TOSHbits __attribute__((address(0xFEF)));
-# 6760 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
+# 6760 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include\\proc/pic16f1827.h" 3
 extern volatile __bit ABDEN __attribute__((address(0xCF8)));
 
 
@@ -4301,9 +4302,9 @@ extern volatile __bit nTO __attribute__((address(0x1C)));
 
 
 extern volatile __bit nWPUEN __attribute__((address(0x4AF)));
-# 376 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include/pic_chip_select.h" 2 3
-# 12 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include/pic.h" 2 3
-# 60 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include/pic.h" 3
+# 376 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include/pic_chip_select.h" 2 3
+# 12 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include/pic.h" 2 3
+# 60 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include/pic.h" 3
 __attribute__((__unsupported__("The " "FLASH_READ" " macro function is no longer supported. Please use the MPLAB X MCC."))) unsigned char __flash_read(unsigned short addr);
 
 __attribute__((__unsupported__("The " "FLASH_WRITE" " macro function is no longer supported. Please use the MPLAB X MCC."))) void __flash_write(unsigned short addr, unsigned short data);
@@ -4316,37 +4317,35 @@ __attribute__((__unsupported__("The " "FLASH_ERASE" " macro function is no longe
 # 114 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/eeprom_routines.h" 3
 extern void eeprom_write(unsigned char addr, unsigned char value);
 extern unsigned char eeprom_read(unsigned char addr);
-# 69 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include/pic.h" 2 3
-# 103 "D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include/pic.h" 3
+# 69 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include/pic.h" 2 3
+# 103 "C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\\pic\\include/pic.h" 3
 extern __bank0 unsigned char __resetbits;
 extern __bank0 __bit __powerdown;
 extern __bank0 __bit __timeout;
 # 29 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include/xc.h" 2 3
-# 3 "main.c" 2
-# 1 "./mcc_generated_files/mcc.h" 1
-# 50 "./mcc_generated_files/mcc.h"
+# 50 "./mcc_generated_files/mcc.h" 2
 # 1 "./mcc_generated_files/device_config.h" 1
 # 51 "./mcc_generated_files/mcc.h" 2
 # 1 "./mcc_generated_files/pin_manager.h" 1
-# 224 "./mcc_generated_files/pin_manager.h"
+# 234 "./mcc_generated_files/pin_manager.h"
 void PIN_MANAGER_Initialize (void);
-# 236 "./mcc_generated_files/pin_manager.h"
+# 246 "./mcc_generated_files/pin_manager.h"
 void PIN_MANAGER_IOC(void);
-# 249 "./mcc_generated_files/pin_manager.h"
+# 259 "./mcc_generated_files/pin_manager.h"
 void IOCBF0_ISR(void);
-# 272 "./mcc_generated_files/pin_manager.h"
+# 282 "./mcc_generated_files/pin_manager.h"
 void IOCBF0_SetInterruptHandler(void (* InterruptHandler)(void));
-# 296 "./mcc_generated_files/pin_manager.h"
+# 306 "./mcc_generated_files/pin_manager.h"
 extern void (*IOCBF0_InterruptHandler)(void);
-# 320 "./mcc_generated_files/pin_manager.h"
+# 330 "./mcc_generated_files/pin_manager.h"
 void IOCBF0_DefaultInterruptHandler(void);
-# 333 "./mcc_generated_files/pin_manager.h"
+# 343 "./mcc_generated_files/pin_manager.h"
 void IOCBF3_ISR(void);
-# 356 "./mcc_generated_files/pin_manager.h"
+# 366 "./mcc_generated_files/pin_manager.h"
 void IOCBF3_SetInterruptHandler(void (* InterruptHandler)(void));
-# 380 "./mcc_generated_files/pin_manager.h"
+# 390 "./mcc_generated_files/pin_manager.h"
 extern void (*IOCBF3_InterruptHandler)(void);
-# 404 "./mcc_generated_files/pin_manager.h"
+# 414 "./mcc_generated_files/pin_manager.h"
 void IOCBF3_DefaultInterruptHandler(void);
 # 52 "./mcc_generated_files/mcc.h" 2
 
@@ -4521,10 +4520,6 @@ typedef enum {
     SPI1_DEFAULT
 } spi1_modes_t;
 
-typedef void (*spi1InterruptHandler_t)(void);
-
-void (*MSSP1_InterruptHandler)(void);
-
 void SPI1_Initialize(void);
 _Bool SPI1_Open(spi1_modes_t spi1UniqueConfiguration);
 void SPI1_Close(void);
@@ -4534,8 +4529,6 @@ void SPI1_WriteBlock(void *block, size_t blockSize);
 void SPI1_ReadBlock(void *block, size_t blockSize);
 void SPI1_WriteByte(uint8_t byte);
 uint8_t SPI1_ReadByte(void);
-void SPI1_Isr(void);
-void SPI1_SetInterruptHandler(spi1InterruptHandler_t handler);
 # 57 "./mcc_generated_files/mcc.h" 2
 # 1 "./mcc_generated_files/tmr1.h" 1
 # 100 "./mcc_generated_files/tmr1.h"
@@ -4709,6 +4702,33 @@ void SYSTEM_Initialize(void);
 void OSCILLATOR_Initialize(void);
 # 105 "./mcc_generated_files/mcc.h"
 void WDT_Initialize(void);
+# 2 "main.c" 2
+# 1 "./elevador.h" 1
+# 20 "./elevador.h"
+typedef struct
+{
+    uint8_t origem;
+    uint8_t destino;
+    uint8_t andar_atual;
+    uint8_t estado_motor;
+    uint8_t andares_pendentes;
+
+    uint16_t posicao_mm;
+    uint16_t velocidade;
+    uint16_t temperatura;
+
+} EstadoElevador_t;
+# 3 "main.c" 2
+# 1 "./tempo.h" 1
+
+
+
+
+
+
+void Tempo_Initialize(void);
+uint32_t Tempo_Millis(void);
+uint32_t Tempo_Decorrido(uint32_t instanteInicial);
 # 4 "main.c" 2
 # 1 "./motor.h" 1
 # 12 "./motor.h"
@@ -4716,57 +4736,196 @@ void Motor_SetDirecao(uint8_t sentido);
 void Motor_SetDuty(uint16_t duty);
 void Motor_Parar(void);
 # 5 "main.c" 2
+# 1 "./sensores.h" 1
 
-volatile uint8_t cmp1_teste = 0;
-volatile uint8_t cmp2_teste = 0;
 
-volatile uint8_t s1_teste = 0;
-volatile uint8_t s2_teste = 0;
 
-volatile uint8_t andar_teste = 255;
+
+
+
+void Sensores_Initialize(void);
+
+
+void Sensores_Processar(void);
+
+
+uint8_t Sensores_ObterAndar(void);
+
+
+uint16_t Sensores_ObterPosicao(void);
+
+
+uint16_t Sensores_ObterVelocidade(void);
+# 6 "main.c" 2
+# 1 "./controle.h" 1
+
+
+
+
+
+
+
+typedef enum
+{
+    CONTROLE_OK = 0,
+    CONTROLE_FILA_CHEIA,
+    CONTROLE_ANDAR_INVALIDO,
+    CONTROLE_ANDARES_IGUAIS
+} Controle_Resultado_t;
+
+
+void Controle_Initialize(void);
+
+
+void Controle_Processar(void);
+
+
+Controle_Resultado_t Controle_AdicionarSolicitacao(
+    uint8_t origem,
+    uint8_t destino
+);
+
+
+void Controle_ObterEstado(EstadoElevador_t *estado);
+# 7 "main.c" 2
+# 1 "./temperatura.h" 1
+
+
+
+
+
+
+void Temperatura_Initialize(void);
+
+
+void Temperatura_Processar(void);
+
+
+uint16_t Temperatura_ObterValor(void);
+# 8 "main.c" 2
+# 1 "./display.h" 1
+
+
+
+
+
+
+void Display_Initialize(void);
+
+
+void Display_Processar(const EstadoElevador_t *estado);
+# 9 "main.c" 2
+# 1 "./comunicacao.h" 1
+
+
+
+
+
+
+
+void COM_Inicializar(void);
+void COM_AtualizarRX(void);
+_Bool COM_TemNovaSolicitacao(uint8_t *origem, uint8_t *destino);
+void COM_MontarTelemetria(const EstadoElevador_t *dados);
+void COM_ProcessarTX(void);
+# 10 "main.c" 2
+
+
+
+
+static EstadoElevador_t estado = {
+    255u,
+    0u,
+    255u,
+    0u,
+    0u,
+    0u,
+    0u,
+    65535u
+};
+
+static void AtualizarEstado(void)
+{
+    uint8_t andar = Sensores_ObterAndar();
+
+
+    if (andar < 4u)
+        estado.andar_atual = andar;
+
+    estado.posicao_mm = Sensores_ObterPosicao();
+    estado.velocidade = Sensores_ObterVelocidade();
+    estado.temperatura = Temperatura_ObterValor();
+
+
+    Controle_ObterEstado(&estado);
+}
+
+static void EnviarTelemetria(void)
+{
+
+    if (estado.andar_atual >= 4u ||
+        estado.temperatura == 65535u)
+        return;
+
+    COM_MontarTelemetria(&estado);
+}
 
 void main(void)
 {
-SYSTEM_Initialize();
-    Motor_SetDirecao(1u);
-    Motor_SetDuty(512);
+    uint32_t ultimoEnvio;
+    uint32_t tempoDecorrido;
+    uint8_t origem, destino;
+
+    SYSTEM_Initialize();
+    (INTCONbits.GIE = 0);
     Motor_Parar();
 
+    Tempo_Initialize();
+    COM_Inicializar();
+    Temperatura_Initialize();
+    Display_Initialize();
 
-    (INTCONbits.GIE = 1);
+
+    Sensores_Initialize();
+    Controle_Initialize();
+    Temperatura_Processar();
+    AtualizarEstado();
+    Display_Processar(&estado);
+
     (INTCONbits.PEIE = 1);
+    (INTCONbits.GIE = 1);
+    ultimoEnvio = Tempo_Millis();
 
-while (1)
-{
+    while (1)
+    {
 
+        Sensores_Processar();
+        Controle_Processar();
 
-        cmp1_teste = CMP1_GetOutputStatus();
-        cmp2_teste = CMP2_GetOutputStatus();
+        COM_AtualizarRX();
 
-
-        s1_teste = (PORTBbits.RB0 == 0);
-        s2_teste = (PORTBbits.RB3 == 0);
-
-
-        if (s1_teste)
+        if (COM_TemNovaSolicitacao(&origem, &destino))
         {
-            andar_teste = 0;
+            (void)Controle_AdicionarSolicitacao(origem, destino);
         }
-        else if (s2_teste)
+
+        AtualizarEstado();
+        Display_Processar(&estado);
+
+        tempoDecorrido = Tempo_Decorrido(ultimoEnvio);
+        if (tempoDecorrido >= 300UL)
         {
-            andar_teste = 1;
+            ultimoEnvio += 300UL;
+
+            if (tempoDecorrido >= 300UL)
+                ultimoEnvio = Tempo_Millis();
+
+            Temperatura_Processar();
+            estado.temperatura = Temperatura_ObterValor();
+            EnviarTelemetria();
         }
-        else if (cmp1_teste)
-        {
-            andar_teste = 2;
-        }
-        else if (cmp2_teste)
-        {
-            andar_teste = 3;
-        }
-        else
-        {
-            andar_teste = 255;
-        }
-}
+
+
+        COM_ProcessarTX();
+    }
 }

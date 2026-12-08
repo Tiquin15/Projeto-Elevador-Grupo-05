@@ -1,4 +1,4 @@
-<config configName="default" projectName="Elevador" configVersion="1.3" device="PIC16F1827" deviceLibraryClass="com.microchip.mcc.mcu8.Mcu8PeripheralLibrary" coreVersion="5.9.0">
+<config configName="default" projectName="Elevador" configVersion="1.3" device="PIC16F1827" deviceLibraryClass="com.microchip.mcc.mcu8.Mcu8PeripheralLibrary" coreVersion="5.9.2">
    <usedPackages class="java.util.ArrayList"/>
    <usedClasses class="java.util.TreeMap">
       <entry>
@@ -324,7 +324,7 @@
       </entry>
       <entry>
          <key class="com.microchip.mcc.core.tokenManager.RegisterKey" moduleName="ADC" registerAlias="ADCON1"/>
-         <value>32</value>
+         <value>35</value>
       </entry>
       <entry>
          <key class="com.microchip.mcc.core.tokenManager.RegisterKey" moduleName="ADC" registerAlias="ADRESH"/>
@@ -360,7 +360,7 @@
       </entry>
       <entry>
          <key class="com.microchip.mcc.core.tokenManager.SettingKey" moduleName="ADC" registerAlias="ADCON1" settingAlias="ADPREF"/>
-         <value>VDD</value>
+         <value>FVR</value>
       </entry>
       <entry>
          <key class="com.microchip.mcc.core.tokenManager.SettingKey" moduleName="ADC" registerAlias="ADI" settingAlias="enable"/>
@@ -388,7 +388,7 @@
       </entry>
       <entry>
          <key class="com.microchip.mcc.core.tokenManager.CustomKey" moduleName="CCP3" name="CCPPinName"/>
-         <value>disabled</value>
+         <value>enabled</value>
       </entry>
       <entry>
          <key class="com.microchip.mcc.core.tokenManager.CustomKey" moduleName="CCP3" name="CCPTMRS"/>
@@ -1756,7 +1756,7 @@
       </entry>
       <entry>
          <key class="com.microchip.mcc.core.tokenManager.CustomKey" moduleName="MSSP1" name="isInterruptDriven"/>
-         <value>true</value>
+         <value>false</value>
       </entry>
       <entry>
          <key class="com.microchip.mcc.core.tokenManager.CustomKey" moduleName="MSSP1" name="msspMode"/>
@@ -3496,11 +3496,11 @@
       </entry>
       <entry>
          <key class="com.microchip.mcc.core.tokenManager.RegisterKey" moduleName="Pin Module" registerAlias="TRISA"/>
-         <value>63</value>
+         <value>55</value>
       </entry>
       <entry>
          <key class="com.microchip.mcc.core.tokenManager.RegisterKey" moduleName="Pin Module" registerAlias="TRISB"/>
-         <value>205</value>
+         <value>207</value>
       </entry>
       <entry>
          <key class="com.microchip.mcc.core.tokenManager.RegisterKey" moduleName="Pin Module" registerAlias="WPUA"/>
@@ -3780,7 +3780,7 @@
       </entry>
       <entry>
          <key class="com.microchip.mcc.core.tokenManager.SettingKey" moduleName="Pin Module" registerAlias="TRISA" settingAlias="TRISA3"/>
-         <value>input</value>
+         <value>output</value>
       </entry>
       <entry>
          <key class="com.microchip.mcc.core.tokenManager.SettingKey" moduleName="Pin Module" registerAlias="TRISA" settingAlias="TRISA4"/>
@@ -3804,7 +3804,7 @@
       </entry>
       <entry>
          <key class="com.microchip.mcc.core.tokenManager.SettingKey" moduleName="Pin Module" registerAlias="TRISB" settingAlias="TRISB1"/>
-         <value>output</value>
+         <value>input</value>
       </entry>
       <entry>
          <key class="com.microchip.mcc.core.tokenManager.SettingKey" moduleName="Pin Module" registerAlias="TRISB" settingAlias="TRISB2"/>
@@ -4862,7 +4862,7 @@
       </entry>
       <entry>
          <file>mcc_generated_files\adc.c</file>
-         <hash>199ebda10e1328a7d70a89edae2f47669ed8462c4321845040df8f29fc7b2e24</hash>
+         <hash>c85c1aef6c449613d55a7e7f9ae966c4d5e3ad3c6d1650c7dc315ef839a314e8</hash>
       </entry>
       <entry>
          <file>mcc_generated_files\adc.h</file>
@@ -4918,7 +4918,7 @@
       </entry>
       <entry>
          <file>mcc_generated_files\mcc.c</file>
-         <hash>3e4d22375957968f01fe17b3ff121753cefc354d07e2311275dcffc92966fcd5</hash>
+         <hash>c7dac5e931c116d4be8add9028c5cb477762d435911e43f18d03bc48d798c2d1</hash>
       </entry>
       <entry>
          <file>mcc_generated_files\mcc.h</file>
@@ -4926,11 +4926,11 @@
       </entry>
       <entry>
          <file>mcc_generated_files\pin_manager.c</file>
-         <hash>aa8cb54566810b712fd050def793f039e00c924cb9f4786568b2da3e8fdb4fa5</hash>
+         <hash>a409000fdd7af30cd3f4c9cbe1482571d12624167ba6ccc75139ead05edbff9d</hash>
       </entry>
       <entry>
          <file>mcc_generated_files\pin_manager.h</file>
-         <hash>d72194981f0e84509061f8ae5fa9c29771b8cf56bd20687bf671a0a2d19d838a</hash>
+         <hash>d00063cc7b13735b64088d8e040d458a2734353ec046cda9c1cfff03c6c42633</hash>
       </entry>
       <entry>
          <file>mcc_generated_files\pwm3.c</file>
@@ -4942,11 +4942,11 @@
       </entry>
       <entry>
          <file>mcc_generated_files\spi1.c</file>
-         <hash>b633d8a2db3a57a050172d698a483a8d75ed283d8586d823910b9e2f4621248d</hash>
+         <hash>ec6cad52b24077a2431cac6df00edc953fe6dd3b648857a1195dbdd98846e2f9</hash>
       </entry>
       <entry>
          <file>mcc_generated_files\spi1.h</file>
-         <hash>ef154b069831af19b30408e5c60a9785f2587454dfc8d12c446e089a90d8d248</hash>
+         <hash>81849a04e9194693a953840c262df08841d6dff5e2982ecbbf5f55a67079edcd</hash>
       </entry>
       <entry>
          <file>mcc_generated_files\tmr0.c</file>

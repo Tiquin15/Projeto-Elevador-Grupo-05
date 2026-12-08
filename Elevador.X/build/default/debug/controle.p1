@@ -1,16 +1,16 @@
 Version 4.0 HI-TECH Software Intermediate Code
 "34 controle.c
 [; ;controle.c: 34: static Solicitacao_t fila[5u];
-[c E71 0 1 2 .. ]
-[n E71 . SOLICITACAO_LIVRE SOLICITACAO_AGUARDANDO SOLICITACAO_A_BORDO  ]
+[c E73 0 1 2 .. ]
+[n E73 . SOLICITACAO_LIVRE SOLICITACAO_AGUARDANDO SOLICITACAO_A_BORDO  ]
 "28
 [; ;controle.c: 28: {
-[s S2 `uc 1 `uc 1 `E71 1 ]
+[s S2 `uc 1 `uc 1 `E73 1 ]
 [n S2 . origem destino estado ]
 "47
 [; ;controle.c: 47: static Controle_Estado_t estadoControle = ESTADO_REPOUSO;
-[c E76 0 1 2 3 .. ]
-[n E76 . ESTADO_REPOUSO ESTADO_MOVIMENTO ESTADO_ESPERA_PARADA ESTADO_ESPERA_INVERSAO  ]
+[c E78 0 1 2 3 .. ]
+[n E78 . ESTADO_REPOUSO ESTADO_MOVIMENTO ESTADO_ESPERA_PARADA ESTADO_ESPERA_INVERSAO  ]
 "12 ./motor.h
 [; ;./motor.h: 12: void Motor_SetDirecao(uint8_t sentido);
 [v _Motor_SetDirecao `(v ~T0 @X0 0 ef1`uc ]
@@ -31,11 +31,15 @@ Version 4.0 HI-TECH Software Intermediate Code
 [v _Sensores_ObterPosicao `(us ~T0 @X0 0 ef ]
 "413 controle.c
 [; ;controle.c: 413: Controle_Resultado_t Controle_AdicionarSolicitacao(
-[c E36 0 1 2 3 .. ]
-[n E36 . CONTROLE_OK CONTROLE_FILA_CHEIA CONTROLE_ANDAR_INVALIDO CONTROLE_ANDARES_IGUAIS  ]
+[c E46 0 1 2 3 .. ]
+[n E46 . CONTROLE_OK CONTROLE_FILA_CHEIA CONTROLE_ANDAR_INVALIDO CONTROLE_ANDARES_IGUAIS  ]
 "9 ./tempo.h
 [; ;./tempo.h: 9: uint32_t Tempo_Decorrido(uint32_t instanteInicial);
 [v _Tempo_Decorrido `(ul ~T0 @X0 0 ef1`ul ]
+"21 ./elevador.h
+[; ;./elevador.h: 21: {
+[s S1 `uc 1 `uc 1 `uc 1 `uc 1 `uc 1 `us 1 `us 1 `us 1 ]
+[n S1 . origem destino andar_atual estado_motor andares_pendentes posicao_mm velocidade temperatura ]
 "34 controle.c
 [; ;controle.c: 34: static Solicitacao_t fila[5u];
 [v _fila `S2 ~T0 @X0 -> 5 `i s ]
@@ -83,9 +87,9 @@ Version 4.0 HI-TECH Software Intermediate Code
 ]
 "47
 [; ;controle.c: 47: static Controle_Estado_t estadoControle = ESTADO_REPOUSO;
-[v _estadoControle `E76 ~T0 @X0 1 s ]
+[v _estadoControle `E78 ~T0 @X0 1 s ]
 [i _estadoControle
-. `E76 0
+. `E78 0
 ]
 "49
 [; ;controle.c: 49: static uint32_t instanteChegada = 0;
@@ -159,7 +163,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 {
 "73
 [; ;controle.c: 73:         if (fila[i].estado == SOLICITACAO_AGUARDANDO)
-[e $ ! == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E71 1 `ui 10  ]
+[e $ ! == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E73 1 `ui 10  ]
 "74
 [; ;controle.c: 74:             return i;
 [e ) _i ]
@@ -208,7 +212,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 {
 "94
 [; ;controle.c: 94:         if ((fila[i].estado == SOLICITACAO_A_BORDO) &&
-[e $ ! && == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E71 2 `ui == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 1 `i -> _andar `i 15  ]
+[e $ ! && == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E73 2 `ui == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 1 `i -> _andar `i 15  ]
 "96
 [; ;controle.c: 96:         {
 {
@@ -320,7 +324,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e = _instanteInversao ( _Tempo_Millis ..  ]
 "136
 [; ;controle.c: 136:     estadoControle = ESTADO_ESPERA_INVERSAO;
-[e = _estadoControle . `E76 3 ]
+[e = _estadoControle . `E78 3 ]
 "137
 [; ;controle.c: 137: }
 [e :UE 21 ]
@@ -360,7 +364,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 {
 "152
 [; ;controle.c: 152:         if (fila[i].estado == SOLICITACAO_A_BORDO)
-[e $ ! == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E71 2 `ui 26  ]
+[e $ ! == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E73 2 `ui 26  ]
 "153
 [; ;controle.c: 153:         {
 {
@@ -419,7 +423,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 "173
 [; ;controle.c: 173:         else if (fila[i].estado == SOLICITACAO_AGUARDANDO)
 [e :U 26 ]
-[e $ ! == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E71 1 `ui 33  ]
+[e $ ! == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E73 1 `ui 33  ]
 "174
 [; ;controle.c: 174:         {
 {
@@ -561,13 +565,13 @@ Version 4.0 HI-TECH Software Intermediate Code
 {
 "224
 [; ;controle.c: 224:         if ((fila[i].estado == SOLICITACAO_A_BORDO) &&
-[e $ ! && == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E71 2 `ui == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 1 `i -> _andar `i 48  ]
+[e $ ! && == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E73 2 `ui == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 1 `i -> _andar `i 48  ]
 "226
 [; ;controle.c: 226:         {
 {
 "227
 [; ;controle.c: 227:             fila[i].estado = SOLICITACAO_LIVRE;
-[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 . `E71 0 ]
+[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 . `E73 0 ]
 "229
 [; ;controle.c: 229:             fila[i].origem = 255u;
 [e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 0 -> -> 255 `ui `uc ]
@@ -603,7 +607,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e = _i _indiceColetaInicial ]
 "242
 [; ;controle.c: 242:         if ((fila[i].estado == SOLICITACAO_AGUARDANDO) &&
-[e $ ! && == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E71 1 `ui == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 0 `i -> _andar `i 51  ]
+[e $ ! && == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E73 1 `ui == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 0 `i -> _andar `i 51  ]
 "244
 [; ;controle.c: 244:         {
 {
@@ -612,7 +616,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e = _sentidoSolicitacao ( _Controle_ObterSentidoSolicitacao (1 _i ]
 "248
 [; ;controle.c: 248:             fila[i].estado = SOLICITACAO_A_BORDO;
-[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 . `E71 2 ]
+[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 . `E73 2 ]
 "250
 [; ;controle.c: 250:             if (sentidoSolicitacao != sentidoAtual)
 [e $ ! != -> _sentidoSolicitacao `i -> _sentidoAtual `i 52  ]
@@ -658,13 +662,13 @@ Version 4.0 HI-TECH Software Intermediate Code
 {
 "265
 [; ;controle.c: 265:             if ((fila[i].estado == SOLICITACAO_AGUARDANDO) &&
-[e $ ! && && == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E71 1 `ui == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 0 `i -> _andar `i == -> ( _Controle_ObterSentidoSolicitacao (1 _i `i -> _sentidoAtual `i 57  ]
+[e $ ! && && == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E73 1 `ui == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 0 `i -> _andar `i == -> ( _Controle_ObterSentidoSolicitacao (1 _i `i -> _sentidoAtual `i 57  ]
 "268
 [; ;controle.c: 268:             {
 {
 "269
 [; ;controle.c: 269:                 fila[i].estado = SOLICITACAO_A_BORDO;
-[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 . `E71 2 ]
+[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 . `E73 2 ]
 "270
 [; ;controle.c: 270:             }
 }
@@ -723,7 +727,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e = _sentidoAtual -> -> 0 `ui `uc ]
 "291
 [; ;controle.c: 291:             estadoControle = ESTADO_REPOUSO;
-[e = _estadoControle . `E76 0 ]
+[e = _estadoControle . `E78 0 ]
 "293
 [; ;controle.c: 293:             return;
 [e $UE 58  ]
@@ -742,7 +746,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e ( _Controle_IniciarMovimento (1 -> -> 2 `ui `uc ]
 "299
 [; ;controle.c: 299:             estadoControle = ESTADO_MOVIMENTO;
-[e = _estadoControle . `E76 1 ]
+[e = _estadoControle . `E78 1 ]
 "300
 [; ;controle.c: 300:         }
 }
@@ -813,7 +817,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e ( _Controle_IniciarMovimento (1 _sentidoAtual ]
 "330
 [; ;controle.c: 330:     estadoControle = ESTADO_MOVIMENTO;
-[e = _estadoControle . `E76 1 ]
+[e = _estadoControle . `E78 1 ]
 "331
 [; ;controle.c: 331: }
 [e :UE 58 ]
@@ -914,7 +918,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e :U 72 ]
 "375
 [; ;controle.c: 375:     estadoControle = ESTADO_MOVIMENTO;
-[e = _estadoControle . `E76 1 ]
+[e = _estadoControle . `E78 1 ]
 "376
 [; ;controle.c: 376: }
 [e :UE 65 ]
@@ -948,7 +952,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 1 -> -> 255 `ui `uc ]
 "388
 [; ;controle.c: 388:         fila[i].estado = SOLICITACAO_LIVRE;
-[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 . `E71 0 ]
+[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 . `E73 0 ]
 "389
 [; ;controle.c: 389:     }
 }
@@ -985,7 +989,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e = _instanteInversao -> -> -> 0 `i `l `ul ]
 "406
 [; ;controle.c: 406:     estadoControle = ESTADO_REPOUSO;
-[e = _estadoControle . `E76 0 ]
+[e = _estadoControle . `E78 0 ]
 "408
 [; ;controle.c: 408:     Motor_Parar();
 [e ( _Motor_Parar ..  ]
@@ -995,7 +999,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 }
 "413
 [; ;controle.c: 413: Controle_Resultado_t Controle_AdicionarSolicitacao(
-[v _Controle_AdicionarSolicitacao `(E36 ~T0 @X0 1 ef2`uc`uc ]
+[v _Controle_AdicionarSolicitacao `(E46 ~T0 @X0 1 ef2`uc`uc ]
 "416
 [; ;controle.c: 416: {
 {
@@ -1017,7 +1021,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e $ ! || >= -> _origem `ui -> 4 `ui >= -> _destino `ui -> 4 `ui 78  ]
 "421
 [; ;controle.c: 421:         return CONTROLE_ANDAR_INVALIDO;
-[e ) . `E36 2 ]
+[e ) . `E46 2 ]
 [e $UE 77  ]
 [e :U 78 ]
 "423
@@ -1025,7 +1029,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e $ ! == -> _origem `i -> _destino `i 79  ]
 "424
 [; ;controle.c: 424:         return CONTROLE_ANDARES_IGUAIS;
-[e ) . `E36 3 ]
+[e ) . `E46 3 ]
 [e $UE 77  ]
 [e :U 79 ]
 "426
@@ -1033,7 +1037,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e $ ! >= -> _quantidadeSolicitacoes `ui -> 5 `ui 80  ]
 "427
 [; ;controle.c: 427:         return CONTROLE_FILA_CHEIA;
-[e ) . `E36 1 ]
+[e ) . `E46 1 ]
 [e $UE 77  ]
 [e :U 80 ]
 "429
@@ -1048,7 +1052,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 {
 "431
 [; ;controle.c: 431:         if (fila[i].estado == SOLICITACAO_LIVRE)
-[e $ ! == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E71 0 `ui 84  ]
+[e $ ! == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E73 0 `ui 84  ]
 "432
 [; ;controle.c: 432:         {
 {
@@ -1060,13 +1064,13 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 1 _destino ]
 "435
 [; ;controle.c: 435:             fila[i].estado = SOLICITACAO_AGUARDANDO;
-[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 . `E71 1 ]
+[e = . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 . `E73 1 ]
 "437
 [; ;controle.c: 437:             quantidadeSolicitacoes++;
 [e ++ _quantidadeSolicitacoes -> -> 1 `i `uc ]
 "439
 [; ;controle.c: 439:             return CONTROLE_OK;
-[e ) . `E36 0 ]
+[e ) . `E46 0 ]
 [e $UE 77  ]
 "440
 [; ;controle.c: 440:         }
@@ -1081,7 +1085,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 }
 "443
 [; ;controle.c: 443:     return CONTROLE_FILA_CHEIA;
-[e ) . `E36 1 ]
+[e ) . `E46 1 ]
 [e $UE 77  ]
 "444
 [; ;controle.c: 444: }
@@ -1196,7 +1200,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e = _instanteChegada ( _Tempo_Millis ..  ]
 "504
 [; ;controle.c: 504:                     estadoControle = ESTADO_ESPERA_PARADA;
-[e = _estadoControle . `E76 2 ]
+[e = _estadoControle . `E78 2 ]
 "505
 [; ;controle.c: 505:                 }
 }
@@ -1265,7 +1269,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e = _andarProcessado -> -> 255 `ui `uc ]
 "547
 [; ;controle.c: 547:                     estadoControle = ESTADO_MOVIMENTO;
-[e = _estadoControle . `E76 1 ]
+[e = _estadoControle . `E78 1 ]
 "548
 [; ;controle.c: 548:                 }
 }
@@ -1307,7 +1311,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e = _andarProcessado -> -> 255 `ui `uc ]
 "566
 [; ;controle.c: 566:                 estadoControle = ESTADO_MOVIMENTO;
-[e = _estadoControle . `E76 1 ]
+[e = _estadoControle . `E78 1 ]
 "567
 [; ;controle.c: 567:             }
 }
@@ -1326,7 +1330,7 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e = _sentidoAtual -> -> 0 `ui `uc ]
 "577
 [; ;controle.c: 577:             estadoControle = ESTADO_REPOUSO;
-[e = _estadoControle . `E76 0 ]
+[e = _estadoControle . `E78 0 ]
 "579
 [; ;controle.c: 579:             break;
 [e $U 86  ]
@@ -1335,13 +1339,92 @@ Version 4.0 HI-TECH Software Intermediate Code
 }
 [e $U 86  ]
 [e :U 87 ]
-[e [\ -> _estadoControle `ui , $ -> . `E76 0 `ui 88
- , $ -> . `E76 1 `ui 90
- , $ -> . `E76 2 `ui 100
- , $ -> . `E76 3 `ui 104
+[e [\ -> _estadoControle `ui , $ -> . `E78 0 `ui 88
+ , $ -> . `E78 1 `ui 90
+ , $ -> . `E78 2 `ui 100
+ , $ -> . `E78 3 `ui 104
  106 ]
 [e :U 86 ]
 "581
 [; ;controle.c: 581: }
 [e :UE 85 ]
+}
+"583
+[; ;controle.c: 583: void Controle_ObterEstado(EstadoElevador_t *estado)
+[v _Controle_ObterEstado `(v ~T0 @X0 1 ef1`*S1 ]
+"584
+[; ;controle.c: 584: {
+{
+[e :U _Controle_ObterEstado ]
+"583
+[; ;controle.c: 583: void Controle_ObterEstado(EstadoElevador_t *estado)
+[v _estado `*S1 ~T0 @X0 1 r1 ]
+"584
+[; ;controle.c: 584: {
+[f ]
+"585
+[; ;controle.c: 585:     uint8_t i, mascara = 0;
+[v _i `uc ~T0 @X0 1 a ]
+[v _mascara `uc ~T0 @X0 1 a ]
+[e = _mascara -> -> 0 `i `uc ]
+"587
+[; ;controle.c: 587:     estado->origem = 255u;
+[e = . *U _estado 0 -> -> 255 `ui `uc ]
+"588
+[; ;controle.c: 588:     estado->destino = andarAlvo;
+[e = . *U _estado 1 _andarAlvo ]
+"589
+[; ;controle.c: 589:     estado->estado_motor = sentidoAtual;
+[e = . *U _estado 3 _sentidoAtual ]
+"591
+[; ;controle.c: 591:     for (i = 0; i < 5u; i++)
+{
+[e = _i -> -> 0 `i `uc ]
+[e $ < -> _i `ui -> 5 `ui 108  ]
+[e $U 109  ]
+[e :U 108 ]
+"592
+[; ;controle.c: 592:     {
+{
+"593
+[; ;controle.c: 593:         if (fila[i].estado == SOLICITACAO_A_BORDO)
+[e $ ! == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E73 2 `ui 111  ]
+"594
+[; ;controle.c: 594:         {
+{
+"595
+[; ;controle.c: 595:             estado->origem = fila[i].origem;
+[e = . *U _estado 0 . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 0 ]
+"596
+[; ;controle.c: 596:             mascara |= (uint8_t)(1u << fila[i].origem);
+[e =| _mascara -> -> << -> 1 `ui -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 0 `i `uc `uc ]
+"597
+[; ;controle.c: 597:             mascara |= (uint8_t)(1u << fila[i].destino);
+[e =| _mascara -> -> << -> 1 `ui -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 1 `i `uc `uc ]
+"598
+[; ;controle.c: 598:         }
+}
+[e $U 112  ]
+"599
+[; ;controle.c: 599:         else if (fila[i].estado == SOLICITACAO_AGUARDANDO)
+[e :U 111 ]
+[e $ ! == -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 2 `ui -> . `E73 1 `ui 113  ]
+"600
+[; ;controle.c: 600:             mascara |= (uint8_t)(1u << fila[i].destino);
+[e =| _mascara -> -> << -> 1 `ui -> . *U + &U _fila * -> _i `ux -> -> # *U &U _fila `ui `ux 1 `i `uc `uc ]
+[e :U 113 ]
+[e :U 112 ]
+"601
+[; ;controle.c: 601:     }
+}
+[e ++ _i -> -> 1 `i `uc ]
+[e $ < -> _i `ui -> 5 `ui 108  ]
+[e :U 109 ]
+}
+"602
+[; ;controle.c: 602:     estado->andares_pendentes = mascara;
+[e = . *U _estado 4 _mascara ]
+"603
+[; ;controle.c: 603: }
+[e :UE 107 ]
 }

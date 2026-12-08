@@ -15,7 +15,7 @@
     Generation Information :
         Product Revision  :  PIC10 / PIC12 / PIC16 / PIC18 MCUs - 1.81.8
         Device            :  PIC16F1827
-        Driver Version    :  2.0.0
+        Driver Version    :  1.0.0
     The generated drivers are tested against the following:
         Compiler          :  XC8 2.36 and above or later
         MPLAB             :  MPLAB X 6.00
@@ -48,7 +48,7 @@
 #include <xc.h>
 
 typedef struct { 
-    uint8_t con1;
+    uint8_t con1; 
     uint8_t stat;
     uint8_t add;
     uint8_t operation;
@@ -61,12 +61,10 @@ static const spi1_configuration_t spi1_configuration[] = {
 
 void SPI1_Initialize(void)
 {
-    // SPI setup
+    //SPI setup
     SSP1STAT = 0x40;
     SSP1CON1 = 0x01;
-    SSP1ADD  = 0x01;
-    PIE1bits.SSP1IE = 1;
-    SPI1_SetInterruptHandler(SPI1_Isr);
+    SSP1ADD = 0x01;
     TRISBbits.TRISB4 = 0;
     SSP1CON1bits.SSPEN = 0;
 }
@@ -78,7 +76,7 @@ bool SPI1_Open(spi1_modes_t spi1UniqueConfiguration)
         SSP1STAT = spi1_configuration[spi1UniqueConfiguration].stat;
         SSP1CON1 = spi1_configuration[spi1UniqueConfiguration].con1;
         SSP1CON2 = 0x00;
-        SSP1ADD = spi1_configuration[spi1UniqueConfiguration].add;
+        SSP1ADD  = spi1_configuration[spi1UniqueConfiguration].add;
         TRISBbits.TRISB4 = spi1_configuration[spi1UniqueConfiguration].operation;
         SSP1CON1bits.SSPEN = 1;
         return true;
@@ -138,19 +136,4 @@ void SPI1_WriteByte(uint8_t byte)
 uint8_t SPI1_ReadByte(void)
 {
     return SSP1BUF;
-}
-
-void SPI1_Isr(void)
-{
-    if(PIR1bits.SSP1IF == 1){
-        if(MSSP1_InterruptHandler){
-            MSSP1_InterruptHandler();
-        }
-        PIR1bits.SSP1IF= 0;
-    }
-}
-
-void SPI1_SetInterruptHandler(spi1InterruptHandler_t handler)
-{
-    MSSP1_InterruptHandler = handler;
 }

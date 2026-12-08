@@ -118,6 +118,22 @@ typedef uint16_t uint_fast16_t;
 typedef uint32_t uint_fast32_t;
 # 149 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdint.h" 2 3
 # 5 "./controle.h" 2
+# 1 "./elevador.h" 1
+# 20 "./elevador.h"
+typedef struct
+{
+    uint8_t origem;
+    uint8_t destino;
+    uint8_t andar_atual;
+    uint8_t estado_motor;
+    uint8_t andares_pendentes;
+
+    uint16_t posicao_mm;
+    uint16_t velocidade;
+    uint16_t temperatura;
+
+} EstadoElevador_t;
+# 6 "./controle.h" 2
 
 
 typedef enum
@@ -139,23 +155,11 @@ Controle_Resultado_t Controle_AdicionarSolicitacao(
     uint8_t origem,
     uint8_t destino
 );
+
+
+void Controle_ObterEstado(EstadoElevador_t *estado);
 # 3 "controle.c" 2
-# 1 "./elevador.h" 1
-# 20 "./elevador.h"
-typedef struct
-{
-    uint8_t origem;
-    uint8_t destino;
-    uint8_t andar_atual;
-    uint8_t estado_motor;
-    uint8_t andares_pendentes;
 
-    uint16_t posicao_mm;
-    uint16_t velocidade;
-    uint16_t temperatura;
-
-} EstadoElevador_t;
-# 4 "controle.c" 2
 # 1 "./motor.h" 1
 # 12 "./motor.h"
 void Motor_SetDirecao(uint8_t sentido);
@@ -760,4 +764,26 @@ void Controle_Processar(void)
 
             break;
     }
+}
+
+void Controle_ObterEstado(EstadoElevador_t *estado)
+{
+    uint8_t i, mascara = 0;
+
+    estado->origem = 255u;
+    estado->destino = andarAlvo;
+    estado->estado_motor = sentidoAtual;
+
+    for (i = 0; i < 5u; i++)
+    {
+        if (fila[i].estado == SOLICITACAO_A_BORDO)
+        {
+            estado->origem = fila[i].origem;
+            mascara |= (uint8_t)(1u << fila[i].origem);
+            mascara |= (uint8_t)(1u << fila[i].destino);
+        }
+        else if (fila[i].estado == SOLICITACAO_AGUARDANDO)
+            mascara |= (uint8_t)(1u << fila[i].destino);
+    }
+    estado->andares_pendentes = mascara;
 }

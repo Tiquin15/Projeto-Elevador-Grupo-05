@@ -3,45 +3,72 @@
 [d edition pro ]
 [d chip 16F1827 ]
 [d frameptr 6 ]
-"74 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+"72 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
 [e E358 . `uc
 SPI1_DEFAULT 0
 ]
-"85 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
+"85 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
 [e E2495 . `uc
 TEMP 2
 channel_Temp 29
 channel_DAC 30
 channel_FVR 31
 ]
-"34 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\controle.c
-[e E71 . `uc
+"87 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\main.c
+[e E2979 . `uc
+CONTROLE_OK 0
+CONTROLE_FILA_CHEIA 1
+CONTROLE_ANDAR_INVALIDO 2
+CONTROLE_ANDARES_IGUAIS 3
+]
+"34 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\controle.c
+[e E73 . `uc
 SOLICITACAO_LIVRE 0
 SOLICITACAO_AGUARDANDO 1
 SOLICITACAO_A_BORDO 2
 ]
 "47
-[e E76 . `uc
+[e E78 . `uc
 ESTADO_REPOUSO 0
 ESTADO_MOVIMENTO 1
 ESTADO_ESPERA_PARADA 2
 ESTADO_ESPERA_INVERSAO 3
 ]
 "413
-[e E36 . `uc
+[e E46 . `uc
 CONTROLE_OK 0
 CONTROLE_FILA_CHEIA 1
 CONTROLE_ANDAR_INVALIDO 2
 CONTROLE_ANDARES_IGUAIS 3
 ]
+"19 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\temperatura.c
+[e E2911 . `uc
+TEMP 2
+channel_Temp 29
+channel_DAC 30
+channel_FVR 31
+]
+"29 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\comunicacao.c
+[e E2975 . `uc
+RX_ESPERANDO_CIFRAO 0
+RX_LENDO_ORIGEM 1
+RX_LENDO_DESTINO 2
+RX_ESPERANDO_CR 3
+]
 "5 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\__lldiv.c
 [v ___lldiv __lldiv `(ul  1 e 4 0 ]
 "5 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
 [v ___aldiv __aldiv `(l  1 e 4 0 ]
+"5 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+[v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
+"5 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
 "10 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcadd.c
 [v ___fladd __fladd `(d  1 e 4 0 ]
 "15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul16.c
 [v ___wmul __wmul `(ui  1 e 2 0 ]
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
+[v ___lmul __lmul `(ul  1 e 4 0 ]
 "4 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul8.c
 [v ___bmul __bmul `(uc  1 e 1 0 ]
 "4 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul8_16.c
@@ -50,7 +77,21 @@ CONTROLE_ANDARES_IGUAIS 3
 [v ___eecpymem __eecpymem `(v  1 e 1 0 ]
 "39
 [v ___memcpyee __memcpyee `(v  1 e 1 0 ]
-"54 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\controle.c
+"43 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\comunicacao.c
+[v _EnfileirarSolicitacao EnfileirarSolicitacao `(v  1 s 1 EnfileirarSolicitacao ]
+"56
+[v _COM_ProcessarByteRX COM_ProcessarByteRX `(v  1 s 1 COM_ProcessarByteRX ]
+"97
+[v _COM_Inicializar COM_Inicializar `(v  1 e 1 0 ]
+"104
+[v _COM_AtualizarRX COM_AtualizarRX `(v  1 e 1 0 ]
+"111
+[v _COM_TemNovaSolicitacao COM_TemNovaSolicitacao `(a  1 e 1 0 ]
+"124
+[v _COM_MontarTelemetria COM_MontarTelemetria `(v  1 e 1 0 ]
+"165
+[v _COM_ProcessarTX COM_ProcessarTX `(v  1 e 1 0 ]
+"54 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\controle.c
 [v _Controle_ObterSentidoSolicitacao Controle_ObterSentidoSolicitacao `(uc  1 s 1 Controle_ObterSentidoSolicitacao ]
 "67
 [v _Controle_LocalizarSolicitacaoAguardando Controle_LocalizarSolicitacaoAguardando `(uc  1 s 1 Controle_LocalizarSolicitacaoAguardando ]
@@ -68,24 +109,54 @@ CONTROLE_ANDARES_IGUAIS 3
 [v _Controle_PlanejarContinuidade Controle_PlanejarContinuidade `(v  1 s 1 Controle_PlanejarContinuidade ]
 "335
 [v _Controle_IniciarAtendimento Controle_IniciarAtendimento `(v  1 s 1 Controle_IniciarAtendimento ]
-"14 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
+"380
+[v _Controle_Initialize Controle_Initialize `(v  1 e 1 0 ]
+"413
+[v _Controle_AdicionarSolicitacao Controle_AdicionarSolicitacao `(E2979  1 e 1 0 ]
+"448
+[v _Controle_Processar Controle_Processar `(v  1 e 1 0 ]
+"583
+[v _Controle_ObterEstado Controle_ObterEstado `(v  1 e 1 0 ]
+"27 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\display.c
+[v _MAX7219_Escrever MAX7219_Escrever `(v  1 s 1 MAX7219_Escrever ]
+"36
+[v _Display_Initialize Display_Initialize `(v  1 e 1 0 ]
+"60
+[v _Display_Processar Display_Processar `(v  1 e 1 0 ]
+"25 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\main.c
+[v _AtualizarEstado AtualizarEstado `(v  1 s 1 AtualizarEstado ]
+"41
+[v _EnviarTelemetria EnviarTelemetria `(v  1 s 1 EnviarTelemetria ]
+"51
 [v _main main `(v  1 e 1 0 ]
-"67 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
+"67 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
 [v _ADC_Initialize ADC_Initialize `(v  1 e 1 0 ]
-"58 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
+"85
+[v _ADC_SelectChannel ADC_SelectChannel `(v  1 e 1 0 ]
+"112
+[v _ADC_GetConversion ADC_GetConversion `(us  1 e 2 0 ]
+"58 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
 [v _CMP1_Initialize CMP1_Initialize `(v  1 e 1 0 ]
 "80
 [v _CMP1_GetOutputStatus CMP1_GetOutputStatus `(a  1 e 1 0 ]
 "85
 [v _CMP1_ISR CMP1_ISR `(v  1 e 1 0 ]
-"58 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
+"58 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
 [v _CMP2_Initialize CMP2_Initialize `(v  1 e 1 0 ]
 "80
 [v _CMP2_GetOutputStatus CMP2_GetOutputStatus `(a  1 e 1 0 ]
 "85
 [v _CMP2_ISR CMP2_ISR `(v  1 e 1 0 ]
-"83 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+"83 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
 [v _EUSART_Initialize EUSART_Initialize `(v  1 e 1 0 ]
+"121
+[v _EUSART_is_tx_ready EUSART_is_tx_ready `(a  1 e 1 0 ]
+"126
+[v _EUSART_is_rx_ready EUSART_is_rx_ready `(a  1 e 1 0 ]
+"140
+[v _EUSART_Read EUSART_Read `(uc  1 e 1 0 ]
+"162
+[v _EUSART_Write EUSART_Write `(v  1 e 1 0 ]
 "173
 [v _EUSART_Receive_ISR EUSART_Receive_ISR `(v  1 e 1 0 ]
 "197
@@ -104,17 +175,17 @@ CONTROLE_ANDARES_IGUAIS 3
 [v _EUSART_SetErrorHandler EUSART_SetErrorHandler `(v  1 e 1 0 ]
 "234
 [v _EUSART_SetRxInterruptHandler EUSART_SetRxInterruptHandler `(v  1 e 1 0 ]
-"58 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/fvr.c
+"58 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/fvr.c
 [v _FVR_Initialize FVR_Initialize `(v  1 e 1 0 ]
-"52 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/interrupt_manager.c
+"52 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/interrupt_manager.c
 [v _INTERRUPT_InterruptManager INTERRUPT_InterruptManager `II(v  1 e 1 0 ]
-"50 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+"50 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
 [v _SYSTEM_Initialize SYSTEM_Initialize `(v  1 e 1 0 ]
 "68
 [v _OSCILLATOR_Initialize OSCILLATOR_Initialize `(v  1 e 1 0 ]
 "78
 [v _WDT_Initialize WDT_Initialize `(v  1 e 1 0 ]
-"58 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+"58 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
 [v _PIN_MANAGER_Initialize PIN_MANAGER_Initialize `(v  1 e 1 0 ]
 "119
 [v _PIN_MANAGER_IOC PIN_MANAGER_IOC `(v  1 e 1 0 ]
@@ -130,19 +201,15 @@ CONTROLE_ANDARES_IGUAIS 3
 [v _IOCBF3_SetInterruptHandler IOCBF3_SetInterruptHandler `(v  1 e 1 0 ]
 "188
 [v _IOCBF3_DefaultInterruptHandler IOCBF3_DefaultInterruptHandler `(v  1 e 1 0 ]
-"64 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
+"64 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
 [v _PWM3_Initialize PWM3_Initialize `(v  1 e 1 0 ]
 "82
 [v _PWM3_LoadDutyValue PWM3_LoadDutyValue `(v  1 e 1 0 ]
-"62 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+"62 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
 [v _SPI1_Initialize SPI1_Initialize `(v  1 e 1 0 ]
-"94
+"92
 [v _SPI1_ExchangeByte SPI1_ExchangeByte `(uc  1 e 1 0 ]
-"143
-[v _SPI1_Isr SPI1_Isr `(v  1 e 1 0 ]
-"153
-[v _SPI1_SetInterruptHandler SPI1_SetInterruptHandler `(v  1 e 1 0 ]
-"64 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+"64 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
 [v _TMR0_Initialize TMR0_Initialize `(v  1 e 1 0 ]
 "108
 [v _TMR0_ISR TMR0_ISR `(v  1 e 1 0 ]
@@ -150,39 +217,444 @@ CONTROLE_ANDARES_IGUAIS 3
 [v _TMR0_SetInterruptHandler TMR0_SetInterruptHandler `(v  1 e 1 0 ]
 "129
 [v _TMR0_DefaultInterruptHandler TMR0_DefaultInterruptHandler `(v  1 e 1 0 ]
-"63 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
+"63 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
 [v _TMR1_Initialize TMR1_Initialize `(v  1 e 1 0 ]
 "113
 [v _TMR1_WriteTimer TMR1_WriteTimer `(v  1 e 1 0 ]
-"62 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr2.c
+"62 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr2.c
 [v _TMR2_Initialize TMR2_Initialize `(v  1 e 1 0 ]
-"12 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
+"12 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
 [v _Motor_SetDirecao Motor_SetDirecao `(v  1 e 1 0 ]
 "26
 [v _Motor_SetDuty Motor_SetDuty `(v  1 e 1 0 ]
 "36
 [v _Motor_Parar Motor_Parar `(v  1 e 1 0 ]
-"40 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
+"40 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
 [v _Sensores_S1_Interrupcao Sensores_S1_Interrupcao `(v  1 s 1 Sensores_S1_Interrupcao ]
 "46
 [v _Sensores_S2_Interrupcao Sensores_S2_Interrupcao `(v  1 s 1 Sensores_S2_Interrupcao ]
+"51
+[v _Sensores_Initialize Sensores_Initialize `(v  1 e 1 0 ]
 "73
 [v _Sensores_Processar Sensores_Processar `(v  1 e 1 0 ]
 "194
 [v _Sensores_ObterAndar Sensores_ObterAndar `(uc  1 e 1 0 ]
 "199
 [v _Sensores_ObterPosicao Sensores_ObterPosicao `(us  1 e 2 0 ]
-"9 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\tempo.c
+"204
+[v _Sensores_ObterVelocidade Sensores_ObterVelocidade `(us  1 e 2 0 ]
+"14 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\temperatura.c
+[v _Temperatura_Initialize Temperatura_Initialize `(v  1 e 1 0 ]
+"26
+[v _Temperatura_Processar Temperatura_Processar `(v  1 e 1 0 ]
+"53
+[v _Temperatura_ObterValor Temperatura_ObterValor `(us  1 e 2 0 ]
+"9 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\tempo.c
 [v _Tempo_Interrupcao Tempo_Interrupcao `(v  1 s 1 Tempo_Interrupcao ]
+"15
+[v _Tempo_Initialize Tempo_Initialize `(v  1 e 1 0 ]
 "23
 [v _Tempo_Millis Tempo_Millis `(ul  1 e 4 0 ]
 "35
 [v _Tempo_Decorrido Tempo_Decorrido `(ul  1 e 4 0 ]
-"65 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X/mcc_generated_files/spi1.h
-[v _MSSP1_InterruptHandler MSSP1_InterruptHandler `*.37(v  1 e 2 0 ]
-[s S1380 . 3 `uc 1 origem 1 0 `uc 1 destino 1 1 `E71 1 estado 1 2 ]
-"34 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\controle.c
-[v _fila fila `[5]S1380  1 s 15 fila ]
+[s S301 . 1 `uc 1 IOCIF 1 0 :1:0 
+`uc 1 INTF 1 0 :1:1 
+`uc 1 TMR0IF 1 0 :1:2 
+`uc 1 IOCIE 1 0 :1:3 
+`uc 1 INTE 1 0 :1:4 
+`uc 1 TMR0IE 1 0 :1:5 
+`uc 1 PEIE 1 0 :1:6 
+`uc 1 GIE 1 0 :1:7 
+]
+"358 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h
+[s S310 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 T0IF 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 T0IE 1 0 :1:5 
+]
+[u S315 . 1 `S301 1 . 1 0 `S310 1 . 1 0 ]
+[v _INTCONbits INTCONbits `VES315  1 e 1 @11 ]
+[s S1530 . 1 `uc 1 RA0 1 0 :1:0 
+`uc 1 RA1 1 0 :1:1 
+`uc 1 RA2 1 0 :1:2 
+`uc 1 RA3 1 0 :1:3 
+`uc 1 RA4 1 0 :1:4 
+`uc 1 RA5 1 0 :1:5 
+`uc 1 RA6 1 0 :1:6 
+`uc 1 RA7 1 0 :1:7 
+]
+"430
+[u S1539 . 1 `S1530 1 . 1 0 ]
+[v _PORTAbits PORTAbits `VES1539  1 e 1 @12 ]
+[s S1552 . 1 `uc 1 RB0 1 0 :1:0 
+`uc 1 RB1 1 0 :1:1 
+`uc 1 RB2 1 0 :1:2 
+`uc 1 RB3 1 0 :1:3 
+`uc 1 RB4 1 0 :1:4 
+`uc 1 RB5 1 0 :1:5 
+`uc 1 RB6 1 0 :1:6 
+`uc 1 RB7 1 0 :1:7 
+]
+"492
+[u S1561 . 1 `S1552 1 . 1 0 ]
+[v _PORTBbits PORTBbits `VES1561  1 e 1 @13 ]
+[s S83 . 1 `uc 1 TMR1IF 1 0 :1:0 
+`uc 1 TMR2IF 1 0 :1:1 
+`uc 1 CCP1IF 1 0 :1:2 
+`uc 1 SSP1IF 1 0 :1:3 
+`uc 1 TXIF 1 0 :1:4 
+`uc 1 RCIF 1 0 :1:5 
+`uc 1 ADIF 1 0 :1:6 
+`uc 1 TMR1GIF 1 0 :1:7 
+]
+"554
+[u S92 . 1 `S83 1 . 1 0 ]
+[v _PIR1bits PIR1bits `VES92  1 e 1 @17 ]
+[s S596 . 1 `uc 1 CCP2IF 1 0 :1:0 
+`uc 1 . 1 0 :2:1 
+`uc 1 BCL1IF 1 0 :1:3 
+`uc 1 EEIF 1 0 :1:4 
+`uc 1 C1IF 1 0 :1:5 
+`uc 1 C2IF 1 0 :1:6 
+`uc 1 OSFIF 1 0 :1:7 
+]
+"615
+[u S604 . 1 `S596 1 . 1 0 ]
+[v _PIR2bits PIR2bits `VES604  1 e 1 @18 ]
+"716
+[v _TMR0 TMR0 `VEuc  1 e 1 @21 ]
+"743
+[v _TMR1L TMR1L `VEuc  1 e 1 @22 ]
+"763
+[v _TMR1H TMR1H `VEuc  1 e 1 @23 ]
+"783
+[v _T1CON T1CON `VEuc  1 e 1 @24 ]
+"855
+[v _T1GCON T1GCON `VEuc  1 e 1 @25 ]
+"925
+[v _TMR2 TMR2 `VEuc  1 e 1 @26 ]
+"945
+[v _PR2 PR2 `VEuc  1 e 1 @27 ]
+"965
+[v _T2CON T2CON `VEuc  1 e 1 @28 ]
+"1136
+[v _TRISA TRISA `VEuc  1 e 1 @140 ]
+[s S1616 . 1 `uc 1 TRISA0 1 0 :1:0 
+`uc 1 TRISA1 1 0 :1:1 
+`uc 1 TRISA2 1 0 :1:2 
+`uc 1 TRISA3 1 0 :1:3 
+`uc 1 TRISA4 1 0 :1:4 
+`uc 1 TRISA5 1 0 :1:5 
+`uc 1 TRISA6 1 0 :1:6 
+`uc 1 TRISA7 1 0 :1:7 
+]
+"1153
+[u S1625 . 1 `S1616 1 . 1 0 ]
+[v _TRISAbits TRISAbits `VES1625  1 e 1 @140 ]
+"1198
+[v _TRISB TRISB `VEuc  1 e 1 @141 ]
+[s S413 . 1 `uc 1 TRISB0 1 0 :1:0 
+`uc 1 TRISB1 1 0 :1:1 
+`uc 1 TRISB2 1 0 :1:2 
+`uc 1 TRISB3 1 0 :1:3 
+`uc 1 TRISB4 1 0 :1:4 
+`uc 1 TRISB5 1 0 :1:5 
+`uc 1 TRISB6 1 0 :1:6 
+`uc 1 TRISB7 1 0 :1:7 
+]
+"1215
+[u S422 . 1 `S413 1 . 1 0 ]
+[v _TRISBbits TRISBbits `VES422  1 e 1 @141 ]
+[s S542 . 1 `uc 1 TMR1IE 1 0 :1:0 
+`uc 1 TMR2IE 1 0 :1:1 
+`uc 1 CCP1IE 1 0 :1:2 
+`uc 1 SSP1IE 1 0 :1:3 
+`uc 1 TXIE 1 0 :1:4 
+`uc 1 RCIE 1 0 :1:5 
+`uc 1 ADIE 1 0 :1:6 
+`uc 1 TMR1GIE 1 0 :1:7 
+]
+"1277
+[u S551 . 1 `S542 1 . 1 0 ]
+[v _PIE1bits PIE1bits `VES551  1 e 1 @145 ]
+[s S577 . 1 `uc 1 CCP2IE 1 0 :1:0 
+`uc 1 . 1 0 :2:1 
+`uc 1 BCL1IE 1 0 :1:3 
+`uc 1 EEIE 1 0 :1:4 
+`uc 1 C1IE 1 0 :1:5 
+`uc 1 C2IE 1 0 :1:6 
+`uc 1 OSFIE 1 0 :1:7 
+]
+"1338
+[u S585 . 1 `S577 1 . 1 0 ]
+[v _PIE2bits PIE2bits `VES585  1 e 1 @146 ]
+"1439
+[v _OPTION_REG OPTION_REG `VEuc  1 e 1 @149 ]
+[s S169 . 1 `uc 1 PS0 1 0 :1:0 
+`uc 1 PS1 1 0 :1:1 
+`uc 1 PS2 1 0 :1:2 
+`uc 1 PSA 1 0 :1:3 
+`uc 1 TMR0SE 1 0 :1:4 
+`uc 1 TMR0CS 1 0 :1:5 
+`uc 1 INTEDG 1 0 :1:6 
+`uc 1 nWPUEN 1 0 :1:7 
+]
+"1462
+[s S178 . 1 `uc 1 PS 1 0 :3:0 
+`uc 1 . 1 0 :1:3 
+`uc 1 T0SE 1 0 :1:4 
+`uc 1 T0CS 1 0 :1:5 
+]
+[u S183 . 1 `S169 1 . 1 0 `S178 1 . 1 0 ]
+[v _OPTION_REGbits OPTION_REGbits `VES183  1 e 1 @149 ]
+"1573
+[v _WDTCON WDTCON `VEuc  1 e 1 @151 ]
+"1632
+[v _OSCTUNE OSCTUNE `VEuc  1 e 1 @152 ]
+"1690
+[v _OSCCON OSCCON `VEuc  1 e 1 @153 ]
+"1831
+[v _ADRESL ADRESL `VEuc  1 e 1 @155 ]
+"1851
+[v _ADRESH ADRESH `VEuc  1 e 1 @156 ]
+"1871
+[v _ADCON0 ADCON0 `VEuc  1 e 1 @157 ]
+[s S662 . 1 `uc 1 ADON 1 0 :1:0 
+`uc 1 GO_nDONE 1 0 :1:1 
+`uc 1 CHS0 1 0 :1:2 
+`uc 1 CHS1 1 0 :1:3 
+`uc 1 CHS2 1 0 :1:4 
+`uc 1 CHS3 1 0 :1:5 
+`uc 1 CHS4 1 0 :1:6 
+]
+"1896
+[s S670 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 ADGO 1 0 :1:1 
+`uc 1 CHS 1 0 :5:2 
+]
+[s S674 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 GO 1 0 :1:1 
+]
+[u S677 . 1 `S662 1 . 1 0 `S670 1 . 1 0 `S674 1 . 1 0 ]
+[v _ADCON0bits ADCON0bits `VES677  1 e 1 @157 ]
+"1951
+[v _ADCON1 ADCON1 `VEuc  1 e 1 @158 ]
+"2023
+[v _LATA LATA `VEuc  1 e 1 @268 ]
+[s S1381 . 1 `uc 1 LATA0 1 0 :1:0 
+`uc 1 LATA1 1 0 :1:1 
+`uc 1 LATA2 1 0 :1:2 
+`uc 1 LATA3 1 0 :1:3 
+`uc 1 LATA4 1 0 :1:4 
+`uc 1 . 1 0 :1:5 
+`uc 1 LATA6 1 0 :1:6 
+`uc 1 LATA7 1 0 :1:7 
+]
+"2040
+[u S1390 . 1 `S1381 1 . 1 0 ]
+[v _LATAbits LATAbits `VES1390  1 e 1 @268 ]
+"2080
+[v _LATB LATB `VEuc  1 e 1 @269 ]
+[s S1685 . 1 `uc 1 LATB0 1 0 :1:0 
+`uc 1 LATB1 1 0 :1:1 
+`uc 1 LATB2 1 0 :1:2 
+`uc 1 LATB3 1 0 :1:3 
+`uc 1 LATB4 1 0 :1:4 
+`uc 1 LATB5 1 0 :1:5 
+`uc 1 LATB6 1 0 :1:6 
+`uc 1 LATB7 1 0 :1:7 
+]
+"2097
+[u S1694 . 1 `S1685 1 . 1 0 ]
+[v _LATBbits LATBbits `VES1694  1 e 1 @269 ]
+"2142
+[v _CM1CON0 CM1CON0 `VEuc  1 e 1 @273 ]
+"2199
+[v _CM1CON1 CM1CON1 `VEuc  1 e 1 @274 ]
+"2265
+[v _CM2CON0 CM2CON0 `VEuc  1 e 1 @275 ]
+"2322
+[v _CM2CON1 CM2CON1 `VEuc  1 e 1 @276 ]
+[s S1177 . 1 `uc 1 MC1OUT 1 0 :1:0 
+`uc 1 MC2OUT 1 0 :1:1 
+]
+"2399
+[u S1180 . 1 `S1177 1 . 1 0 ]
+[v _CMOUTbits CMOUTbits `VES1180  1 e 1 @277 ]
+"2414
+[v _BORCON BORCON `VEuc  1 e 1 @278 ]
+"2441
+[v _FVRCON FVRCON `VEuc  1 e 1 @279 ]
+"2763
+[v _APFCON0 APFCON0 `VEuc  1 e 1 @285 ]
+"2825
+[v _APFCON1 APFCON1 `VEuc  1 e 1 @286 ]
+"2845
+[v _ANSELA ANSELA `VEuc  1 e 1 @396 ]
+[s S1637 . 1 `uc 1 ANSA0 1 0 :1:0 
+`uc 1 ANSA1 1 0 :1:1 
+`uc 1 ANSA2 1 0 :1:2 
+`uc 1 ANSA3 1 0 :1:3 
+`uc 1 ANSA4 1 0 :1:4 
+]
+"2862
+[s S1643 . 1 `uc 1 ANSELA 1 0 :5:0 
+]
+[u S1645 . 1 `S1637 1 . 1 0 `S1643 1 . 1 0 ]
+[v _ANSELAbits ANSELAbits `VES1645  1 e 1 @396 ]
+"2897
+[v _ANSELB ANSELB `VEuc  1 e 1 @397 ]
+"3156
+[v _RCREG RCREG `VEuc  1 e 1 @409 ]
+"3176
+[v _TXREG TXREG `VEuc  1 e 1 @410 ]
+"3212
+[v _SPBRGL SPBRGL `VEuc  1 e 1 @411 ]
+"3262
+[v _SPBRGH SPBRGH `VEuc  1 e 1 @412 ]
+"3295
+[v _RCSTA RCSTA `VEuc  1 e 1 @413 ]
+[s S929 . 1 `uc 1 RX9D 1 0 :1:0 
+`uc 1 OERR 1 0 :1:1 
+`uc 1 FERR 1 0 :1:2 
+`uc 1 ADDEN 1 0 :1:3 
+`uc 1 CREN 1 0 :1:4 
+`uc 1 SREN 1 0 :1:5 
+`uc 1 RX9 1 0 :1:6 
+`uc 1 SPEN 1 0 :1:7 
+]
+"3312
+[u S938 . 1 `S929 1 . 1 0 ]
+[v _RCSTAbits RCSTAbits `VES938  1 e 1 @413 ]
+"3357
+[v _TXSTA TXSTA `VEuc  1 e 1 @414 ]
+[s S907 . 1 `uc 1 TX9D 1 0 :1:0 
+`uc 1 TRMT 1 0 :1:1 
+`uc 1 BRGH 1 0 :1:2 
+`uc 1 SENDB 1 0 :1:3 
+`uc 1 SYNC 1 0 :1:4 
+`uc 1 TXEN 1 0 :1:5 
+`uc 1 TX9 1 0 :1:6 
+`uc 1 CSRC 1 0 :1:7 
+]
+"3374
+[u S916 . 1 `S907 1 . 1 0 ]
+[v _TXSTAbits TXSTAbits `VES916  1 e 1 @414 ]
+"3419
+[v _BAUDCON BAUDCON `VEuc  1 e 1 @415 ]
+"3471
+[v _WPUA WPUA `VEuc  1 e 1 @524 ]
+"3500
+[v _WPUB WPUB `VEuc  1 e 1 @525 ]
+"3570
+[v _SSP1BUF SSP1BUF `VEuc  1 e 1 @529 ]
+"3608
+[v _SSP1ADD SSP1ADD `VEuc  1 e 1 @530 ]
+"3684
+[v _SSP1STAT SSP1STAT `VEuc  1 e 1 @532 ]
+"3806
+[v _SSP1CON1 SSP1CON1 `VEuc  1 e 1 @533 ]
+[s S434 . 1 `uc 1 SSPM0 1 0 :1:0 
+`uc 1 SSPM1 1 0 :1:1 
+`uc 1 SSPM2 1 0 :1:2 
+`uc 1 SSPM3 1 0 :1:3 
+`uc 1 CKP 1 0 :1:4 
+`uc 1 SSPEN 1 0 :1:5 
+`uc 1 SSPOV 1 0 :1:6 
+`uc 1 WCOL 1 0 :1:7 
+]
+"3835
+[s S443 . 1 `uc 1 SSPM 1 0 :4:0 
+]
+[u S445 . 1 `S434 1 . 1 0 `S443 1 . 1 0 ]
+[v _SSP1CON1bits SSP1CON1bits `VES445  1 e 1 @533 ]
+[s S1075 . 1 `uc 1 C1TSEL0 1 0 :1:0 
+`uc 1 C1TSEL1 1 0 :1:1 
+`uc 1 C2TSEL0 1 0 :1:2 
+`uc 1 C2TSEL1 1 0 :1:3 
+`uc 1 C3TSEL0 1 0 :1:4 
+`uc 1 C3TSEL1 1 0 :1:5 
+`uc 1 C4TSEL0 1 0 :1:6 
+`uc 1 C4TSEL1 1 0 :1:7 
+]
+"5489
+[s S1084 . 1 `uc 1 C1TSEL 1 0 :2:0 
+`uc 1 C2TSEL 1 0 :2:2 
+`uc 1 C3TSEL 1 0 :2:4 
+`uc 1 C4TSEL 1 0 :2:6 
+]
+[u S1089 . 1 `S1075 1 . 1 0 `S1084 1 . 1 0 ]
+[v _CCPTMRS0bits CCPTMRS0bits `VES1089  1 e 1 @670 ]
+"5561
+[v _CCPR3L CCPR3L `VEuc  1 e 1 @785 ]
+"5581
+[v _CCPR3H CCPR3H `VEuc  1 e 1 @786 ]
+"5601
+[v _CCP3CON CCP3CON `VEuc  1 e 1 @787 ]
+[s S255 . 1 `uc 1 IOCBP0 1 0 :1:0 
+`uc 1 IOCBP1 1 0 :1:1 
+`uc 1 IOCBP2 1 0 :1:2 
+`uc 1 IOCBP3 1 0 :1:3 
+`uc 1 IOCBP4 1 0 :1:4 
+`uc 1 IOCBP5 1 0 :1:5 
+`uc 1 IOCBP6 1 0 :1:6 
+`uc 1 IOCBP7 1 0 :1:7 
+]
+"5796
+[s S264 . 1 `uc 1 IOCBP 1 0 :8:0 
+]
+[u S266 . 1 `S255 1 . 1 0 `S264 1 . 1 0 ]
+[v _IOCBPbits IOCBPbits `VES266  1 e 1 @916 ]
+[s S229 . 1 `uc 1 IOCBN0 1 0 :1:0 
+`uc 1 IOCBN1 1 0 :1:1 
+`uc 1 IOCBN2 1 0 :1:2 
+`uc 1 IOCBN3 1 0 :1:3 
+`uc 1 IOCBN4 1 0 :1:4 
+`uc 1 IOCBN5 1 0 :1:5 
+`uc 1 IOCBN6 1 0 :1:6 
+`uc 1 IOCBN7 1 0 :1:7 
+]
+"5866
+[s S238 . 1 `uc 1 IOCBN 1 0 :8:0 
+]
+[u S240 . 1 `S229 1 . 1 0 `S238 1 . 1 0 ]
+[v _IOCBNbits IOCBNbits `VES240  1 e 1 @917 ]
+[s S203 . 1 `uc 1 IOCBF0 1 0 :1:0 
+`uc 1 IOCBF1 1 0 :1:1 
+`uc 1 IOCBF2 1 0 :1:2 
+`uc 1 IOCBF3 1 0 :1:3 
+`uc 1 IOCBF4 1 0 :1:4 
+`uc 1 IOCBF5 1 0 :1:5 
+`uc 1 IOCBF6 1 0 :1:6 
+`uc 1 IOCBF7 1 0 :1:7 
+]
+"5936
+[s S212 . 1 `uc 1 IOCBF 1 0 :8:0 
+]
+[u S214 . 1 `S203 1 . 1 0 `S212 1 . 1 0 ]
+[v _IOCBFbits IOCBFbits `VES214  1 e 1 @918 ]
+"12 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\comunicacao.c
+[v _quadro_tx quadro_tx `[22]uc  1 s 22 quadro_tx ]
+"13
+[v _indice_tx indice_tx `uc  1 s 1 indice_tx ]
+"29
+[v _estado_rx estado_rx `E2975  1 s 1 estado_rx ]
+"30
+[v _origem_temp origem_temp `uc  1 s 1 origem_temp ]
+"31
+[v _destino_temp destino_temp `uc  1 s 1 destino_temp ]
+[s S1753 . 2 `uc 1 origem 1 0 `uc 1 destino 1 1 ]
+"33
+[v _fila_solicitacoes fila_solicitacoes `[5]S1753  1 s 10 fila_solicitacoes ]
+"34
+[v _fila_head fila_head `VEuc  1 s 1 fila_head ]
+"35
+[v _fila_tail fila_tail `VEuc  1 s 1 fila_tail ]
+"36
+[v _fila_count fila_count `VEuc  1 s 1 fila_count ]
+[s S1421 . 3 `uc 1 origem 1 0 `uc 1 destino 1 1 `E73 1 estado 1 2 ]
+"34 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\controle.c
+[v _fila fila `[5]S1421  1 s 15 fila ]
 "36
 [v _quantidadeSolicitacoes quantidadeSolicitacoes `uc  1 s 1 quantidadeSolicitacoes ]
 "37
@@ -198,442 +670,36 @@ CONTROLE_ANDARES_IGUAIS 3
 "45
 [v _inverterAposParada inverterAposParada `uc  1 s 1 inverterAposParada ]
 "47
-[v _estadoControle estadoControle `E76  1 s 1 estadoControle ]
+[v _estadoControle estadoControle `E78  1 s 1 estadoControle ]
 "49
 [v _instanteChegada instanteChegada `ul  1 s 4 instanteChegada ]
 "50
 [v _instanteInversao instanteInversao `ul  1 s 4 instanteInversao ]
-[s S303 . 1 `uc 1 IOCIF 1 0 :1:0 
-`uc 1 INTF 1 0 :1:1 
-`uc 1 TMR0IF 1 0 :1:2 
-`uc 1 IOCIE 1 0 :1:3 
-`uc 1 INTE 1 0 :1:4 
-`uc 1 TMR0IE 1 0 :1:5 
-`uc 1 PEIE 1 0 :1:6 
-`uc 1 GIE 1 0 :1:7 
-]
-"358 D:/MPLAB/packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8\pic\include\proc/pic16f1827.h
-[s S312 . 1 `uc 1 . 1 0 :2:0 
-`uc 1 T0IF 1 0 :1:2 
-`uc 1 . 1 0 :2:3 
-`uc 1 T0IE 1 0 :1:5 
-]
-[u S317 . 1 `S303 1 . 1 0 `S312 1 . 1 0 ]
-[v _INTCONbits INTCONbits `VES317  1 e 1 @11 ]
-[s S1480 . 1 `uc 1 RA0 1 0 :1:0 
-`uc 1 RA1 1 0 :1:1 
-`uc 1 RA2 1 0 :1:2 
-`uc 1 RA3 1 0 :1:3 
-`uc 1 RA4 1 0 :1:4 
-`uc 1 RA5 1 0 :1:5 
-`uc 1 RA6 1 0 :1:6 
-`uc 1 RA7 1 0 :1:7 
-]
-"430
-[u S1489 . 1 `S1480 1 . 1 0 ]
-[v _PORTAbits PORTAbits `VES1489  1 e 1 @12 ]
-[s S1295 . 1 `uc 1 RB0 1 0 :1:0 
-`uc 1 RB1 1 0 :1:1 
-`uc 1 RB2 1 0 :1:2 
-`uc 1 RB3 1 0 :1:3 
-`uc 1 RB4 1 0 :1:4 
-`uc 1 RB5 1 0 :1:5 
-`uc 1 RB6 1 0 :1:6 
-`uc 1 RB7 1 0 :1:7 
-]
-"492
-[u S1304 . 1 `S1295 1 . 1 0 ]
-[v _PORTBbits PORTBbits `VES1304  1 e 1 @13 ]
-[s S85 . 1 `uc 1 TMR1IF 1 0 :1:0 
-`uc 1 TMR2IF 1 0 :1:1 
-`uc 1 CCP1IF 1 0 :1:2 
-`uc 1 SSP1IF 1 0 :1:3 
-`uc 1 TXIF 1 0 :1:4 
-`uc 1 RCIF 1 0 :1:5 
-`uc 1 ADIF 1 0 :1:6 
-`uc 1 TMR1GIF 1 0 :1:7 
-]
-"554
-[u S94 . 1 `S85 1 . 1 0 ]
-[v _PIR1bits PIR1bits `VES94  1 e 1 @17 ]
-[s S638 . 1 `uc 1 CCP2IF 1 0 :1:0 
-`uc 1 . 1 0 :2:1 
-`uc 1 BCL1IF 1 0 :1:3 
-`uc 1 EEIF 1 0 :1:4 
-`uc 1 C1IF 1 0 :1:5 
-`uc 1 C2IF 1 0 :1:6 
-`uc 1 OSFIF 1 0 :1:7 
-]
-"615
-[u S646 . 1 `S638 1 . 1 0 ]
-[v _PIR2bits PIR2bits `VES646  1 e 1 @18 ]
-"716
-[v _TMR0 TMR0 `VEuc  1 e 1 @21 ]
-"743
-[v _TMR1L TMR1L `VEuc  1 e 1 @22 ]
-"763
-[v _TMR1H TMR1H `VEuc  1 e 1 @23 ]
-"783
-[v _T1CON T1CON `VEuc  1 e 1 @24 ]
-[s S774 . 1 `uc 1 TMR1ON 1 0 :1:0 
-`uc 1 . 1 0 :1:1 
-`uc 1 nT1SYNC 1 0 :1:2 
-`uc 1 T1OSCEN 1 0 :1:3 
-`uc 1 T1CKPS0 1 0 :1:4 
-`uc 1 T1CKPS1 1 0 :1:5 
-`uc 1 TMR1CS0 1 0 :1:6 
-`uc 1 TMR1CS1 1 0 :1:7 
-]
-"805
-[s S783 . 1 `uc 1 . 1 0 :4:0 
-`uc 1 T1CKPS 1 0 :2:4 
-`uc 1 TMR1CS 1 0 :2:6 
-]
-[u S787 . 1 `S774 1 . 1 0 `S783 1 . 1 0 ]
-[v _T1CONbits T1CONbits `VES787  1 e 1 @24 ]
-"855
-[v _T1GCON T1GCON `VEuc  1 e 1 @25 ]
-[s S804 . 1 `uc 1 T1GSS0 1 0 :1:0 
-`uc 1 T1GSS1 1 0 :1:1 
-`uc 1 T1GVAL 1 0 :1:2 
-`uc 1 T1GGO 1 0 :1:3 
-`uc 1 T1GSPM 1 0 :1:4 
-`uc 1 T1GTM 1 0 :1:5 
-`uc 1 T1GPOL 1 0 :1:6 
-`uc 1 TMR1GE 1 0 :1:7 
-]
-"875
-[s S813 . 1 `uc 1 T1GSS 1 0 :2:0 
-]
-[u S815 . 1 `S804 1 . 1 0 `S813 1 . 1 0 ]
-[v _T1GCONbits T1GCONbits `VES815  1 e 1 @25 ]
-"925
-[v _TMR2 TMR2 `VEuc  1 e 1 @26 ]
-"945
-[v _PR2 PR2 `VEuc  1 e 1 @27 ]
-"965
-[v _T2CON T2CON `VEuc  1 e 1 @28 ]
-[s S107 . 1 `uc 1 T2CKPS0 1 0 :1:0 
-`uc 1 T2CKPS1 1 0 :1:1 
-`uc 1 TMR2ON 1 0 :1:2 
-`uc 1 T2OUTPS0 1 0 :1:3 
-`uc 1 T2OUTPS1 1 0 :1:4 
-`uc 1 T2OUTPS2 1 0 :1:5 
-`uc 1 T2OUTPS3 1 0 :1:6 
-]
-"986
-[s S115 . 1 `uc 1 T2CKPS 1 0 :2:0 
-`uc 1 . 1 0 :1:2 
-`uc 1 T2OUTPS 1 0 :4:3 
-]
-[u S119 . 1 `S107 1 . 1 0 `S115 1 . 1 0 ]
-[v _T2CONbits T2CONbits `VES119  1 e 1 @28 ]
-"1136
-[v _TRISA TRISA `VEuc  1 e 1 @140 ]
-"1198
-[v _TRISB TRISB `VEuc  1 e 1 @141 ]
-[s S447 . 1 `uc 1 TRISB0 1 0 :1:0 
-`uc 1 TRISB1 1 0 :1:1 
-`uc 1 TRISB2 1 0 :1:2 
-`uc 1 TRISB3 1 0 :1:3 
-`uc 1 TRISB4 1 0 :1:4 
-`uc 1 TRISB5 1 0 :1:5 
-`uc 1 TRISB6 1 0 :1:6 
-`uc 1 TRISB7 1 0 :1:7 
-]
-"1215
-[u S456 . 1 `S447 1 . 1 0 ]
-[v _TRISBbits TRISBbits `VES456  1 e 1 @141 ]
-[s S416 . 1 `uc 1 TMR1IE 1 0 :1:0 
-`uc 1 TMR2IE 1 0 :1:1 
-`uc 1 CCP1IE 1 0 :1:2 
-`uc 1 SSP1IE 1 0 :1:3 
-`uc 1 TXIE 1 0 :1:4 
-`uc 1 RCIE 1 0 :1:5 
-`uc 1 ADIE 1 0 :1:6 
-`uc 1 TMR1GIE 1 0 :1:7 
-]
-"1277
-[u S425 . 1 `S416 1 . 1 0 ]
-[v _PIE1bits PIE1bits `VES425  1 e 1 @145 ]
-[s S619 . 1 `uc 1 CCP2IE 1 0 :1:0 
-`uc 1 . 1 0 :2:1 
-`uc 1 BCL1IE 1 0 :1:3 
-`uc 1 EEIE 1 0 :1:4 
-`uc 1 C1IE 1 0 :1:5 
-`uc 1 C2IE 1 0 :1:6 
-`uc 1 OSFIE 1 0 :1:7 
-]
-"1338
-[u S627 . 1 `S619 1 . 1 0 ]
-[v _PIE2bits PIE2bits `VES627  1 e 1 @146 ]
-"1439
-[v _OPTION_REG OPTION_REG `VEuc  1 e 1 @149 ]
-[s S171 . 1 `uc 1 PS0 1 0 :1:0 
-`uc 1 PS1 1 0 :1:1 
-`uc 1 PS2 1 0 :1:2 
-`uc 1 PSA 1 0 :1:3 
-`uc 1 TMR0SE 1 0 :1:4 
-`uc 1 TMR0CS 1 0 :1:5 
-`uc 1 INTEDG 1 0 :1:6 
-`uc 1 nWPUEN 1 0 :1:7 
-]
-"1462
-[s S180 . 1 `uc 1 PS 1 0 :3:0 
-`uc 1 . 1 0 :1:3 
-`uc 1 T0SE 1 0 :1:4 
-`uc 1 T0CS 1 0 :1:5 
-]
-[u S185 . 1 `S171 1 . 1 0 `S180 1 . 1 0 ]
-[v _OPTION_REGbits OPTION_REGbits `VES185  1 e 1 @149 ]
-"1573
-[v _WDTCON WDTCON `VEuc  1 e 1 @151 ]
-"1632
-[v _OSCTUNE OSCTUNE `VEuc  1 e 1 @152 ]
-"1690
-[v _OSCCON OSCCON `VEuc  1 e 1 @153 ]
-"1831
-[v _ADRESL ADRESL `VEuc  1 e 1 @155 ]
-"1851
-[v _ADRESH ADRESH `VEuc  1 e 1 @156 ]
-"1871
-[v _ADCON0 ADCON0 `VEuc  1 e 1 @157 ]
-[s S697 . 1 `uc 1 ADON 1 0 :1:0 
-`uc 1 GO_nDONE 1 0 :1:1 
-`uc 1 CHS0 1 0 :1:2 
-`uc 1 CHS1 1 0 :1:3 
-`uc 1 CHS2 1 0 :1:4 
-`uc 1 CHS3 1 0 :1:5 
-`uc 1 CHS4 1 0 :1:6 
-]
-"1896
-[s S705 . 1 `uc 1 . 1 0 :1:0 
-`uc 1 ADGO 1 0 :1:1 
-`uc 1 CHS 1 0 :5:2 
-]
-[s S709 . 1 `uc 1 . 1 0 :1:0 
-`uc 1 GO 1 0 :1:1 
-]
-[u S712 . 1 `S697 1 . 1 0 `S705 1 . 1 0 `S709 1 . 1 0 ]
-[v _ADCON0bits ADCON0bits `VES712  1 e 1 @157 ]
-"1951
-[v _ADCON1 ADCON1 `VEuc  1 e 1 @158 ]
-"2023
-[v _LATA LATA `VEuc  1 e 1 @268 ]
-[s S1339 . 1 `uc 1 LATA0 1 0 :1:0 
-`uc 1 LATA1 1 0 :1:1 
-`uc 1 LATA2 1 0 :1:2 
-`uc 1 LATA3 1 0 :1:3 
-`uc 1 LATA4 1 0 :1:4 
-`uc 1 . 1 0 :1:5 
-`uc 1 LATA6 1 0 :1:6 
-`uc 1 LATA7 1 0 :1:7 
-]
-"2040
-[u S1348 . 1 `S1339 1 . 1 0 ]
-[v _LATAbits LATAbits `VES1348  1 e 1 @268 ]
-"2080
-[v _LATB LATB `VEuc  1 e 1 @269 ]
-"2142
-[v _CM1CON0 CM1CON0 `VEuc  1 e 1 @273 ]
-"2199
-[v _CM1CON1 CM1CON1 `VEuc  1 e 1 @274 ]
-"2265
-[v _CM2CON0 CM2CON0 `VEuc  1 e 1 @275 ]
-"2322
-[v _CM2CON1 CM2CON1 `VEuc  1 e 1 @276 ]
-[s S1212 . 1 `uc 1 MC1OUT 1 0 :1:0 
-`uc 1 MC2OUT 1 0 :1:1 
-]
-"2399
-[u S1215 . 1 `S1212 1 . 1 0 ]
-[v _CMOUTbits CMOUTbits `VES1215  1 e 1 @277 ]
-"2414
-[v _BORCON BORCON `VEuc  1 e 1 @278 ]
-"2441
-[v _FVRCON FVRCON `VEuc  1 e 1 @279 ]
-[s S1150 . 1 `uc 1 ADFVR0 1 0 :1:0 
-`uc 1 ADFVR1 1 0 :1:1 
-`uc 1 CDAFVR0 1 0 :1:2 
-`uc 1 CDAFVR1 1 0 :1:3 
-`uc 1 TSRNG 1 0 :1:4 
-`uc 1 TSEN 1 0 :1:5 
-`uc 1 FVRRDY 1 0 :1:6 
-`uc 1 FVREN 1 0 :1:7 
-]
-"2462
-[s S1159 . 1 `uc 1 ADFVR 1 0 :2:0 
-`uc 1 CDAFVR 1 0 :2:2 
-]
-[u S1162 . 1 `S1150 1 . 1 0 `S1159 1 . 1 0 ]
-[v _FVRCONbits FVRCONbits `VES1162  1 e 1 @279 ]
-"2763
-[v _APFCON0 APFCON0 `VEuc  1 e 1 @285 ]
-"2825
-[v _APFCON1 APFCON1 `VEuc  1 e 1 @286 ]
-"2845
-[v _ANSELA ANSELA `VEuc  1 e 1 @396 ]
-"2897
-[v _ANSELB ANSELB `VEuc  1 e 1 @397 ]
-"3156
-[v _RCREG RCREG `VEuc  1 e 1 @409 ]
-"3176
-[v _TXREG TXREG `VEuc  1 e 1 @410 ]
-"3212
-[v _SPBRGL SPBRGL `VEuc  1 e 1 @411 ]
-"3262
-[v _SPBRGH SPBRGH `VEuc  1 e 1 @412 ]
-"3295
-[v _RCSTA RCSTA `VEuc  1 e 1 @413 ]
-[s S964 . 1 `uc 1 RX9D 1 0 :1:0 
-`uc 1 OERR 1 0 :1:1 
-`uc 1 FERR 1 0 :1:2 
-`uc 1 ADDEN 1 0 :1:3 
-`uc 1 CREN 1 0 :1:4 
-`uc 1 SREN 1 0 :1:5 
-`uc 1 RX9 1 0 :1:6 
-`uc 1 SPEN 1 0 :1:7 
-]
-"3312
-[u S973 . 1 `S964 1 . 1 0 ]
-[v _RCSTAbits RCSTAbits `VES973  1 e 1 @413 ]
-"3357
-[v _TXSTA TXSTA `VEuc  1 e 1 @414 ]
-[s S942 . 1 `uc 1 TX9D 1 0 :1:0 
-`uc 1 TRMT 1 0 :1:1 
-`uc 1 BRGH 1 0 :1:2 
-`uc 1 SENDB 1 0 :1:3 
-`uc 1 SYNC 1 0 :1:4 
-`uc 1 TXEN 1 0 :1:5 
-`uc 1 TX9 1 0 :1:6 
-`uc 1 CSRC 1 0 :1:7 
-]
-"3374
-[u S951 . 1 `S942 1 . 1 0 ]
-[v _TXSTAbits TXSTAbits `VES951  1 e 1 @414 ]
-"3419
-[v _BAUDCON BAUDCON `VEuc  1 e 1 @415 ]
-"3471
-[v _WPUA WPUA `VEuc  1 e 1 @524 ]
-"3500
-[v _WPUB WPUB `VEuc  1 e 1 @525 ]
-"3570
-[v _SSP1BUF SSP1BUF `VEuc  1 e 1 @529 ]
-"3608
-[v _SSP1ADD SSP1ADD `VEuc  1 e 1 @530 ]
-"3684
-[v _SSP1STAT SSP1STAT `VEuc  1 e 1 @532 ]
-"3806
-[v _SSP1CON1 SSP1CON1 `VEuc  1 e 1 @533 ]
-[s S468 . 1 `uc 1 SSPM0 1 0 :1:0 
-`uc 1 SSPM1 1 0 :1:1 
-`uc 1 SSPM2 1 0 :1:2 
-`uc 1 SSPM3 1 0 :1:3 
-`uc 1 CKP 1 0 :1:4 
-`uc 1 SSPEN 1 0 :1:5 
-`uc 1 SSPOV 1 0 :1:6 
-`uc 1 WCOL 1 0 :1:7 
-]
-"3835
-[s S477 . 1 `uc 1 SSPM 1 0 :4:0 
-]
-[u S479 . 1 `S468 1 . 1 0 `S477 1 . 1 0 ]
-[v _SSP1CON1bits SSP1CON1bits `VES479  1 e 1 @533 ]
-"4010
-[v _SSP1CON2 SSP1CON2 `VEuc  1 e 1 @534 ]
-[s S1110 . 1 `uc 1 C1TSEL0 1 0 :1:0 
-`uc 1 C1TSEL1 1 0 :1:1 
-`uc 1 C2TSEL0 1 0 :1:2 
-`uc 1 C2TSEL1 1 0 :1:3 
-`uc 1 C3TSEL0 1 0 :1:4 
-`uc 1 C3TSEL1 1 0 :1:5 
-`uc 1 C4TSEL0 1 0 :1:6 
-`uc 1 C4TSEL1 1 0 :1:7 
-]
-"5489
-[s S1119 . 1 `uc 1 C1TSEL 1 0 :2:0 
-`uc 1 C2TSEL 1 0 :2:2 
-`uc 1 C3TSEL 1 0 :2:4 
-`uc 1 C4TSEL 1 0 :2:6 
-]
-[u S1124 . 1 `S1110 1 . 1 0 `S1119 1 . 1 0 ]
-[v _CCPTMRS0bits CCPTMRS0bits `VES1124  1 e 1 @670 ]
-"5561
-[v _CCPR3L CCPR3L `VEuc  1 e 1 @785 ]
-"5581
-[v _CCPR3H CCPR3H `VEuc  1 e 1 @786 ]
-"5601
-[v _CCP3CON CCP3CON `VEuc  1 e 1 @787 ]
-[s S257 . 1 `uc 1 IOCBP0 1 0 :1:0 
-`uc 1 IOCBP1 1 0 :1:1 
-`uc 1 IOCBP2 1 0 :1:2 
-`uc 1 IOCBP3 1 0 :1:3 
-`uc 1 IOCBP4 1 0 :1:4 
-`uc 1 IOCBP5 1 0 :1:5 
-`uc 1 IOCBP6 1 0 :1:6 
-`uc 1 IOCBP7 1 0 :1:7 
-]
-"5796
-[s S266 . 1 `uc 1 IOCBP 1 0 :8:0 
-]
-[u S268 . 1 `S257 1 . 1 0 `S266 1 . 1 0 ]
-[v _IOCBPbits IOCBPbits `VES268  1 e 1 @916 ]
-[s S231 . 1 `uc 1 IOCBN0 1 0 :1:0 
-`uc 1 IOCBN1 1 0 :1:1 
-`uc 1 IOCBN2 1 0 :1:2 
-`uc 1 IOCBN3 1 0 :1:3 
-`uc 1 IOCBN4 1 0 :1:4 
-`uc 1 IOCBN5 1 0 :1:5 
-`uc 1 IOCBN6 1 0 :1:6 
-`uc 1 IOCBN7 1 0 :1:7 
-]
-"5866
-[s S240 . 1 `uc 1 IOCBN 1 0 :8:0 
-]
-[u S242 . 1 `S231 1 . 1 0 `S240 1 . 1 0 ]
-[v _IOCBNbits IOCBNbits `VES242  1 e 1 @917 ]
-[s S205 . 1 `uc 1 IOCBF0 1 0 :1:0 
-`uc 1 IOCBF1 1 0 :1:1 
-`uc 1 IOCBF2 1 0 :1:2 
-`uc 1 IOCBF3 1 0 :1:3 
-`uc 1 IOCBF4 1 0 :1:4 
-`uc 1 IOCBF5 1 0 :1:5 
-`uc 1 IOCBF6 1 0 :1:6 
-`uc 1 IOCBF7 1 0 :1:7 
-]
-"5936
-[s S214 . 1 `uc 1 IOCBF 1 0 :8:0 
-]
-[u S216 . 1 `S205 1 . 1 0 `S214 1 . 1 0 ]
-[v _IOCBFbits IOCBFbits `VES216  1 e 1 @918 ]
-"6 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
-[v _cmp1_teste cmp1_teste `VEuc  1 e 1 0 ]
-"7
-[v _cmp2_teste cmp2_teste `VEuc  1 e 1 0 ]
-"9
-[v _s1_teste s1_teste `VEuc  1 e 1 0 ]
-"10
-[v _s2_teste s2_teste `VEuc  1 e 1 0 ]
-"12
-[v _andar_teste andar_teste `VEuc  1 e 1 0 ]
-"63 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+"15 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\display.c
+[v _numeros numeros `DC[4][4]uc  1 s 16 numeros ]
+"24
+[v _quadroAnterior quadroAnterior `[8]uc  1 s 8 quadroAnterior ]
+[s S1224 . 11 `uc 1 origem 1 0 `uc 1 destino 1 1 `uc 1 andar_atual 1 2 `uc 1 estado_motor 1 3 `uc 1 andares_pendentes 1 4 `us 1 posicao_mm 2 5 `us 1 velocidade 2 7 `us 1 temperatura 2 9 ]
+"14 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\main.c
+[v _estado estado `S1224  1 s 11 estado ]
+"63 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
 [v _eusartRxHead eusartRxHead `VEuc  1 e 1 0 ]
 "64
 [v _eusartRxTail eusartRxTail `VEuc  1 e 1 0 ]
 "65
 [v _eusartRxBuffer eusartRxBuffer `VE[8]uc  1 e 8 0 ]
-[s S861 . 1 `uc 1 perr 1 0 :1:0 
+[s S826 . 1 `uc 1 perr 1 0 :1:0 
 `uc 1 ferr 1 0 :1:1 
 `uc 1 oerr 1 0 :1:2 
 `uc 1 reserved 1 0 :5:3 
 ]
 "66
-[u S866 . 1 `S861 1 . 1 0 `uc 1 status 1 0 ]
-[v _eusartRxStatusBuffer eusartRxStatusBuffer `VE[8]S866  1 e 8 0 ]
+[u S831 . 1 `S826 1 . 1 0 `uc 1 status 1 0 ]
+[v _eusartRxStatusBuffer eusartRxStatusBuffer `VE[8]S831  1 e 8 0 ]
 "67
 [v _eusartRxCount eusartRxCount `VEuc  1 e 1 0 ]
 "68
-[v _eusartRxLastError eusartRxLastError `VES866  1 e 1 0 ]
+[v _eusartRxLastError eusartRxLastError `VES831  1 e 1 0 ]
 "73
 [v _EUSART_RxDefaultInterruptHandler EUSART_RxDefaultInterruptHandler `*.37(v  1 e 2 0 ]
 "75
@@ -642,20 +708,17 @@ CONTROLE_ANDARES_IGUAIS 3
 [v _EUSART_OverrunErrorHandler EUSART_OverrunErrorHandler `*.37(v  1 e 2 0 ]
 "77
 [v _EUSART_ErrorHandler EUSART_ErrorHandler `*.37(v  1 e 2 0 ]
-"54 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+"54 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
 [v _IOCBF0_InterruptHandler IOCBF0_InterruptHandler `*.37(v  1 e 2 0 ]
 "55
 [v _IOCBF3_InterruptHandler IOCBF3_InterruptHandler `*.37(v  1 e 2 0 ]
-[s S408 . 4 `uc 1 con1 1 0 `uc 1 stat 1 1 `uc 1 add 1 2 `uc 1 operation 1 3 ]
-"58 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
-[v _spi1_configuration spi1_configuration `DC[1]S408  1 s 4 spi1_configuration ]
-"58 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+"58 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
 [v _timer0ReloadVal timer0ReloadVal `VEuc  1 e 1 0 ]
 "59
 [v _TMR0_InterruptHandler TMR0_InterruptHandler `*.37(v  1 e 2 0 ]
-"57 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
+"57 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
 [v _timer1ReloadVal timer1ReloadVal `VEus  1 e 2 0 ]
-"8 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
+"8 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
 [v _eventoS1 eventoS1 `VEuc  1 s 1 eventoS1 ]
 "9
 [v _eventoS2 eventoS2 `VEuc  1 s 1 eventoS2 ]
@@ -673,14 +736,126 @@ CONTROLE_ANDARES_IGUAIS 3
 [v _velocidadeAtual velocidadeAtual `us  1 s 2 velocidadeAtual ]
 "37
 [v _primeiroPulso primeiroPulso `uc  1 s 1 primeiroPulso ]
-"6 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\tempo.c
+"11 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\temperatura.c
+[v _temperaturaAtual temperaturaAtual `us  1 s 2 temperaturaAtual ]
+"6 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\tempo.c
 [v _contadorMillis contadorMillis `VEul  1 s 4 contadorMillis ]
-"14 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\main.c
+"51 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\main.c
 [v _main main `(v  1 e 1 0 ]
 {
-"58
+"54
+[v main@tempoDecorrido tempoDecorrido `ul  1 a 4 34 ]
+"53
+[v main@ultimoEnvio ultimoEnvio `ul  1 a 4 30 ]
+"55
+[v main@destino destino `uc  1 a 1 39 ]
+[v main@origem origem `uc  1 a 1 38 ]
+"109
 } 0
-"50 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+"15 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\tempo.c
+[v _Tempo_Initialize Tempo_Initialize `(v  1 e 1 0 ]
+{
+"20
+} 0
+"26 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\temperatura.c
+[v _Temperatura_Processar Temperatura_Processar `(v  1 e 1 0 ]
+{
+"29
+[v Temperatura_Processar@temperatura temperatura `us  1 a 2 15 ]
+"28
+[v Temperatura_Processar@leituraADC leituraADC `us  1 a 2 13 ]
+"50
+} 0
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
+[v ___lmul __lmul `(ul  1 e 4 0 ]
+{
+"17
+[v ___lmul@product product `ul  1 a 4 8 ]
+"15
+[v ___lmul@multiplier multiplier `ul  1 p 4 0 ]
+[v ___lmul@multiplicand multiplicand `ul  1 p 4 4 ]
+"129
+} 0
+"112 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
+[v _ADC_GetConversion ADC_GetConversion `(us  1 e 2 0 ]
+{
+[v ADC_GetConversion@channel channel `E2495  1 p 1 wreg ]
+[v ADC_GetConversion@channel channel `E2495  1 p 1 wreg ]
+"115
+[v ADC_GetConversion@channel channel `E2495  1 p 1 3 ]
+"133
+} 1
+"14 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\temperatura.c
+[v _Temperatura_Initialize Temperatura_Initialize `(v  1 e 1 0 ]
+{
+"23
+} 0
+"85 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
+[v _ADC_SelectChannel ADC_SelectChannel `(v  1 e 1 0 ]
+{
+[v ADC_SelectChannel@channel channel `E2495  1 p 1 wreg ]
+[v ADC_SelectChannel@channel channel `E2495  1 p 1 wreg ]
+"88
+[v ADC_SelectChannel@channel channel `E2495  1 p 1 1 ]
+"91
+} 1
+"51 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
+[v _Sensores_Initialize Sensores_Initialize `(v  1 e 1 0 ]
+{
+"71
+} 0
+"73
+[v _Sensores_Processar Sensores_Processar `(v  1 e 1 0 ]
+{
+"79
+[v Sensores_Processar@intervaloPulso intervaloPulso `ul  1 a 4 26 ]
+"78
+[v Sensores_Processar@instanteAtual instanteAtual `ul  1 a 4 22 ]
+"76
+[v Sensores_Processar@encoderAtual encoderAtual `uc  1 a 1 21 ]
+"75
+[v Sensores_Processar@s4 s4 `uc  1 a 1 20 ]
+[v Sensores_Processar@s3 s3 `uc  1 a 1 19 ]
+[v Sensores_Processar@s2 s2 `uc  1 a 1 18 ]
+[v Sensores_Processar@s1 s1 `uc  1 a 1 17 ]
+"192
+} 0
+"5 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\__lldiv.c
+[v ___lldiv __lldiv `(ul  1 e 4 0 ]
+{
+"10
+[v ___lldiv@quotient quotient `ul  1 a 4 8 ]
+"11
+[v ___lldiv@counter counter `uc  1 a 1 12 ]
+"5
+[v ___lldiv@divisor divisor `ul  1 p 4 0 ]
+[v ___lldiv@dividend dividend `ul  1 p 4 4 ]
+"30
+} 0
+"5 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+[v ___aldiv __aldiv `(l  1 e 4 0 ]
+{
+"10
+[v ___aldiv@quotient quotient `l  1 a 4 10 ]
+"11
+[v ___aldiv@sign sign `uc  1 a 1 9 ]
+[v ___aldiv@counter counter `uc  1 a 1 8 ]
+"5
+[v ___aldiv@divisor divisor `l  1 p 4 0 ]
+[v ___aldiv@dividend dividend `l  1 p 4 4 ]
+"41
+} 0
+"80 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
+[v _CMP2_GetOutputStatus CMP2_GetOutputStatus `(a  1 e 1 0 ]
+{
+"83
+} 0
+"80 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
+[v _CMP1_GetOutputStatus CMP1_GetOutputStatus `(a  1 e 1 0 ]
+{
+"83
+} 0
+"50 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
 [v _SYSTEM_Initialize SYSTEM_Initialize `(v  1 e 1 0 ]
 {
 "66
@@ -690,17 +865,17 @@ CONTROLE_ANDARES_IGUAIS 3
 {
 "82
 } 0
-"62 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr2.c
+"62 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr2.c
 [v _TMR2_Initialize TMR2_Initialize `(v  1 e 1 0 ]
 {
 "77
 } 0
-"63 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
+"63 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr1.c
 [v _TMR1_Initialize TMR1_Initialize `(v  1 e 1 0 ]
 {
 "84
 } 0
-"64 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+"64 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
 [v _TMR0_Initialize TMR0_Initialize `(v  1 e 1 0 ]
 {
 "85
@@ -711,23 +886,12 @@ CONTROLE_ANDARES_IGUAIS 3
 [v TMR0_SetInterruptHandler@InterruptHandler InterruptHandler `*.37(v  1 p 2 0 ]
 "127
 } 0
-"62 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
-[v _SPI1_Initialize SPI1_Initialize `(v  1 e 1 0 ]
-{
-"72
-} 0
-"153
-[v _SPI1_SetInterruptHandler SPI1_SetInterruptHandler `(v  1 e 1 0 ]
-{
-[v SPI1_SetInterruptHandler@handler handler `*.37(v  1 p 2 0 ]
-"156
-} 0
-"64 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
+"64 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
 [v _PWM3_Initialize PWM3_Initialize `(v  1 e 1 0 ]
 {
 "80
 } 0
-"58 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+"58 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
 [v _PIN_MANAGER_Initialize PIN_MANAGER_Initialize `(v  1 e 1 0 ]
 {
 "117
@@ -744,17 +908,17 @@ CONTROLE_ANDARES_IGUAIS 3
 [v IOCBF0_SetInterruptHandler@InterruptHandler InterruptHandler `*.37(v  1 p 2 0 ]
 "153
 } 0
-"68 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
+"68 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/mcc.c
 [v _OSCILLATOR_Initialize OSCILLATOR_Initialize `(v  1 e 1 0 ]
 {
 "76
 } 0
-"58 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/fvr.c
+"58 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/fvr.c
 [v _FVR_Initialize FVR_Initialize `(v  1 e 1 0 ]
 {
 "62
 } 0
-"83 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+"83 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
 [v _EUSART_Initialize EUSART_Initialize `(v  1 e 1 0 ]
 {
 "119
@@ -783,22 +947,212 @@ CONTROLE_ANDARES_IGUAIS 3
 [v EUSART_SetErrorHandler@interruptHandler interruptHandler `*.37(v  1 p 2 0 ]
 "231
 } 0
-"58 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
+"58 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
 [v _CMP2_Initialize CMP2_Initialize `(v  1 e 1 0 ]
 {
 "78
 } 0
-"58 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
+"58 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
 [v _CMP1_Initialize CMP1_Initialize `(v  1 e 1 0 ]
 {
 "78
 } 0
-"67 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
+"67 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/adc.c
 [v _ADC_Initialize ADC_Initialize `(v  1 e 1 0 ]
 {
 "83
 } 0
-"26 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
+"41 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\main.c
+[v _EnviarTelemetria EnviarTelemetria `(v  1 s 1 EnviarTelemetria ]
+{
+"49
+} 0
+"124 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\comunicacao.c
+[v _COM_MontarTelemetria COM_MontarTelemetria `(v  1 e 1 0 ]
+{
+"125
+[v COM_MontarTelemetria@temp temp `us  1 a 2 4 ]
+[v COM_MontarTelemetria@vel vel `us  1 a 2 2 ]
+[v COM_MontarTelemetria@pos pos `us  1 a 2 0 ]
+[s S1224 . 11 `uc 1 origem 1 0 `uc 1 destino 1 1 `uc 1 andar_atual 1 2 `uc 1 estado_motor 1 3 `uc 1 andares_pendentes 1 4 `us 1 posicao_mm 2 5 `us 1 velocidade 2 7 `us 1 temperatura 2 9 ]
+"124
+[v COM_MontarTelemetria@dados dados `*.39DCS1224  1 p 2 12 ]
+"163
+} 0
+"5 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+[v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
+{
+"10
+[v ___lwdiv@quotient quotient `ui  1 a 2 4 ]
+"11
+[v ___lwdiv@counter counter `uc  1 a 1 6 ]
+"5
+[v ___lwdiv@divisor divisor `ui  1 p 2 0 ]
+[v ___lwdiv@dividend dividend `ui  1 p 2 2 ]
+"30
+} 0
+"60 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\display.c
+[v _Display_Processar Display_Processar `(v  1 e 1 0 ]
+{
+"62
+[v Display_Processar@quadro quadro `[8]uc  1 a 8 0 ]
+"63
+[v Display_Processar@i i `uc  1 a 1 8 ]
+[s S1224 . 11 `uc 1 origem 1 0 `uc 1 destino 1 1 `uc 1 andar_atual 1 2 `uc 1 estado_motor 1 3 `uc 1 andares_pendentes 1 4 `us 1 posicao_mm 2 5 `us 1 velocidade 2 7 `us 1 temperatura 2 9 ]
+"60
+[v Display_Processar@estado estado `*.39DCS1224  1 p 2 3 ]
+"121
+} 0
+"36
+[v _Display_Initialize Display_Initialize `(v  1 e 1 0 ]
+{
+"38
+[v Display_Initialize@i i `uc  1 a 1 3 ]
+"57
+} 0
+"62 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+[v _SPI1_Initialize SPI1_Initialize `(v  1 e 1 0 ]
+{
+"70
+} 0
+"27 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\display.c
+[v _MAX7219_Escrever MAX7219_Escrever `(v  1 s 1 MAX7219_Escrever ]
+{
+[v MAX7219_Escrever@endereco endereco `uc  1 p 1 wreg ]
+[v MAX7219_Escrever@endereco endereco `uc  1 p 1 wreg ]
+[v MAX7219_Escrever@dado dado `uc  1 p 1 1 ]
+"29
+[v MAX7219_Escrever@endereco endereco `uc  1 p 1 2 ]
+"33
+} 1
+"92 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/spi1.c
+[v _SPI1_ExchangeByte SPI1_ExchangeByte `(uc  1 e 1 0 ]
+{
+[v SPI1_ExchangeByte@data data `uc  1 p 1 wreg ]
+[v SPI1_ExchangeByte@data data `uc  1 p 1 wreg ]
+"94
+[v SPI1_ExchangeByte@data data `uc  1 p 1 0 ]
+"98
+} 1
+"448 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\controle.c
+[v _Controle_Processar Controle_Processar `(v  1 e 1 0 ]
+{
+"450
+[v Controle_Processar@andarAtual andarAtual `uc  1 a 1 7 ]
+"451
+[v Controle_Processar@chegouAoDestino chegouAoDestino `uc  1 a 1 6 ]
+"581
+} 0
+"35 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\tempo.c
+[v _Tempo_Decorrido Tempo_Decorrido `(ul  1 e 4 0 ]
+{
+[v Tempo_Decorrido@instanteInicial instanteInicial `ul  1 p 4 8 ]
+"38
+} 0
+"216 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\controle.c
+[v _Controle_ProcessarAndar Controle_ProcessarAndar `(v  1 s 1 Controle_ProcessarAndar ]
+{
+[v Controle_ProcessarAndar@andar andar `uc  1 p 1 wreg ]
+"218
+[v Controle_ProcessarAndar@i i `uc  1 a 1 6 ]
+"219
+[v Controle_ProcessarAndar@sentidoSolicitacao sentidoSolicitacao `uc  1 a 1 4 ]
+"216
+[v Controle_ProcessarAndar@andar andar `uc  1 p 1 wreg ]
+"222
+[v Controle_ProcessarAndar@andar andar `uc  1 p 1 5 ]
+"273
+} 1
+"277
+[v _Controle_PlanejarContinuidade Controle_PlanejarContinuidade `(v  1 s 1 Controle_PlanejarContinuidade ]
+{
+[v Controle_PlanejarContinuidade@andar andar `uc  1 p 1 wreg ]
+[v Controle_PlanejarContinuidade@andar andar `uc  1 p 1 wreg ]
+"282
+[v Controle_PlanejarContinuidade@andar andar `uc  1 p 1 9 ]
+"331
+} 1
+"127
+[v _Controle_ProgramarInversao Controle_ProgramarInversao `(v  1 s 1 Controle_ProgramarInversao ]
+{
+[v Controle_ProgramarInversao@novoSentido novoSentido `uc  1 p 1 wreg ]
+[v Controle_ProgramarInversao@novoSentido novoSentido `uc  1 p 1 wreg ]
+"129
+[v Controle_ProgramarInversao@novoSentido novoSentido `uc  1 p 1 8 ]
+"137
+} 1
+"23 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\tempo.c
+[v _Tempo_Millis Tempo_Millis `(ul  1 e 4 0 ]
+{
+"25
+[v Tempo_Millis@tempo tempo `ul  1 a 4 4 ]
+"32
+} 0
+"144 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\controle.c
+[v _Controle_ObterProximaParada Controle_ObterProximaParada `(uc  1 s 1 Controle_ObterProximaParada ]
+{
+[v Controle_ObterProximaParada@andarReferencia andarReferencia `uc  1 p 1 wreg ]
+"146
+[v Controle_ObterProximaParada@i i `uc  1 a 1 7 ]
+"147
+[v Controle_ObterProximaParada@proximaParada proximaParada `uc  1 a 1 6 ]
+"148
+[v Controle_ObterProximaParada@sentidoSolicitacao sentidoSolicitacao `uc  1 a 1 4 ]
+"144
+[v Controle_ObterProximaParada@andarReferencia andarReferencia `uc  1 p 1 wreg ]
+"147
+[v Controle_ObterProximaParada@andarReferencia andarReferencia `uc  1 p 1 5 ]
+"212
+} 1
+"335
+[v _Controle_IniciarAtendimento Controle_IniciarAtendimento `(v  1 s 1 Controle_IniciarAtendimento ]
+{
+"340
+[v Controle_IniciarAtendimento@posicaoOrigem posicaoOrigem `us  1 a 2 2 ]
+"339
+[v Controle_IniciarAtendimento@posicaoAtual posicaoAtual `us  1 a 2 0 ]
+"337
+[v Controle_IniciarAtendimento@indice indice `uc  1 a 1 5 ]
+"338
+[v Controle_IniciarAtendimento@andarAtual andarAtual `uc  1 a 1 4 ]
+"376
+} 0
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul16.c
+[v ___wmul __wmul `(ui  1 e 2 0 ]
+{
+"17
+[v ___wmul@product product `ui  1 a 2 7 ]
+"15
+[v ___wmul@multiplier multiplier `ui  1 p 2 3 ]
+[v ___wmul@multiplicand multiplicand `ui  1 p 2 5 ]
+"53
+} 0
+"54 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\controle.c
+[v _Controle_ObterSentidoSolicitacao Controle_ObterSentidoSolicitacao `(uc  1 s 1 Controle_ObterSentidoSolicitacao ]
+{
+[v Controle_ObterSentidoSolicitacao@indice indice `uc  1 p 1 wreg ]
+[v Controle_ObterSentidoSolicitacao@indice indice `uc  1 p 1 wreg ]
+"56
+[v Controle_ObterSentidoSolicitacao@indice indice `uc  1 p 1 3 ]
+"63
+} 1
+"67
+[v _Controle_LocalizarSolicitacaoAguardando Controle_LocalizarSolicitacaoAguardando `(uc  1 s 1 Controle_LocalizarSolicitacaoAguardando ]
+{
+"69
+[v Controle_LocalizarSolicitacaoAguardando@i i `uc  1 a 1 3 ]
+"78
+} 0
+"106
+[v _Controle_IniciarMovimento Controle_IniciarMovimento `(v  1 s 1 Controle_IniciarMovimento ]
+{
+[v Controle_IniciarMovimento@sentido sentido `uc  1 p 1 wreg ]
+[v Controle_IniciarMovimento@sentido sentido `uc  1 p 1 wreg ]
+"108
+[v Controle_IniciarMovimento@sentido sentido `uc  1 p 1 6 ]
+"123
+} 1
+"26 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
 [v _Motor_SetDuty Motor_SetDuty `(v  1 e 1 0 ]
 {
 [v Motor_SetDuty@duty duty `us  1 p 2 4 ]
@@ -813,33 +1167,184 @@ CONTROLE_ANDARES_IGUAIS 3
 [v Motor_SetDirecao@sentido sentido `uc  1 p 1 0 ]
 "24
 } 1
-"36
+"88 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\controle.c
+[v _Controle_ExisteDestinoA_Bordo Controle_ExisteDestinoA_Bordo `(uc  1 s 1 Controle_ExisteDestinoA_Bordo ]
+{
+[v Controle_ExisteDestinoA_Bordo@andar andar `uc  1 p 1 wreg ]
+"90
+[v Controle_ExisteDestinoA_Bordo@i i `uc  1 a 1 4 ]
+"88
+[v Controle_ExisteDestinoA_Bordo@andar andar `uc  1 p 1 wreg ]
+"92
+[v Controle_ExisteDestinoA_Bordo@andar andar `uc  1 p 1 3 ]
+"102
+} 1
+"380
+[v _Controle_Initialize Controle_Initialize `(v  1 e 1 0 ]
+{
+"382
+[v Controle_Initialize@i i `uc  1 a 1 4 ]
+"409
+} 0
+"36 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\motor.c
 [v _Motor_Parar Motor_Parar `(v  1 e 1 0 ]
 {
 "39
 } 0
-"82 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
+"82 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pwm3.c
 [v _PWM3_LoadDutyValue PWM3_LoadDutyValue `(v  1 e 1 0 ]
 {
 [v PWM3_LoadDutyValue@dutyValue dutyValue `us  1 p 2 0 ]
 "89
 } 0
-"80 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
-[v _CMP2_GetOutputStatus CMP2_GetOutputStatus `(a  1 e 1 0 ]
+"413 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\controle.c
+[v _Controle_AdicionarSolicitacao Controle_AdicionarSolicitacao `(E2979  1 e 1 0 ]
 {
-"83
-} 0
-"80 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
-[v _CMP1_GetOutputStatus CMP1_GetOutputStatus `(a  1 e 1 0 ]
+"414
+[v Controle_AdicionarSolicitacao@origem origem `uc  1 p 1 wreg ]
+"417
+[v Controle_AdicionarSolicitacao@i i `uc  1 a 1 5 ]
+"414
+[v Controle_AdicionarSolicitacao@origem origem `uc  1 p 1 wreg ]
+"415
+[v Controle_AdicionarSolicitacao@destino destino `uc  1 p 1 3 ]
+"419
+[v Controle_AdicionarSolicitacao@origem origem `uc  1 p 1 4 ]
+"444
+} 1
+"111 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\comunicacao.c
+[v _COM_TemNovaSolicitacao COM_TemNovaSolicitacao `(a  1 e 1 0 ]
 {
-"83
+[v COM_TemNovaSolicitacao@origem origem `*.4uc  1 p 1 0 ]
+[v COM_TemNovaSolicitacao@destino destino `*.4uc  1 p 1 1 ]
+"122
 } 0
-"52 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/interrupt_manager.c
+"165
+[v _COM_ProcessarTX COM_ProcessarTX `(v  1 e 1 0 ]
+{
+"172
+} 0
+"121 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+[v _EUSART_is_tx_ready EUSART_is_tx_ready `(a  1 e 1 0 ]
+{
+"124
+} 0
+"162
+[v _EUSART_Write EUSART_Write `(v  1 e 1 0 ]
+{
+[v EUSART_Write@txData txData `uc  1 p 1 wreg ]
+[v EUSART_Write@txData txData `uc  1 p 1 wreg ]
+[v EUSART_Write@txData txData `uc  1 p 1 0 ]
+"169
+} 1
+"97 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\comunicacao.c
+[v _COM_Inicializar COM_Inicializar `(v  1 e 1 0 ]
+{
+"102
+} 0
+"104
+[v _COM_AtualizarRX COM_AtualizarRX `(v  1 e 1 0 ]
+{
+"106
+[v COM_AtualizarRX@byte byte `uc  1 a 1 3 ]
+"109
+} 0
+"126 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+[v _EUSART_is_rx_ready EUSART_is_rx_ready `(a  1 e 1 0 ]
+{
+"129
+} 0
+"140
+[v _EUSART_Read EUSART_Read `(uc  1 e 1 0 ]
+{
+"142
+[v EUSART_Read@readValue readValue `uc  1 a 1 0 ]
+"160
+} 0
+"56 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\comunicacao.c
+[v _COM_ProcessarByteRX COM_ProcessarByteRX `(v  1 s 1 COM_ProcessarByteRX ]
+{
+[v COM_ProcessarByteRX@byte byte `uc  1 p 1 wreg ]
+[v COM_ProcessarByteRX@byte byte `uc  1 p 1 wreg ]
+[v COM_ProcessarByteRX@byte byte `uc  1 p 1 2 ]
+"95
+} 1
+"43
+[v _EnfileirarSolicitacao EnfileirarSolicitacao `(v  1 s 1 EnfileirarSolicitacao ]
+{
+[v EnfileirarSolicitacao@origem origem `uc  1 p 1 wreg ]
+[v EnfileirarSolicitacao@origem origem `uc  1 p 1 wreg ]
+[v EnfileirarSolicitacao@destino destino `uc  1 p 1 12 ]
+[v EnfileirarSolicitacao@origem origem `uc  1 p 1 13 ]
+"50
+} 1
+"5 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
+{
+"10
+[v ___lwmod@counter counter `uc  1 a 1 11 ]
+"5
+[v ___lwmod@divisor divisor `ui  1 p 2 7 ]
+[v ___lwmod@dividend dividend `ui  1 p 2 9 ]
+"25
+} 0
+"25 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\main.c
+[v _AtualizarEstado AtualizarEstado `(v  1 s 1 AtualizarEstado ]
+{
+"27
+[v AtualizarEstado@andar andar `uc  1 a 1 8 ]
+"39
+} 0
+"53 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\temperatura.c
+[v _Temperatura_ObterValor Temperatura_ObterValor `(us  1 e 2 0 ]
+{
+"56
+} 0
+"204 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
+[v _Sensores_ObterVelocidade Sensores_ObterVelocidade `(us  1 e 2 0 ]
+{
+"207
+} 0
+"199
+[v _Sensores_ObterPosicao Sensores_ObterPosicao `(us  1 e 2 0 ]
+{
+"202
+} 0
+"194
+[v _Sensores_ObterAndar Sensores_ObterAndar `(uc  1 e 1 0 ]
+{
+"197
+} 0
+"583 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\controle.c
+[v _Controle_ObterEstado Controle_ObterEstado `(v  1 e 1 0 ]
+{
+"585
+[v Controle_ObterEstado@i i `uc  1 a 1 7 ]
+[v Controle_ObterEstado@mascara mascara `uc  1 a 1 6 ]
+[s S1224 . 11 `uc 1 origem 1 0 `uc 1 destino 1 1 `uc 1 andar_atual 1 2 `uc 1 estado_motor 1 3 `uc 1 andares_pendentes 1 4 `us 1 posicao_mm 2 5 `us 1 velocidade 2 7 `us 1 temperatura 2 9 ]
+"583
+[v Controle_ObterEstado@estado estado `*.39S1224  1 p 2 3 ]
+"603
+} 0
+"4 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul8.c
+[v ___bmul __bmul `(uc  1 e 1 0 ]
+{
+[v ___bmul@multiplier multiplier `uc  1 p 1 wreg ]
+"6
+[v ___bmul@product product `uc  1 a 1 1 ]
+"4
+[v ___bmul@multiplier multiplier `uc  1 p 1 wreg ]
+[v ___bmul@multiplicand multiplicand `uc  1 p 1 0 ]
+"6
+[v ___bmul@multiplier multiplier `uc  1 p 1 2 ]
+"51
+} 1
+"52 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/interrupt_manager.c
 [v _INTERRUPT_InterruptManager INTERRUPT_InterruptManager `II(v  1 e 1 0 ]
 {
 "78
 } 0
-"108 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
+"108 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/tmr0.c
 [v _TMR0_ISR TMR0_ISR `(v  1 e 1 0 ]
 {
 "122
@@ -849,12 +1354,12 @@ CONTROLE_ANDARES_IGUAIS 3
 {
 "132
 } 0
-"9 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\tempo.c
+"9 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\tempo.c
 [v _Tempo_Interrupcao Tempo_Interrupcao `(v  1 s 1 Tempo_Interrupcao ]
 {
 "12
 } 0
-"119 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+"119 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
 [v _PIN_MANAGER_IOC PIN_MANAGER_IOC `(v  1 e 1 0 ]
 {
 "131
@@ -869,12 +1374,12 @@ CONTROLE_ANDARES_IGUAIS 3
 {
 "191
 } 0
-"46 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
+"46 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
 [v _Sensores_S2_Interrupcao Sensores_S2_Interrupcao `(v  1 s 1 Sensores_S2_Interrupcao ]
 {
 "49
 } 0
-"136 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
+"136 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/pin_manager.c
 [v _IOCBF0_ISR IOCBF0_ISR `(v  1 e 1 0 ]
 {
 "146
@@ -884,12 +1389,12 @@ CONTROLE_ANDARES_IGUAIS 3
 {
 "161
 } 0
-"40 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
+"40 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\sensores.c
 [v _Sensores_S1_Interrupcao Sensores_S1_Interrupcao `(v  1 s 1 Sensores_S1_Interrupcao ]
 {
 "43
 } 0
-"173 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
+"173 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/eusart.c
 [v _EUSART_Receive_ISR EUSART_Receive_ISR `(v  1 e 1 0 ]
 {
 "195
@@ -913,12 +1418,12 @@ CONTROLE_ANDARES_IGUAIS 3
 {
 "205
 } 0
-"85 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
+"85 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp2.c
 [v _CMP2_ISR CMP2_ISR `(v  1 e 1 0 ]
 {
 "89
 } 0
-"85 D:\UNB\Semestre_2026.2\Eletronica_Embarcada\Projeto_Final_Elevador\Repositorio_GitHub\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
+"85 C:\Users\Alex_Andrei\MPLABXProjects\sarah\Projeto-Elevador-Grupo-05\Elevador.X\mcc_generated_files/cmp1.c
 [v _CMP1_ISR CMP1_ISR `(v  1 e 1 0 ]
 {
 "89

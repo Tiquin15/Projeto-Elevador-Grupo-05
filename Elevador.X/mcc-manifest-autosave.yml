@@ -2,15 +2,15 @@
 
 manifest_file_version: 1.0.0
 project: Elevador
-creation_date: 2026-12-03T23:50:27.886-03:00[America/Sao_Paulo]
+creation_date: 2026-12-07T21:36:28.836-03:00[America/Sao_Paulo]
 operating_system: Windows 11
 mcc_mode: IDE
 mcc_mode_version: v6.35
 device_name: PIC16F1827
 compiler: XC8 3.10
-mcc_version: 5.7.0
-mcc_core_version: 5.9.0
-content_manager_version: 7.0.0
+mcc_version: 5.7.2
+mcc_core_version: 5.9.2
+content_manager_version: 7.0.1
 is_mcc_offline: false
 is_using_prerelease_versions: false
 mcc_content_registries: https://registry.npmjs.org/

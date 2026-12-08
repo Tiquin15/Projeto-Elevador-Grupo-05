@@ -3,7 +3,7 @@
 #include "mcc_generated_files/mcc.h"
 
 /* Referencia do ADC configurada no MCC: VDD nominal de 5 V. */
-#define ADC_VREF_MV         5000UL
+#define ADC_VREF_MV         1023UL
 #define ADC_VALOR_MAXIMO    1023UL
 #define TEMPERATURA_MAXIMA  999u  /* 99,9 graus C: limite da telemetria. */
 

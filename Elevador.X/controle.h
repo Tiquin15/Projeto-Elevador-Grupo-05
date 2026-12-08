@@ -2,6 +2,7 @@
 #define CONTROLE_H
 
 #include <stdint.h>
+#include "elevador.h"
 
 /* Resultado ao adicionar uma solicitação */
 typedef enum
@@ -23,5 +24,8 @@ Controle_Resultado_t Controle_AdicionarSolicitacao(
     uint8_t origem,
     uint8_t destino
 );
+
+/* Atualiza origem, destino, estado_motor e andares_pendentes. */
+void Controle_ObterEstado(EstadoElevador_t *estado);
 
 #endif
