@@ -1,58 +1,41 @@
-
-#include <xc.h>
 #include "mcc_generated_files/mcc.h"
-#include "motor.h"
+#include "comunicacao.h"
 
-volatile uint8_t cmp1_teste = 0;
-volatile uint8_t cmp2_teste = 0;
+volatile uint16_t contador_300ms = 0;
+volatile bool flag_enviar_telemetria = false;
 
-volatile uint8_t s1_teste = 0;
-volatile uint8_t s2_teste = 0;
+void TMR0_Callback_300ms(void) {
+    contador_300ms++;
+    if (contador_300ms >= 76) { // 76 * 3,968 ms ? 301,5 ms
+        contador_300ms = 0;
+        flag_enviar_telemetria = true;
+    }
+}
 
-volatile uint8_t andar_teste = 255;
+void main(void) {
+    SYSTEM_Initialize();
 
-void main(void)
-{
-SYSTEM_Initialize();
-    Motor_SetDirecao(MOTOR_SUBIR);
-    Motor_SetDuty(512);
-    Motor_Parar();
-    
+    COM_Inicializar();
+    TMR0_SetInterruptHandler(TMR0_Callback_300ms);
 
     INTERRUPT_GlobalInterruptEnable();
     INTERRUPT_PeripheralInterruptEnable();
 
-while (1)
-{
-         
-        // Leitura direta das saídas dos comparadores
-        cmp1_teste = CMP1_GetOutputStatus();
-        cmp2_teste = CMP2_GetOutputStatus();
+    Telemetria_t telemetria = {0, 0, 0, 0, 0.0f, 25.0f};
+    uint8_t orig, dest;
 
-        // Leitura dos sensores digitais
-        s1_teste = (S1_GetValue() == 0);
-        s2_teste = (S2_GetValue() == 0);
+    while (1) {
+        COM_AtualizarRX();
 
-        // Identificação do andar
-        if (s1_teste)
-        {
-            andar_teste = 0;
+        if (COM_TemNovaSolicitacao(&orig, &dest)) {
+            // Para teste isolado da comunicaï¿½ï¿½o, atualiza logo o destino na telemetria:
+            telemetria.andar_atual = orig;
+            telemetria.andar_destino = dest;
         }
-        else if (s2_teste)
-        {
-            andar_teste = 1;
+
+        if (flag_enviar_telemetria) {
+            flag_enviar_telemetria = false;
+            COM_EnviarTelemetria(&telemetria);
         }
-        else if (cmp1_teste)
-        {
-            andar_teste = 2;
-        }
-        else if (cmp2_teste)
-        {
-            andar_teste = 3;
-        }
-        else
-        {
-            andar_teste = 255;
-        }
-}
+    }
 }

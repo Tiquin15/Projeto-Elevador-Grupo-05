@@ -5,7 +5,7 @@ project: Elevador
 creation_date: 2026-12-03T23:50:27.859-03:00[America/Sao_Paulo]
 operating_system: Windows 11
 mcc_mode: IDE
-mcc_mode_version: v6.35
+mcc_mode_version: v6.30
 device_name: PIC16F1827
 compiler: XC8 3.10
 mcc_version: 5.7.0
